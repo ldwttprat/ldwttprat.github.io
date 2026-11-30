@@ -1,0 +1,43 @@
+"""Check edited collection data and its internal links before publication."""
+from pathlib import Path
+import json
+import re
+from collections import Counter
+
+ROOT = Path(__file__).resolve().parent
+data = json.loads((ROOT / 'content.json').read_text())
+music = json.loads((ROOT / 'music.json').read_text())
+cards = data['cards']
+vocabulary = {f['id']: f['terms'] for f in data['facets']}
+ids = {c['id'] for c in cards}
+track_ids = {t['id'] for t in music}
+assert len(ids) == len(cards), 'Duplicate passage IDs'
+assert len(track_ids) == len(music), 'Duplicate recording IDs'
+for card in cards:
+    for key in ('id', 'author', 'quote', 'context', 'work', 'citation', 'url', 'date', 'short_background'):
+        assert card.get(key), f'{card["id"]}: missing {key}'
+    assert re.fullmatch(r'[a-z0-9-]+', card['id']), card['id']
+    assert card['collection'] in ('passages', 'research'), card['id']
+    assert card['url'].startswith('https://'), card['id']
+    assert card.get('background_sources'), f'{card["id"]}: missing author source'
+    for facet, terms in card['tags'].items():
+        assert facet in vocabulary, f'Unknown facet {facet}'
+        assert all(t in vocabulary[facet] for t in terms), f'{card["id"]}: unknown tag'
+    assert all(card['tags'].get(f) for f in ('era', 'domain', 'geography')), f'{card["id"]}: unpopulated facet'
+    if card.get('track'): assert card['track'] in track_ids, card['id']
+    for relation in card.get('related', []):
+        assert relation['id'] in ids and relation.get('note'), f'{card["id"]}: broken comparison'
+for track in music:
+    assert track['passage'] in ids, track['id']
+    assert track.get('artist') and track.get('credit'), track['id']
+    if track['type'] == 'youtube': assert re.fullmatch(r'[\w-]{11}', track['video']), track['id']
+    elif track['type'] == 'audio':
+        assert (ROOT / track['src']).is_file(), track['id']
+        assert track.get('license_url'), track['id']
+    else: raise AssertionError(f'Unknown player type {track["type"]}')
+print(f'Checked {len(cards)} entries and {len(music)} recordings')
+for collection in ('passages', 'research'):
+    subset = [c for c in cards if c['collection'] == collection]
+    print(collection, len(subset))
+    for facet in ('era', 'geography', 'gender'):
+        print(' ', facet, dict(Counter(t for c in subset for t in c['tags'][facet])))

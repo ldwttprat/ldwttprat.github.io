@@ -1,0 +1,76 @@
+[
+  {
+    "id": "terrapin",
+    "title": "Terrapin Station",
+    "artist": "Grateful Dead",
+    "credit": "Words by Robert Hunter. Anaheim, July 26, 1987.",
+    "type": "youtube",
+    "video": "9SDpSpntZHY",
+    "url": "https://www.dead.net/media/9656",
+    "passage": "hunter-terrapin-storytelling",
+    "words_label": "Lyrics",
+    "words_url": "https://jerrygarcia.com/song/terrapin-station/"
+  },
+  {
+    "id": "both-sides",
+    "title": "Both Sides, Now",
+    "artist": "Joni Mitchell",
+    "credit": "Written and performed by Joni Mitchell. Clouds recording, 2021 remaster.",
+    "type": "youtube",
+    "video": "yXr2EFomFkU",
+    "url": "https://www.youtube.com/watch?v=yXr2EFomFkU",
+    "passage": "mitchell-both-sides",
+    "words_label": "Lyrics",
+    "words_url": "https://jonimitchell.com/music/song.cfm?id=83"
+  },
+  {
+    "id": "arlequins",
+    "title": "Chaconne des Scaramouches, Trivelins et Arlequins",
+    "artist": "Jean-Baptiste Lully · Advent Chamber Orchestra",
+    "credit": "Le Bourgeois gentilhomme (1670). November 2007 recording, unmodified.",
+    "type": "audio",
+    "src": "assets/lully-arlequins.ogg",
+    "url": "https://commons.wikimedia.org/wiki/File:Lully_Le_Bourgeois_Gentilhomme_-_10._Chaconne_des_Scaramouche,_Trivelins.ogg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "passage": "fatouville",
+    "words_label": "Music & credits · instrumental",
+    "words_url": "https://commons.wikimedia.org/wiki/File:Lully_Le_Bourgeois_Gentilhomme_-_10._Chaconne_des_Scaramouche,_Trivelins.ogg"
+  },
+  {
+    "id": "parra",
+    "title": "Volver a los diecisiete",
+    "artist": "Violeta Parra",
+    "credit": "Words and music by Violeta Parra. Alerce reissue, distributed by The Orchard.",
+    "type": "youtube",
+    "video": "HeWVG0yrUBs",
+    "url": "https://www.youtube.com/watch?v=HeWVG0yrUBs",
+    "passage": "parra-seventeen-again",
+    "words_label": "Lyrics · Spanish",
+    "words_url": "https://medicina.uv.cl/images/segundaguiamedicinanarrativa.pdf#page=37"
+  },
+  {
+    "id": "fadjamou",
+    "title": "Fadjamou",
+    "artist": "Oumou Sangaré",
+    "credit": "Mogoya (2017). Family names, shared recognition, and the social permission to tease.",
+    "type": "youtube",
+    "video": "yRPslYICMfw",
+    "url": "https://www.youtube.com/watch?v=yRPslYICMfw",
+    "passage": "sangare-familiar-rhythm",
+    "words_label": "Artist’s song notes",
+    "words_url": "https://www.youtube.com/watch?v=yRPslYICMfw"
+  },
+  {
+    "id": "tagore",
+    "title": "Ami chini go chini tomare",
+    "artist": "Kishore Kumar · Rabindranath Tagore",
+    "credit": "Words and music by Rabindranath Tagore; sung by Kishore Kumar in Charulata. Saregama recording.",
+    "type": "youtube",
+    "video": "kpA6X0EMJ70",
+    "url": "https://www.youtube.com/watch?v=kpA6X0EMJ70",
+    "passage": "tagore-known-stranger",
+    "words_label": "Lyrics · Bengali & translations",
+    "words_url": "https://gitabitan.io/bn/songs/aami-chini-go-chini-tomare/"
+  }
+]

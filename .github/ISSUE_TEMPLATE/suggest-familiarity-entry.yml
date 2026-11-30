@@ -1,0 +1,36 @@
+name: Suggest a Familiarity Paradox entry
+description: Recommend a passage, poem, song, or study for the collection.
+title: "[Familiarity suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping this collection travel. Suggestions across languages and forms are welcome. Please include a source where the passage can be read in context.
+
+        This suggestion will be public. Please do not paste full copyrighted poems, song lyrics, or private material.
+  - type: input
+    id: work
+    attributes:
+      label: Work and author
+      description: Who made it, and what is it called?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link, edition, page number, or recording timestamp.
+    validations:
+      required: true
+  - type: textarea
+    id: connection
+    attributes:
+      label: Why it belongs
+      description: What is familiar, to whom, and what does that familiarity make possible or obscure?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?
+      description: Language, translation details, or context that would help us read it well.

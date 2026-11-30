@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI &amp; related studies · The Familiarity Paradox</title>
+  <meta name="description" content="A curated collection by Lindsey DeWitt Prat. Writers, artists, and thinkers on what the familiar helps us see—and what it can hide.">
+  <meta name="theme-color" content="#22223b">
+  <link rel="preload" href="assets/ibm-plex-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-collection="research">
+  <a class="skip" href="#collection">Skip to passages</a>
+  <header class="topbar" id="page-top">
+    <a class="brand" href="https://inclusiveailab.org/" target="_blank" rel="noopener noreferrer">INCLUSIVE AI LAB</a>
+    <a class="topnote" href="./">The Familiarity Paradox</a>
+  </header>
+  <main class="layout">
+    <aside class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">The familiarity <em>paradox</em></h1>
+      <p class="intro-copy">We find comfort in what we recognize. What does that comfort help us see—and what might it hide?</p>
+      <p class="byline">A curated collection by <a href="/bio/">Lindsey DeWitt Prat</a></p>
+      <nav class="browse" aria-label="Browse the collection">
+        <button id="all" class="all-button" type="button" aria-pressed="true">All passages <span id="all-count"></span></button>
+        <div id="facets"></div>
+      </nav>
+      <div id="active-filters" aria-label="Selected filters"></div>
+      <button id="surprise" class="quiet-button" type="button">Surprise me</button>
+      <details class="listening" id="listening">
+        <summary>Listen while you wander</summary>
+        <label class="screen-reader" for="track">Choose a recording</label>
+        <select id="track"><option>Loading recordings…</option></select>
+        <p id="track-credit" class="small"></p>
+        <button id="load-player" class="player-button" type="button">Open player</button>
+        <div id="player"></div>
+        <div id="track-links" class="small"></div>
+      </details>
+    </aside>
+    <section class="collection" id="collection" aria-label="Passages">
+      <nav class="collection-nav" aria-label="Collections">
+        <a href="./" data-collection-link="passages">Passages <span></span></a>
+        <a href="research.html" data-collection-link="research">AI &amp; related studies <span></span></a>
+      </nav>
+      <p class="collection-intro" id="collection-intro">Writers, artists, and thinkers on what the familiar makes possible—and what it can hide.</p>
+      <div class="collection-head"><span id="count" role="status" aria-live="polite">Loading passages…</span></div>
+      <div id="empty" hidden><p>No matches for this combination.</p><button id="reset" class="quiet-button" type="button">Show all passages</button></div>
+      <div id="cards"></div>
+      <noscript><p>This gallery uses JavaScript to display and filter passages. You can also <a href="https://github.com/ldwttprat/ldwttprat.github.io/blob/main/familiarity-paradox/content.json" target="_blank" rel="noopener noreferrer">read the collection on GitHub</a>.</p></noscript>
+      <section class="suggestion" id="suggest"><h2>What belongs here?</h2><p>A passage, a poem, a song? Suggestions across languages are welcome.</p><a class="suggest-link" href="https://github.com/ldwttprat/ldwttprat.github.io/issues/new?template=suggest-familiarity-entry.yml" target="_blank" rel="noopener noreferrer">Suggest an entry</a><p class="small">Opens a short public form on GitHub. A GitHub account is required.</p></section>
+      <section class="closing">
+        <h2>Something to think with</h2>
+        <p>Familiarity can make us feel at home, help us act, or lead us astray. These are personal selections, with commentary to invite further reading.</p>
+        <p>Music selected lovingly and subjectively. I love the Grateful Dead :)</p>
+        <details class="source-note"><summary>About the tags</summary>
+          <p>Counts show passages. Eras follow the original work, with translation dates in the source notes. Geographies describe writers’ documented connections; for studies, they follow the lead author’s institution. They do not assign nationality or make anyone a representative of a region.</p>
+          <p>Gender follows self-description or documented biography. Women and men include trans women and trans men; nonbinary is used where explicitly described. Collective works and unconfirmed identities are left untagged.</p>
+        </details>
+      </section>
+    </section>
+  </main>
+  <footer class="footer"><a href="/">Lindsey DeWitt Prat</a><a href="https://github.com/ldwttprat/ldwttprat.github.io/edit/main/familiarity-paradox/content.json" target="_blank" rel="noopener noreferrer">Edit the collection on GitHub</a><a href="#page-top">Back to the beginning</a></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
