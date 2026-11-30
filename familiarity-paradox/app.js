@@ -88,6 +88,7 @@ async function start() {
     const heading = node('div'); heading.append(node('h2', c.author), node('p', c.angle, 'angle'));
     head.append(heading, node('span', c.date, 'date')); article.append(head);
     article.append(node('p', `${c.authorship === 'lead' ? 'Lead author · ' : ''}${c.short_background}`, 'author-connections'));
+    if (c.setting) article.append(node('p', `Study setting · ${c.setting}`, 'author-connections'));
     const quote = node('blockquote', undefined, 'quote'); quote.cite = c.url; quote.append(node('p', `“${c.quote}”`)); article.append(quote);
     if (c.translation) article.append(node('p', c.translation, 'translation'));
     article.append(node('p', c.context, 'context'));
