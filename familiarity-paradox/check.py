@@ -14,7 +14,7 @@ track_ids = {t['id'] for t in music}
 assert len(ids) == len(cards), 'Duplicate passage IDs'
 assert len(track_ids) == len(music), 'Duplicate recording IDs'
 for card in cards:
-    for key in ('id', 'author', 'quote', 'context', 'work', 'citation', 'url', 'date', 'short_background'):
+    for key in ('id', 'author', 'quote', 'context', 'work', 'citation', 'url', 'date', 'country', 'short_background'):
         assert card.get(key), f'{card["id"]}: missing {key}'
     assert re.fullmatch(r'[a-z0-9-]+', card['id']), card['id']
     assert card['collection'] in ('passages', 'research'), card['id']
@@ -25,11 +25,11 @@ for card in cards:
         assert all(t in vocabulary[facet] for t in terms), f'{card["id"]}: unknown tag'
     assert all(card['tags'].get(f) for f in ('era', 'domain', 'geography')), f'{card["id"]}: unpopulated facet'
     if card.get('track'): assert card['track'] in track_ids, card['id']
-    for relation in card.get('related', []):
-        assert relation['id'] in ids and relation.get('note'), f'{card["id"]}: broken comparison'
+    assert card.get('background_url', '').startswith('https://'), f'{card["id"]}: missing exploration link'
 for track in music:
     assert track['passage'] in ids, track['id']
     assert track.get('artist') and track.get('credit'), track['id']
+    assert track.get('context'), f'{track["id"]}: missing listening context'
     if track['type'] == 'youtube': assert re.fullmatch(r'[\w-]{11}', track['video']), track['id']
     elif track['type'] == 'audio':
         assert (ROOT / track['src']).is_file(), track['id']
@@ -38,6 +38,8 @@ for track in music:
 print(f'Checked {len(cards)} entries and {len(music)} recordings')
 for collection in ('passages', 'research'):
     subset = [c for c in cards if c['collection'] == collection]
+    disciplines = Counter(t for c in subset for t in c['tags']['domain'])
+    assert all(n > 1 for n in disciplines.values()), f'{collection}: broaden singleton disciplines {disciplines}'
     print(collection, len(subset))
     for facet in ('era', 'geography', 'gender'):
         print(' ', facet, dict(Counter(t for c in subset for t in c['tags'][facet])))

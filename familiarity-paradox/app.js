@@ -37,21 +37,83 @@ async function start() {
   const rendered = new Map();
   const inputs = [];
   const groups = [];
+  const pageSize = 6;
+  let currentPage = 1;
   let lastSurprise;
   const passageURL = c => `${c.collection === 'research' ? 'research.html' : './'}#${c.id}`;
   const tagsFor = (c, id) => c.tags[id] || [];
   function matches(c, ignore) {
     return facets.every(f => f.id === ignore || !selected[f.id].size || tagsFor(c, f.id).some(t => selected[f.id].has(t)));
   }
-  function clear() { Object.values(selected).forEach(values => values.clear()); apply(); }
+  function writeURL(hash = '', replace = false) {
+    const url = new URL(location.href);
+    url.search = '';
+    for (const [facet, terms] of Object.entries(selected)) {
+      if (terms.size) url.searchParams.set(facet, [...terms].join(','));
+    }
+    if (currentPage > 1) url.searchParams.set('page', currentPage);
+    url.hash = hash;
+    history[replace ? 'replaceState' : 'pushState'](null, '', url);
+  }
+  function readingTop() {
+    byId('reading-top').focus({preventScroll:true});
+    byId('reading-top').scrollIntoView({behavior:motion(), block:'start'});
+  }
+  function changedFilters() { currentPage = 1; apply(); writeURL(); }
+  function clear() { Object.values(selected).forEach(values => values.clear()); changedFilters(); }
   function filter(facet, term) {
-    selected[facet].add(term); apply();
-    byId('collection').scrollIntoView({behavior:motion(), block:'start'});
+    selected[facet].add(term); changedFilters(); readingTop();
+  }
+  function goToPage(page) {
+    currentPage = page; apply(); writeURL(); readingTop();
+  }
+  function showEntry(c, updateURL = true) {
+    if (!matches(c)) Object.values(selected).forEach(values => values.clear());
+    currentPage = Math.floor(cards.filter(c => matches(c)).indexOf(c) / pageSize) + 1;
+    apply();
+    if (updateURL) writeURL(c.id);
+    const element = rendered.get(c.id);
+    element.focus({preventScroll:true});
+    element.scrollIntoView({behavior:updateURL ? motion() : 'instant', block:'start'});
+  }
+  function pagination(total) {
+    const pages = Math.ceil(total / pageSize);
+    for (const id of ['pages-top', 'pages-bottom']) {
+      const nav = byId(id); nav.replaceChildren(); nav.hidden = pages < 2;
+      if (pages < 2) continue;
+      const previous = button('← Previous', 'page-button', () => goToPage(currentPage - 1));
+      previous.disabled = currentPage === 1;
+      const next = button('Next →', 'page-button', () => goToPage(currentPage + 1));
+      next.disabled = currentPage === pages;
+      const label = node('label', 'Page ', 'page-picker');
+      const select = node('select'); select.setAttribute('aria-label', 'Choose a page');
+      for (let page = 1; page <= pages; page++) {
+        const option = node('option', `${page} of ${pages}`); option.value = page; select.append(option);
+      }
+      select.value = currentPage;
+      select.addEventListener('change', () => goToPage(Number(select.value)));
+      label.append(select); nav.append(previous, label, next);
+    }
   }
   function apply() {
-    let total = 0;
-    for (const c of cards) { const show = matches(c); rendered.get(c.id).hidden = !show; if (show) total++; }
-    byId('count').textContent = `${total} ${total === 1 ? itemName : plural}`;
+    const active = cards.filter(c => matches(c));
+    const total = active.length;
+    currentPage = Math.max(1, Math.min(currentPage, Math.ceil(total / pageSize) || 1));
+    const offset = (currentPage - 1) * pageSize;
+    const visible = new Set(active.slice(offset, offset + pageSize).map(c => c.id));
+    for (const c of cards) rendered.get(c.id).hidden = !visible.has(c.id);
+    byId('count').textContent = total ? `${offset + 1}–${Math.min(offset + pageSize, total)} of ${total} ${total === 1 ? itemName : plural}` : `0 ${plural}`;
+    pagination(total);
+    const egg = byId('arlequin-egg');
+    egg.hidden = total <= pageSize || currentPage % 3 !== 2;
+    byId('page-ending').classList.toggle('has-arlequin', !egg.hidden);
+    if (!egg.hidden) egg.querySelector('img').src = ['assets/arlequin-front.png', 'assets/arlequin-sand.png', 'assets/arlequin-profile.png'][Math.floor(currentPage / 3) % 3];
+    const index = byId('entry-index'); index.replaceChildren();
+    const prompt = node('option', total ? 'Choose a writer or work…' : 'No matching entries'); prompt.value = ''; index.append(prompt);
+    for (const c of [...active].sort((a,b) => a.author.localeCompare(b.author))) {
+      const option = node('option', `${c.author} · ${c.work}`); option.value = c.id; index.append(option);
+    }
+    index.disabled = total === 0;
     byId('empty').hidden = total > 0;
     byId('surprise').disabled = total === 0;
     byId('active-filters').replaceChildren();
@@ -61,10 +123,10 @@ async function start() {
       input.disabled = count === 0 && !input.checked;
       number.textContent = count;
       input.setAttribute('aria-label', `${label}, ${count} ${count === 1 ? itemName : plural}`);
-      if (input.checked) byId('active-filters').append(button(`${label} ×`, 'selected-filter', () => { selected[facet].delete(term); apply(); }));
+      if (input.checked) byId('active-filters').append(button(`${label} ×`, 'selected-filter', () => { selected[facet].delete(term); changedFilters(); }));
     }
     byId('all').setAttribute('aria-pressed', String(Object.values(selected).every(v => !v.size)));
-    for (const {heading, members} of groups) heading.hidden = !members.some(c => matches(c));
+    for (const {heading, members} of groups) heading.hidden = !members.some(c => visible.has(c.id));
   }
   for (const f of facets) {
     const detail = node('details', undefined, 'facet');
@@ -75,7 +137,7 @@ async function start() {
       const row = node('label', undefined, 'facet-option');
       const input = node('input'); input.type = 'checkbox'; input.dataset.facet = f.id; input.value = term;
       const number = node('span', '', 'number'); number.setAttribute('aria-hidden', 'true');
-      input.addEventListener('change', () => { input.checked ? selected[f.id].add(term) : selected[f.id].delete(term); apply(); });
+      input.addEventListener('change', () => { input.checked ? selected[f.id].add(term) : selected[f.id].delete(term); changedFilters(); });
       row.append(input, node('span', label, 'label'), number); options.append(row);
       inputs.push({input, number, label, facet:f.id, term});
     }
@@ -85,10 +147,9 @@ async function start() {
     const article = node('article', undefined, `passage${featured ? ' featured' : ''}`);
     article.id = c.id; article.tabIndex = -1;
     const head = node('div', undefined, 'card-head');
-    const heading = node('div'); heading.append(node('h2', c.author), node('p', c.angle, 'angle'));
-    head.append(heading, node('span', c.date, 'date')); article.append(head);
-    article.append(node('p', `${c.authorship === 'lead' ? 'Lead author · ' : ''}${c.short_background}`, 'author-connections'));
-    if (c.setting) article.append(node('p', `Study setting · ${c.setting}`, 'author-connections'));
+    const heading = node('div'); heading.append(node('h2', c.author));
+    heading.append(node('p', `${c.country} · ${c.date}`, 'author-connections'));
+    head.append(heading); article.append(head);
     const quote = node('blockquote', undefined, 'quote'); quote.cite = c.url; quote.append(node('p', `“${c.quote}”`)); article.append(quote);
     if (c.translation) article.append(node('p', c.translation, 'translation'));
     article.append(node('p', c.context, 'context'));
@@ -99,33 +160,22 @@ async function start() {
     article.append(tags);
     const actions = node('div', undefined, 'card-actions');
     actions.append(link(c.linkLabel || 'Read the source', c.url));
-    actions.append(button('Link to this passage', 'permalink', async () => {
+    actions.append(button('Link to this entry', 'permalink', async () => {
       const url = new URL(passageURL(c), location.href); history.replaceState(null, '', url);
-      try { await navigator.clipboard.writeText(url.href); toast('Passage link copied'); }
-      catch { toast('Passage link is in the address bar'); }
+      try { await navigator.clipboard.writeText(url.href); toast('Entry link copied'); }
+      catch { toast('Entry link is in the address bar'); }
     }));
     if (c.track) actions.append(button('Listen', 'permalink', () => openTrack(c.track)));
     article.append(actions);
-    const source = node('details', undefined, 'source-note'); source.append(node('summary', 'Sources & context'));
+    const source = node('details', undefined, 'source-note'); source.append(node('summary', 'Sources'));
     const citation = node('p'); citation.append(node('cite', c.work), document.createTextNode(`. ${c.citation}`)); source.append(citation);
-    if (c.note) source.append(node('p', c.note));
-    if (c.background_sources?.length) {
-      const background = node('p');
-      c.background_sources.forEach((url, i) => { if (i) background.append(document.createTextNode(' · ')); background.append(link(i ? 'Further background' : 'Author background', url)); });
-      source.append(background);
+    if (c.background_url) {
+      const background = node('p'); background.append(link('Explore further', c.background_url)); source.append(background);
     }
     article.append(source);
-    if (c.related?.length) {
-      const related = node('div', undefined, 'related');
-      related.append(node('strong', kind === 'research' ? 'Read alongside' : 'In conversation with AI research'));
-      for (const r of c.related) {
-        const target = indexed.get(r.id); if (!target) continue;
-        const p = node('p'); p.append(link(r.label || target.author, passageURL(target)), document.createTextNode(`. ${r.note}`)); related.append(p);
-      }
-      article.append(related);
-    }
     rendered.set(c.id, article); return article;
   }
+  if (kind === 'research') cards.sort((a,b) => Number(b.research_kind === 'ai') - Number(a.research_kind === 'ai'));
   const subsets = kind === 'research' ? [['AI studies', cards.filter(c => c.research_kind === 'ai')], ['Related research', cards.filter(c => c.research_kind !== 'ai')]] : [[null,cards]];
   for (const [title,members] of subsets) {
     if (title) { const heading = node('h2', title, 'study-group'); byId('cards').append(heading); groups.push({heading,members}); }
@@ -139,41 +189,65 @@ async function start() {
   byId('all-count').textContent = cards.length;
   byId('reset').textContent = `Show all ${plural}`;
   if (kind === 'research') {
-    byId('collection-intro').textContent = 'AI studies and related research on repetition, recognition, and judgment. The links to passages are invitations to compare, not claims that the writers predicted these findings.';
+    byId('collection-intro').textContent = 'AI studies and related research on repetition, recognition, and judgment.';
     byId('collection').setAttribute('aria-label','AI and related studies');
   }
   byId('all').addEventListener('click', clear);
   byId('reset').addEventListener('click', clear);
-  byId('surprise').addEventListener('click', () => {
+  byId('entry-index').addEventListener('change', event => {
+    const c = indexed.get(event.target.value); if (c) showEntry(c);
+  });
+  document.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const anchor = event.target.closest('a');
+    if (!anchor || anchor.target === '_blank') return;
+    const url = new URL(anchor.href, location.href);
+    const c = indexed.get(url.hash.slice(1));
+    if (url.origin === location.origin && c?.collection === kind) {
+      event.preventDefault();
+      if (anchor.closest('#listening') && matchMedia('(max-width:850px)').matches) toggleMusic(false);
+      showEntry(c);
+    }
+  });
+  function surprise() {
     const active = cards.filter(c => matches(c));
     const pool = active.length > 1 ? active.filter(c => c !== lastSurprise) : active;
     if (!pool.length) return;
     const c = pool[Math.floor(Math.random() * pool.length)]; lastSurprise = c;
-    const element = rendered.get(c.id); element.focus({preventScroll:true}); element.scrollIntoView({behavior:motion(),block:'start'});
-    history.replaceState(null, '', `#${c.id}`);
-  });
+    showEntry(c);
+  }
+  byId('surprise').addEventListener('click', surprise);
+  byId('arlequin-egg').addEventListener('click', surprise);
   function followHash() {
+    const params = new URL(location.href).searchParams;
+    for (const f of facets) selected[f.id] = new Set((params.get(f.id) || '').split(',').filter(term => term in f.terms));
+    const page = Number(params.get('page'));
+    currentPage = Number.isSafeInteger(page) && page > 0 ? page : 1;
+    apply();
     const c = indexed.get(location.hash.slice(1));
     if (!c) return;
     if (c.collection !== kind) { location.replace(passageURL(c)); return; }
-    clear(); requestAnimationFrame(() => rendered.get(c.id).scrollIntoView({block:'start'}));
+    requestAnimationFrame(() => showEntry(c, false));
   }
   window.addEventListener('hashchange', followHash);
-  apply(); followHash();
+  window.addEventListener('popstate', followHash);
+  followHash();
 }
 let tracks = [];
 let loadedTrack = null;
 function stopPlayer() {
   byId('player').querySelector('audio')?.pause();
   byId('player').replaceChildren(); loadedTrack = null; byId('load-player').hidden = false;
+  byId('stop-music').hidden = true;
 }
 function describeTrack() {
   const t = tracks.find(t => t.id === byId('track').value); if (!t) return;
   stopPlayer(); byId('track-credit').textContent = t.credit;
+  byId('track-context').textContent = t.context;
+  byId('track-entry').textContent = t.id === 'terrapin' ? 'Read the Terrapin Station entry →' : 'Read the connected entry →';
+  byId('track-entry').href = `./#${t.passage}`;
   const links = byId('track-links'); links.replaceChildren();
-  if (t.words_url) links.append(link(t.words_label || 'Lyrics', t.words_url));
   links.append(link(t.type === 'youtube' ? 'Listen on YouTube' : 'Recording & credit', t.type === 'youtube' ? `https://www.youtube.com/watch?v=${t.video}` : t.url));
-  if (t.passage) links.append(link('Read alongside', `./#${t.passage}`));
   if (t.license) links.append(link(t.license, t.license_url));
 }
 function loadPlayer() {
@@ -188,12 +262,18 @@ function loadPlayer() {
     iframe.allow = 'encrypted-media; picture-in-picture; fullscreen'; iframe.referrerPolicy = 'strict-origin-when-cross-origin'; iframe.allowFullscreen = true;
     byId('player').append(iframe);
   }
-  loadedTrack = t.id; byId('load-player').hidden = true;
+  loadedTrack = t.id; byId('load-player').hidden = true; byId('stop-music').hidden = false;
 }
 function openTrack(id) {
   if (!tracks.some(t => t.id === id)) return;
-  byId('listening').open = true; byId('track').value = id; describeTrack(); loadPlayer();
-  byId('listening').scrollIntoView({behavior:motion(),block:'nearest'});
+  toggleMusic(true); byId('track').value = id; describeTrack(); loadPlayer();
+  byId('track').focus({preventScroll:true});
+}
+function toggleMusic(open) {
+  byId('listening').hidden = !open;
+  byId('music-toggle').setAttribute('aria-expanded', String(open));
+  byId('music-toggle').textContent = open ? '♫ Minimize' : (loadedTrack ? '♫ Player' : '♫ Listen');
+  if (!open) byId('music-toggle').focus({preventScroll:true});
 }
 async function startMusic() {
   tracks = await readJSON('music.json'); byId('track').replaceChildren();
@@ -201,7 +281,20 @@ async function startMusic() {
   describeTrack();
   byId('track').addEventListener('change', describeTrack);
   byId('load-player').addEventListener('click', loadPlayer);
-  byId('listening').addEventListener('toggle', () => { if (!byId('listening').open) stopPlayer(); });
 }
+byId('music-toggle').addEventListener('click', () => toggleMusic(byId('listening').hidden));
+byId('close-music').addEventListener('click', () => toggleMusic(false));
+byId('stop-music').addEventListener('click', () => { stopPlayer(); toggleMusic(false); });
+document.addEventListener('keydown', event => { if (event.key === 'Escape' && !byId('listening').hidden) toggleMusic(false); });
 start().catch(error => { console.error(error); byId('count').textContent = 'The collection could not load. Please refresh the page.'; });
 startMusic().catch(error => { console.error(error); byId('track-credit').textContent = 'Recordings could not load. Please refresh the page.'; byId('load-player').hidden = true; });
+const topbar = document.querySelector('.topbar');
+new ResizeObserver(() => document.documentElement.style.setProperty('--header-height', `${topbar.getBoundingClientRect().height}px`)).observe(topbar);
+function updateBackToTop() { byId('back-to-top').hidden = window.scrollY < 400; }
+window.addEventListener('scroll', updateBackToTop, {passive:true});
+byId('back-to-top').addEventListener('click', event => {
+  event.preventDefault();
+  window.scrollTo({top:0, behavior:motion()});
+  byId('page-title').tabIndex = -1; byId('page-title').focus({preventScroll:true});
+});
+updateBackToTop();

@@ -7,60 +7,88 @@
   <meta name="description" content="A curated collection by Lindsey DeWitt Prat. Writers, artists, and thinkers on what the familiar helps us see—and what it can hide.">
   <meta name="theme-color" content="#22223b">
   <link rel="preload" href="assets/ibm-plex-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261130-final8">
+  <script src="app.js?v=20261130-final8" defer></script>
 </head>
-<body data-collection="research">
-  <a class="skip" href="#collection">Skip to passages</a>
-  <header class="topbar" id="page-top">
-    <a class="brand" href="https://inclusiveailab.org/" target="_blank" rel="noopener noreferrer">INCLUSIVE AI LAB</a>
+<body id="page-top" data-collection="research">
+  <a class="skip" href="#collection">Skip to studies</a>
+  <header class="topbar">
+    <div class="site-identity">
+      <a class="brand" href="/">Lindsey DeWitt Prat</a>
+
+    </div>
     <a class="topnote" href="./">The Familiarity Paradox</a>
   </header>
-  <main class="layout">
-    <aside class="intro" aria-labelledby="page-title">
-      <h1 id="page-title">The familiarity <em>paradox</em></h1>
-      <p class="intro-copy">We find comfort in what we recognize. What does that comfort help us see—and what might it hide?</p>
-      <p class="byline">A curated collection by <a href="/bio/">Lindsey DeWitt Prat</a></p>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="curator-credit">Curated lovingly (and subjectively) by <a href="/bio/">Lindsey DeWitt Prat</a></p>
+        <h1 id="page-title">The familiarity <em>paradox</em></h1>
+        <p class="companion-note">A companion to my blog for the <a href="https://inclusiveailab.org/" target="_blank" rel="noopener noreferrer">Inclusive AI Lab</a> <span class="fellowship">· 2026–27 Fellow</span></p>
+        <p class="hero-context">The familiar helps us find our way. It can also make us think we know more than we do. These passages, songs, and studies explore the pleasures and pitfalls of recognition across languages, places, and centuries.</p>
+        <a class="hero-start" href="#collection">Wander through the collection ↓</a>
+      </div>
+      <figure class="hero-art">
+        <a href="./#fatouville" aria-label="Read the Arlequin entry"><img src="assets/arlequin-huquier-gillot.jpg" width="2864" height="2467" alt="An engraving of masked Arlequin on a donkey cart, dressed as an ambassador from the Moon, with other characters gathered around him." fetchpriority="high"></a>
+        <figcaption><a href="./#fatouville">Arlequin’s Moon. “It’s just like here.”</a><span>Gabriel Huquier after Claude Gillot · BnF · Public domain</span></figcaption>
+      </figure>
+    </section>
+    <div class="layout">
+    <aside id="browse" class="intro" aria-labelledby="browse-title">
+      <h2 class="browse-title" id="browse-title">Find a way in</h2>
       <nav class="browse" aria-label="Browse the collection">
         <button id="all" class="all-button" type="button" aria-pressed="true">All passages <span id="all-count"></span></button>
         <div id="facets"></div>
       </nav>
       <div id="active-filters" aria-label="Selected filters"></div>
       <button id="surprise" class="quiet-button" type="button">Surprise me</button>
-      <details class="listening" id="listening">
-        <summary>Listen while you wander</summary>
-        <label class="screen-reader" for="track">Choose a recording</label>
-        <select id="track"><option>Loading recordings…</option></select>
-        <p id="track-credit" class="small"></p>
-        <button id="load-player" class="player-button" type="button">Open player</button>
-        <div id="player"></div>
-        <div id="track-links" class="small"></div>
-      </details>
-      <p class="suggest-shortcut"><a href="#suggest">Suggest an entry</a></p>
+
+      <p class="suggest-shortcut"><a href="https://github.com/ldwttprat/ldwttprat.github.io/issues/new?template=suggest-familiarity-entry.yml" target="_blank" rel="noopener noreferrer" title="Public suggestion form on GitHub; account required">Suggest an entry ↗</a></p>
     </aside>
     <section class="collection" id="collection" aria-label="Passages">
       <nav class="collection-nav" aria-label="Collections">
         <a href="./" data-collection-link="passages">Passages <span></span></a>
         <a href="research.html" data-collection-link="research">AI &amp; related studies <span></span></a>
       </nav>
-      <p class="collection-intro" id="collection-intro">Writers, artists, and thinkers on what the familiar makes possible—and what it can hide.</p>
-      <div class="collection-head"><span id="count" role="status" aria-live="polite">Loading passages…</span></div>
+
+      <h2 class="screen-reader">AI &amp; related studies</h2>
+      <p class="collection-intro" id="collection-intro">Browse by curiosity, follow a connection, or let a song take you somewhere.</p>
+      <div class="collection-head" tabindex="-1" id="reading-top"><span id="count" role="status" aria-live="polite">Loading entries…</span><a class="browse-shortcut" href="#browse">Browse filters ↑</a></div>
+      <label class="index-label" for="entry-index">Jump to an entry</label>
+      <select id="entry-index" class="entry-index"><option value="">Choose a writer or work…</option></select>
+      <nav id="pages-top" class="pagination" aria-label="Entry pages"></nav>
       <div id="empty" hidden><p>No matches for this combination.</p><button id="reset" class="quiet-button" type="button">Show all passages</button></div>
       <div id="cards"></div>
+      <div class="page-ending" id="page-ending">
+        <button id="arlequin-egg" class="arlequin-egg" type="button" aria-label="Follow Arlequin to a surprise entry" title="Follow Arlequin…" hidden><img src="assets/arlequin-front.png" alt="" width="88" height="116" loading="lazy"></button>
+        <nav id="pages-bottom" class="pagination" aria-label="Entry pages, bottom"></nav>
+      </div>
       <noscript><p>This gallery uses JavaScript to display and filter passages. You can also <a href="https://github.com/ldwttprat/ldwttprat.github.io/blob/main/familiarity-paradox/content.json" target="_blank" rel="noopener noreferrer">read the collection on GitHub</a>.</p></noscript>
-      <section class="suggestion" id="suggest"><h2>What belongs here?</h2><p>A passage, a poem, a song? Suggestions across languages are welcome.</p><a class="suggest-link" href="https://github.com/ldwttprat/ldwttprat.github.io/issues/new?template=suggest-familiarity-entry.yml" target="_blank" rel="noopener noreferrer">Suggest an entry</a><p class="small">Opens a short public form on GitHub. A GitHub account is required.</p></section>
-      <section class="closing">
-        <h2>Something to think with</h2>
-        <p>Familiarity can make us feel at home, help us act, or lead us astray. These are personal selections, with commentary to invite further reading.</p>
-        <p>Music selected lovingly and subjectively. I love the Grateful Dead :)</p>
-        <details class="source-note"><summary>About the tags</summary>
-          <p>Counts show passages. Eras follow the original work, with translation dates in the source notes. Geographies describe writers’ documented connections; for studies, they cover the lead author’s institution and the places where the study was carried out. Quotations appear in their original language where a reliable text was available, followed by a translation. They do not assign nationality or make anyone a representative of a region.</p>
+
+    </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <details class="source-note tag-method"><summary>About the tags</summary>
+          <p>Counts show entries in the current collection. Disciplines group related fields so each offers several ways in; combined filters may narrow the selection further. Eras follow the original work, with translation dates in the source notes. Countries beneath names indicate documented author or work connections, not citizenship; historical places use present-day country names. Study locations and participants are described in the commentary. Geography filters also include study locations. Quotations appear in their original language where a reliable text was available, followed by a translation. They do not assign nationality or make anyone a representative of a region.</p>
           <p>Gender follows self-description or documented biography. Women and men include trans women and trans men; nonbinary is used where explicitly described. Collective works and unconfirmed identities are left untagged.</p>
         </details>
+  </footer>
+      <section class="listening" id="listening" aria-labelledby="music-heading" hidden>
+        <div class="music-heading"><h2 id="music-heading">Listen while you wander</h2><button id="close-music" class="close-music" type="button" aria-label="Minimize music player">−</button></div>
+        <p class="small listening-intro">Songs about recognition, surprise, and seeing things anew.</p>
+        <label class="screen-reader" for="track">Choose a recording</label>
+        <select id="track"><option>Loading recordings…</option></select>
+        <p id="track-context" class="small"></p>
+        <a id="track-entry" class="track-entry" href="#hunter-terrapin-storytelling">Read the Terrapin Station entry →</a>
+        <p id="track-credit" class="small"></p>
+        <button id="load-player" class="player-button" type="button">Open player</button>
+        <div id="player"></div>
+        <button id="stop-music" class="quiet-button" type="button" hidden>Stop &amp; close</button>
+        <div id="track-links" class="small"></div>
       </section>
-    </section>
-  </main>
-  <footer class="footer"><a href="/">Lindsey DeWitt Prat</a><a href="https://github.com/ldwttprat/ldwttprat.github.io/edit/main/familiarity-paradox/content.json" target="_blank" rel="noopener noreferrer">Edit the collection on GitHub</a><a href="#page-top">Back to the beginning</a></footer>
+  <button id="music-toggle" class="music-toggle" type="button" aria-expanded="false" aria-controls="listening">♫ Listen</button>
+  <a id="back-to-top" class="back-to-top" href="#page-top" hidden>↑ Back to top</a>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

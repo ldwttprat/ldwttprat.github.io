@@ -18,19 +18,14 @@
       "label": "Disciplines",
       "terms": {
         "literature": "Literature & arts",
+        "poetry": "Poetry",
+        "music": "Music & songwriting",
         "philosophy": "Philosophy",
         "religion": "Religious thought & practice",
         "religious-studies": "Religious studies",
-        "sociology": "Sociology & social theory",
-        "anthropology": "Anthropology",
-        "psychology": "Psychology",
-        "ethology": "Animal behavior",
-        "ai-hci": "AI & human–computer interaction",
-        "business": "Business & economics",
-        "ecology": "Ecology & environment",
-        "poetry": "Poetry",
-        "music": "Music & songwriting",
-        "film": "Film"
+        "society": "Society & culture",
+        "mind-behavior": "Mind, behavior & technology",
+        "ecology": "Ecology & environment"
       }
     },
     {
@@ -60,10 +55,9 @@
       "id": "fatouville",
       "author": "Anne Mauduit de Fatouville",
       "date": "1684",
-      "angle": "A familiar Moon",
       "quote": "C’est tout comme ici.",
       "translation": "“It’s just like here!”",
-      "context": "Arlequin describes his supposed lunar empire in terms his Parisian listeners recognize. The doctor and Colombine respond with the same delighted refrain. Recognition helps the trick succeed.",
+      "context": "In Arlequin, empereur dans la lune, Arlequin describes his supposed lunar empire in terms his Parisian listeners recognize. The doctor and Colombine respond with the same delighted refrain. Recognition helps the trick succeed.",
       "work": "Arlequin, empereur dans la lune",
       "citation": "Scene VIII, 1725 printing, p. 41. English rendering supplied here.",
       "url": "https://www.theatre-classique.fr/pages/pdf/FATOUVILLE_ARLEQUINEMPEREURDANSLALUNE.pdf#page=41",
@@ -87,13 +81,14 @@
       "background_sources": [
         "https://www.larousse.fr/encyclopedie/litterature/Anne_Mauduit_de_Fatouville/173252"
       ],
-      "track": "arlequins"
+      "track": "arlequins",
+      "country": "France",
+      "background_url": "https://www.larousse.fr/encyclopedie/litterature/Anne_Mauduit_de_Fatouville/173252"
     },
     {
       "id": "behn-just-as-tis-here",
       "author": "Aphra Behn",
       "date": "1687",
-      "angle": "The refrain crosses the Channel",
       "quote": "Just, just, as ’tis here.",
       "context": "Three years after Fatouville’s Arlequin, Behn brought the farce to the London stage. Harlequin, disguised as an ambassador from the Moon, describes its drinkers, statesmen, and married couples. Doctor Baliardo answers each report with the same delighted line. Behn’s Moon is corrupt in every way London is, and the Doctor takes the resemblance as proof.",
       "work": "The Emperor of the Moon",
@@ -119,15 +114,16 @@
       "background_sources": [
         "https://archive.org/details/theworksofaphrab10039gut"
       ],
-      "linkLabel": "Read the play"
+      "linkLabel": "Read the play",
+      "country": "United Kingdom",
+      "background_url": "https://archive.org/details/theworksofaphrab10039gut"
     },
     {
       "id": "grace-butterflies",
       "author": "Patricia Grace",
       "date": "1987",
-      "angle": "Who buys the cabbages?",
       "quote": "your teacher, she buy all her cabbages from the supermarket and that’s why.",
-      "context": "A girl writes that she killed butterflies. Her teacher objects that butterflies are beautiful. Back home, her grandparents are tending their vegetables. Her grandfather supplies the missing context—the teacher buys her cabbages. Grace’s tiny story makes a familiar creature change meaning between classroom and garden.",
+      "context": "In Māori writer Patricia Grace’s story, a girl writes that she killed butterflies. Her teacher objects that butterflies are beautiful. Back home, her grandparents are tending their vegetables. Her grandfather supplies the missing context—the teacher buys her cabbages. Grace’s tiny story makes a familiar creature change meaning between classroom and garden.",
       "work": "Butterflies",
       "citation": "Final sentence; 1987 collection, 2017 publisher republication",
       "url": "https://www.penguin.co.nz/article/1607-short-story-club-29-june",
@@ -150,13 +146,14 @@
       },
       "background_sources": [
         "https://www.read-nz.org/writers-files/writer/grace-patricia"
-      ]
+      ],
+      "country": "New Zealand",
+      "background_url": "https://www.read-nz.org/writers-files/writer/grace-patricia"
     },
     {
       "id": "aidoo-girl-who-can",
       "author": "Ama Ata Aidoo",
       "date": "1997",
-      "angle": "What else can legs do?",
       "quote": "Thin legs can run . . . then who knows? . . .",
       "context": "Adjoa’s grandmother worries that the girl’s thin legs will not support childbearing hips. Adjoa becomes a champion runner, and Nana reconsiders. A familiar measure of a girl’s future had narrowed what Nana could imagine for her. Pride in the child’s achievement helps her see another possibility.",
       "work": "The Girl Who Can",
@@ -183,13 +180,14 @@
         "https://www.asawomenscaucus.com/services-7",
         "https://www.amaataaidoocentre.com/about.html"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "Ghana",
+      "background_url": "https://www.amaataaidoocentre.com/about.html"
     },
     {
       "id": "kinney-reset-board",
       "author": "Jeff Kinney",
       "date": "2022",
-      "angle": "Change, then reset",
       "quote": "the characters have to keep acting like they usually do because people watch these things out of order.",
       "context": "Kinney wants his cartoon characters to grow within a story while keeping the traits that readers return for. Rowley’s innocence and Donald Duck’s temper are examples. Returning characters to their usual selves offers continuity and lets viewers enter anywhere, but it also limits the change a serial story can sustain.",
       "work": "Interview on Diary of a Wimpy Kid: Rodrick Rules",
@@ -214,15 +212,16 @@
       },
       "background_sources": [
         "https://wimpykid.com/about-the-author/"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://wimpykid.com/about-the-author/"
     },
     {
       "id": "mitchell-both-sides",
       "author": "Joni Mitchell",
       "date": "1967",
-      "angle": "Knowing the clouds?",
       "quote": "I really don’t know clouds at all",
-      "context": "Clouds first resemble magical landscapes, then interrupt the speaker’s plans. Love and life undergo similar reversals, and old friends become strange. Experience changes the view without yielding complete knowledge. Mitchell’s recurring refrain keeps undoing the confidence that another look might seem to promise.",
+      "context": "In Both Sides, Now, clouds first resemble magical landscapes, then interrupt the speaker’s plans. Love and life undergo similar reversals, and old friends become strange. Experience changes the view without yielding complete knowledge. Mitchell’s recurring refrain keeps undoing the confidence that another look might seem to promise.",
       "work": "Both Sides, Now",
       "citation": "Lyrics and 1967 spoken introductions in Joni Mitchell’s official song archive. Her recording appeared on Clouds (1969).",
       "url": "https://jonimitchell.com/music/song.cfm?id=83",
@@ -248,13 +247,14 @@
         "https://jonimitchell.com/library/view.cfm?id=2042",
         "https://jonimitchell.com/library/view.cfm?id=307"
       ],
-      "track": "both-sides"
+      "track": "both-sides",
+      "country": "Canada / United States",
+      "background_url": "https://jonimitchell.com/library/view.cfm?id=2042"
     },
     {
       "id": "hurston-spyglass",
       "author": "Zora Neale Hurston",
       "date": "1935",
-      "angle": "Distance reveals; belonging gives access",
       "quote": "Then I had to have the spy-glass of Anthropology to look through at that.",
       "context": "Hurston describes growing up so immersed in Black Southern folklore that she could scarcely see it as something to study. College and anthropology gave her another way to look. Returning to Eatonville also depended on familiarity—people knew her. She explains how outside collectors could mistake polite responses for access to people’s lives.",
       "work": "Mules and Men",
@@ -269,7 +269,7 @@
         ],
         "domain": [
           "literature",
-          "anthropology"
+          "society"
         ],
         "geography": [
           "north-america"
@@ -281,13 +281,14 @@
       "background_sources": [
         "https://www.zoranealehurston.com/about/"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "United States",
+      "background_url": "https://www.zoranealehurston.com/about/"
     },
     {
       "id": "zitkala-sa-short-hair",
       "author": "Zitkala-Ša",
       "date": "1900",
-      "angle": "What short hair means",
       "quote": "Among our people, short hair was worn by mourners, and shingled hair by cowards!",
       "context": "On her first day at boarding school, a Dakota girl hears that the staff plan to cut the children’s long hair. For the school this is routine. Her mother has taught her that enemies shingle the hair of captured warriors and that mourners wear theirs short. Her friend says they must submit. She slips away to hide.",
       "work": "The School Days of an Indian Girl",
@@ -312,13 +313,14 @@
       },
       "background_sources": [
         "https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html"
     },
     {
       "id": "wallace-mediated-familiarity",
       "author": "David Foster Wallace",
       "date": "1993",
-      "angle": "Already known, barely seen",
       "quote": "no longer making the strange familiar but making the familiar strange again.",
       "context": "A televised world can seem already known before we encounter its people. Wallace gives fiction the job of restoring strangeness, exposing the shaping consciousness behind an apparently transparent view. His discussion of Jeopardy! makes the task concrete: familiar entertainment can conceal a complicated set of human interactions.",
       "work": "A Conversation with David Foster Wallace",
@@ -344,13 +346,14 @@
       },
       "background_sources": [
         "https://www.amherst.edu/alumni/learn/amherstreads/pastfeatures/2011-features/thepaleking/bio"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://www.amherst.edu/alumni/learn/amherstreads/pastfeatures/2011-features/thepaleking/bio"
     },
     {
       "id": "sarashina-life-from-stories",
       "author": "Sugawara no Takasue no Musume (Takasue’s daughter)",
       "date": "11th century",
-      "angle": "A life learned from stories",
       "quote": "光の源氏の夕顔、宇治の大将の浮舟の女君のやうにこそあらめ",
       "context": "Reading Genji brings a grieving girl comfort and delight. Its passages become so familiar that she knows them by heart; its heroines become models for the woman she expects to be. Looking back, she questions those expectations. The pleasure of inhabiting a story and the risk of letting it script a life sit close together.",
       "work": "The Sarashina Diary",
@@ -377,13 +380,14 @@
         "https://www.imuseum.jp/siryo_chosa_kenkyu/kenkyu/satoshi_narumi/3/465.html"
       ],
       "translation": "“I would be just like the Shining Genji’s Yūgao or the Uji captain’s Ukifune” — translated by Sonja Arntzen and Itō Moriyuki",
-      "linkLabel": "About the translation"
+      "linkLabel": "About the translation",
+      "country": "Japan",
+      "background_url": "https://www.imuseum.jp/siryo_chosa_kenkyu/kenkyu/satoshi_narumi/3/465.html"
     },
     {
       "id": "sor-juana-everyone",
       "author": "Sor Juana Inés de la Cruz",
       "date": "1691",
-      "angle": "Doesn’t everyone do this?",
       "quote": "I believed that it was so with everyone, as well as making verses, until experience taught me otherwise",
       "context": "Sor Juana describes the questions that arose as she watched children’s games, walked through a dormitory, or cooked. This scrutiny was so habitual that she assumed everyone did it. Her defense of women’s learning includes a correction of her own assumption about what other minds are like.",
       "work": "Respuesta a Sor Filotea de la Cruz",
@@ -411,13 +415,14 @@
       "background_sources": [
         "https://www.cervantesvirtual.com/portales/sor_juana_ines_de_la_cruz/autora_apunte/",
         "https://she-philosopher.com/library/juana-kitchen-philosophy_Pt1.html"
-      ]
+      ],
+      "country": "Mexico",
+      "background_url": "https://www.cervantesvirtual.com/portales/sor_juana_ines_de_la_cruz/autora_apunte/"
     },
     {
       "id": "stein-familiar-importance",
       "author": "Gertrude Stein",
       "date": "1940",
-      "angle": "The neighborhood we love",
       "quote": "Familiarity does not breed contempt, anything one does every day is important and imposing",
       "context": "Stein and Gerald Berners collect proverbs they think are wrong. A neighborhood, she suggests, can feel rare and beautiful because we live there. She remembers people facing the loss of their quarter, then adds a complication. After moving, the old streets can look dreary beside the place that has become home.",
       "work": "Paris France",
@@ -443,13 +448,14 @@
       },
       "background_sources": [
         "https://poets.org/poet/gertrude-stein"
-      ]
+      ],
+      "country": "United States / France",
+      "background_url": "https://poets.org/poet/gertrude-stein"
     },
     {
       "id": "taketori-jeweled-branch",
       "author": "Anonymous · The Tale of the Bamboo Cutter",
       "date": "c. 9th–10th century",
-      "angle": "Just as described",
       "quote": "一つの所もあやしき處なく、あやまたずもておはしませり",
       "context": "Asked to bring a jeweled branch from Hōrai, Prince Kuramochi secretly commissions craftsmen to make it. The branch fits the description, and his account of the journey moves Kaguya’s adoptive father to tears. Then the unpaid craftsmen arrive. A story and object that satisfy expectations turn out to have a very different history.",
       "work": "Taketori monogatari / The Tale of the Bamboo Cutter",
@@ -474,13 +480,14 @@
         "https://rmda.kulib.kyoto-u.ac.jp/item/rb00010893/explanation/taketori"
       ],
       "translation": "“’Tis just such as you described, failing in no particular” — translated by F. Victor Dickins (1906)",
-      "linkLabel": "Read the Japanese"
+      "linkLabel": "Read the Japanese",
+      "country": "Japan",
+      "background_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00010893/explanation/taketori"
     },
     {
       "id": "chomei-same-city",
       "author": "Kamo no Chōmei",
       "date": "1212",
-      "angle": "The city looks the same",
       "quote": "所もかはらず、人も多かれど、いにしへ見し人は、二三十人が中に、わづかにひとりふたりなり。",
       "translation": "“The city is the same, the people are as numerous as ever, but of those I used to know, a bare one or two in twenty remain.” — translated by Donald Keene",
       "context": "Chōmei opens with a river whose flow never stops and whose water is never the same. He then looks at the capital. Its houses stand roof beside roof as they always have, and its streets are as crowded as ever. Almost no one he once knew is still there. A place can keep its familiar look while everything in it turns over.",
@@ -508,13 +515,14 @@
       "background_sources": [
         "https://www.aozora.gr.jp/index_pages/person196.html"
       ],
-      "linkLabel": "Read the Japanese"
+      "linkLabel": "Read the Japanese",
+      "country": "Japan",
+      "background_url": "https://www.aozora.gr.jp/index_pages/person196.html"
     },
     {
       "id": "zeami-yesterdays-flower",
       "author": "Zeami Motokiyo",
       "date": "early 15th century",
-      "angle": "Yesterday’s flower",
       "quote": "昨日面白かりつる心慣らい、今日はめづらしからぬによりて、悪しと見るなり。",
       "translation": "“What delighted yesterday has become habit, and today, no longer novel, it looks poor.” — working translation",
       "context": "Zeami tells actors that the flower, the interesting, and the novel are one and the same in an audience’s mind. A performance that charmed yesterday disappoints today for no fault in the playing. The audience has grown used to it. He treats familiarity as something an actor must plan around across a whole career.",
@@ -541,13 +549,14 @@
       "background_sources": [
         "https://kyoten-nohken.ws.hosei.ac.jp/words-of-noh/zeami-densho/"
       ],
-      "linkLabel": "Read the Japanese"
+      "linkLabel": "Read the Japanese",
+      "country": "Japan",
+      "background_url": "https://kyoten-nohken.ws.hosei.ac.jp/words-of-noh/zeami-densho/"
     },
     {
       "id": "analects-warm-old-know-new",
       "author": "Confucius, as portrayed in the Analects",
       "date": "Ancient China",
-      "angle": "Old learning, new understanding",
       "quote": "溫故而知新，可以為師矣。",
       "context": "Old learning gets another turn. Zhu Xi glossed 溫 as going back over what one has already heard and drawing it out. In this saying, a teacher earns the role by reviewing the old while coming to know something new. Repetition alone does not meet the qualification.",
       "work": "Analects 2.11",
@@ -571,13 +580,14 @@
       "background_sources": [
         "https://hdl.handle.net/2022/23420"
       ],
-      "translation": "“A person who can bring new warmth to the old while understanding the new is worthy to take as a teacher.” — translated by Robert Eno"
+      "translation": "“A person who can bring new warmth to the old while understanding the new is worthy to take as a teacher.” — translated by Robert Eno",
+      "country": "China",
+      "background_url": "https://hdl.handle.net/2022/23420"
     },
     {
       "id": "jiayu-orchid-room",
       "author": "Kongzi jiayu (compiled text)",
       "date": "Han dynasty or earlier",
-      "angle": "The room of orchids",
       "quote": "與善人居，如入芝蘭之室，久而不聞其香；即與之化矣。",
       "translation": "“Live with good people and it is like entering a room of orchids. After a while you no longer smell the fragrance, for you have been changed along with it.” — working translation",
       "context": "Confucius predicts that one disciple will improve and another decline because of the company each keeps. The saying comes in a pair. Its second half sends the reader into a salt-fish shop, where the stench also fades. A person stops noticing a surrounding at the moment it has finished changing them.",
@@ -602,13 +612,14 @@
       "background_sources": [
         "https://zh.wikisource.org/wiki/孔子家語"
       ],
-      "linkLabel": "Read the Chinese"
+      "linkLabel": "Read the Chinese",
+      "country": "China",
+      "background_url": "https://zh.wikisource.org/wiki/孔子家語"
     },
     {
       "id": "zhuangzi-well-frog",
       "author": "Zhuangzi (composite text)",
       "date": "c. 4th–2nd century BCE",
-      "angle": "The frog’s well",
       "quote": "井鼃不可以語於海者，拘於墟也。",
       "translation": "“You can’t discuss the ocean with a well frog—he’s limited by the space he lives in.” — translated by Burton Watson",
       "context": "The god of the North Sea explains to the River Lord why some conversations cannot happen. A summer insect cannot discuss ice, and a scholar bound by his doctrines cannot discuss the Way. Later in the chapter a frog boasts of his well to a sea turtle, who cannot fit one foot inside. The well gives the frog real delight and no measure of scale.",
@@ -634,13 +645,14 @@
       "background_sources": [
         "https://plato.stanford.edu/entries/zhuangzi/"
       ],
-      "linkLabel": "Read the Chinese"
+      "linkLabel": "Read the Chinese",
+      "country": "China",
+      "background_url": "https://plato.stanford.edu/entries/zhuangzi/"
     },
     {
       "id": "udana-elephant",
       "author": "Udāna 6.4 (Pali canon)",
       "date": "Early Buddhist text · date uncertain",
-      "angle": "An elephant is like a pot",
       "quote": "Viggayha naṁ vivadanti, janā ekaṅgadassino.",
       "translation": "“Arguing, they dispute, / the folk who see just one part.” — translated by Bhikkhu Sujato",
       "context": "A king has men who were blind from birth each shown one part of an elephant. Each names it after a household object he knows, a pot or a winnowing fan or a plow or a broom, and they come to blows. The Buddha tells the story about rival ascetics who each insist that their view alone is true. A comparison drawn from familiar things hardens into a claim about the whole.",
@@ -665,13 +677,14 @@
       "background_sources": [
         "https://suttacentral.net/ud"
       ],
-      "linkLabel": "Read the Pali and English"
+      "linkLabel": "Read the Pali and English",
+      "country": "India",
+      "background_url": "https://suttacentral.net/ud"
     },
     {
       "id": "sangare-familiar-rhythm",
       "author": "Oumou Sangaré",
       "date": "1998",
-      "angle": "Familiar rhythm, different message",
       "quote": "Je me base sur le rythme car je ne veux pas créer quelque chose à laquelle les oreilles ne sont pas habituées.",
       "context": "Sangaré starts with rhythms her listeners already know, then writes her own words over them. Familiar music gives new messages a way in. Later in the same interview, she calls for women to learn their rights and challenges polygamy. Musical continuity and social change can work together.",
       "work": "À l’écoute d’Oumou Sangaré",
@@ -698,13 +711,14 @@
         "https://www.worldcircuit.co.uk/artists/oumou-sangare/"
       ],
       "translation": "“I base it on the rhythm because I don’t want to create something that people’s ears aren’t used to.” — translation for this collection",
-      "track": "fadjamou"
+      "track": "fadjamou",
+      "country": "Mali",
+      "background_url": "https://www.worldcircuit.co.uk/artists/oumou-sangare/"
     },
     {
       "id": "dylan-learning-vernacular",
       "author": "Bob Dylan",
       "date": "2017",
-      "angle": "A vocabulary for invention",
       "quote": "By listening to all the early folk artists and singing the songs yourself, you pick up the vernacular.",
       "context": "Dylan learns the language of folk music by listening and singing. Familiar melodies, phrases, and narrative patterns become resources for songs nobody has heard before. He describes entering an unfamiliar musical world, then acquiring the repertoire and judgment to compose within it.",
       "work": "Nobel Lecture",
@@ -731,13 +745,14 @@
       "background_sources": [
         "https://www.nobelprize.org/uploads/2018/06/bio-bibl-40.pdf",
         "https://www.pulitzer.org/winners/bob-dylan"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://www.nobelprize.org/uploads/2018/06/bio-bibl-40.pdf"
     },
     {
       "id": "fagunwa-wrong-tree",
       "author": "D. O. Fagunwa",
       "date": "1930s / 2013 translation",
-      "angle": "The wrong tree",
       "quote": "that I had camped at his feet was not enough, I had to climb the head of the unoffending man.",
       "context": "A hunter makes a fire beneath a tree and settles down with a yam. When strange traders arrive, he climbs the tree for safety—onto their ruler’s head. Fagunwa turns ordinary camping habits into a comic insult. The hunter’s experience and spells help him escape; they do not prevent the mistake.",
       "work": "Forest of a Thousand Daemons",
@@ -763,13 +778,14 @@
       "background_sources": [
         "https://www.psh.ibi.uw.edu.pl/myth-survey/item/777"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "Nigeria",
+      "background_url": "https://www.psh.ibi.uw.edu.pl/myth-survey/item/777"
     },
     {
       "id": "mistral-perpetual-newcomer",
       "author": "Gabriela Mistral",
       "date": "1938",
-      "angle": "A lifetime as a newcomer",
       "quote": "Vivirá entre nosotros ochenta años,\npero siempre será como si llega,",
       "translation": "She’ll live among us eighty years,\nyet always seem newly arrived. (English rendering supplied here.)",
       "context": "The neighbors describe a woman whose speech, prayers, and plants unsettle their familiar world. They imagine her living among them for eighty years without ceasing to seem foreign. Mistral gives their judgment a collective voice. Long acquaintance need not produce belonging when people keep interpreting a neighbor through the category of the stranger.",
@@ -796,13 +812,14 @@
       "background_sources": [
         "https://www.memoriachilena.gob.cl/602/w3-article-3429.html",
         "https://www.mgmistral.gob.cl/colecciones/hitos-de-la-vida-de-gabriela-mistral/gabriela-mistral-primera-consul-chilena"
-      ]
+      ],
+      "country": "Chile",
+      "background_url": "https://www.memoriachilena.gob.cl/602/w3-article-3429.html"
     },
     {
       "id": "alok-familiar-absurdity",
       "author": "ALOK",
       "date": "2023",
-      "angle": "Who looks absurd?",
       "quote": "You think I look absurd? What’s absurd is a world that genders inanimate objects and emotions.",
       "context": "ALOK turns the joke around. A colorful outfit attracts stares, while everyday rules that assign gender to clothes and feelings pass as ordinary. In this travel interview, humor helps the performer question those rules and make room for more ways of moving through the world.",
       "work": "Talking Gender Fluidity, Travel, and a Texas Childhood With Alok Vaid-Menon",
@@ -829,13 +846,14 @@
       "background_sources": [
         "https://magazineantidote.com/alok-vaid-menon-interview/",
         "https://www.afar.com/magazine/an-interview-with-alok-vaid-menon-on-identity-queerness-and-travel"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://magazineantidote.com/alok-vaid-menon-interview/"
     },
     {
       "id": "wolfe-group-codes",
       "author": "Tom Wolfe",
       "date": "1968",
-      "angle": "Whose ordinary?",
       "quote": "this is nothing special, just the usual, the usual in the head world of San Francisco",
       "context": "What looks outrageous from the pavement is routine inside the Pranksters' truck. Wolfe’s own smart New York clothes fare differently in San Francisco: his polished shoes mark him as an outsider. The opening keeps shifting the observer, showing how quickly the ordinary becomes strange when its social setting changes.",
       "work": "The Electric Kool-Aid Acid Test",
@@ -850,7 +868,7 @@
         ],
         "domain": [
           "literature",
-          "sociology"
+          "society"
         ],
         "geography": [
           "north-america"
@@ -861,15 +879,16 @@
       },
       "background_sources": [
         "https://www.neh.gov/about/awards/jefferson-lecture/tom-wolfe-biography"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://www.neh.gov/about/awards/jefferson-lecture/tom-wolfe-biography"
     },
     {
       "id": "hunter-terrapin-storytelling",
       "author": "Robert Hunter",
       "date": "1977",
-      "angle": "A world made familiar in song",
       "quote": "till things we’ve never seen will seem familiar",
-      "context": "Around a fire, a storyteller makes an imagined scene feel recognizable. Yet Hunter’s song leaves the listeners to judge the sailor’s choice; the storyteller declines to settle it for them. Familiarity invites us into the story without supplying a final answer.",
+      "context": "In “Lady With a Fan,” the opening of Terrapin Station, a storyteller around a fire makes an imagined scene feel recognizable. Yet Hunter’s song leaves the listeners to judge the sailor’s choice; the storyteller declines to settle it for them. Familiarity invites us into the story without supplying a final answer.",
       "work": "Terrapin Station / Lady With a Fan; extended Terrapin suite",
       "citation": "Lady With a Fan, opening firelight passage; official lyrics for three sung sections of the 1977 album version",
       "url": "https://jerrygarcia.com/song/terrapin-station/",
@@ -895,19 +914,13 @@
         "https://www.dead.net/band/robert-hunter"
       ],
       "track": "terrapin",
-      "related": [
-        {
-          "id": "whelan-carlon-verisimilitude",
-          "label": "Choosing to play along",
-          "note": "A study of a bot-filled forum describes people knowingly participating in a fiction. That choice offers a comparison with Hunter’s listeners."
-        }
-      ]
+      "country": "United States",
+      "background_url": "https://www.dead.net/band/robert-hunter"
     },
     {
       "id": "garcia-improvisation",
       "author": "Jerry Garcia",
       "date": "1992",
-      "angle": "Returning for something different",
       "quote": "They know that it’s gonna be different every night.",
       "context": "Garcia describes listeners returning night after night because the music will change. A continuing relationship with the band makes room for an experience that cannot be repeated exactly. He also admits that a performance the musicians find difficult can be the audience’s favorite. Familiarity provides expectations without settling the outcome.",
       "work": "Jerry Garcia on Improvisation: The On the Edge Interview",
@@ -932,16 +945,17 @@
       },
       "background_sources": [
         "https://jerrygarcia.com/jerrys-story/"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://jerrygarcia.com/jerrys-story/"
     },
     {
       "id": "parra-seventeen-again",
       "author": "Violeta Parra",
       "date": "1960s",
-      "angle": "A beginner again",
       "quote": "sin ser sabio competente",
       "translation": "“without being a learned expert” — working translation",
-      "context": "Parra’s speaker has lived long enough to know better, yet love makes her a beginner again. She tries to read its signs without an expert’s command. The song returns her to the vulnerability and possibility of youth. Experience does not settle what something means; an encounter can change how a familiar life feels.",
+      "context": "In Volver a los diecisiete, Parra’s speaker has lived long enough to know better, yet love makes her a beginner again. She tries to read its signs without an expert’s command. The song returns her to the vulnerability and possibility of youth. Experience does not settle what something means; an encounter can change how a familiar life feels.",
       "work": "Volver a los diecisiete",
       "citation": "Las últimas composiciones (1966). Text in Poesía, p. 48, reproduced by the Universidad de Valparaíso in its second Guía de ejercicios de medicina narrativa, p. 37.",
       "url": "https://medicina.uv.cl/images/segundaguiamedicinanarrativa.pdf#page=37",
@@ -966,13 +980,14 @@
       "background_sources": [
         "https://www.cclm.cl/exposicion/violeta-canto-al-alma/"
       ],
-      "track": "parra"
+      "track": "parra",
+      "country": "Chile",
+      "background_url": "https://www.cclm.cl/exposicion/violeta-canto-al-alma/"
     },
     {
       "id": "rumi-elephant-dark",
       "author": "Jalal al-Din Rumi",
       "date": "13th century",
-      "angle": "An elephant in the dark",
       "quote": "گفت همچون ناودانست این نهاد",
       "context": "Visitors meet an elephant in a dark room and identify what they touch through things they know—a drainpipe, a fan, a pillar. Their familiar comparisons turn partial contact into confident answers. Rumi carries the joke into a Sufi argument about the limits of ordinary perception.",
       "work": "Mathnawi III, 1259–1274",
@@ -999,13 +1014,14 @@
       "background_sources": [
         "https://www.loc.gov/exhibits/thousand-years-of-the-persian-book/classical-persian-poetry.html"
       ],
-      "translation": "He said, “This being is like a drain pipe.” — translated by Ibrahim Gamard"
+      "translation": "He said, “This being is like a drain pipe.” — translated by Ibrahim Gamard",
+      "country": "Türkiye",
+      "background_url": "https://www.loc.gov/exhibits/thousand-years-of-the-persian-book/classical-persian-poetry.html"
     },
     {
       "id": "yanshou-wonhyo-water",
       "author": "Yongming Yanshou, on Wŏnhyo",
       "date": "961",
-      "angle": "Sweet water in the dark",
       "quote": "故知美惡在我，實非水乎。",
       "translation": "“So I know that sweet and foul are in me. They are surely not in the water.” — working translation",
       "context": "Wŏnhyo, a seventh-century Korean monk, shelters for the night on his way to Tang China. Thirsty in the dark, he scoops water from a pool beside him and finds it delicious. By daylight he sees that it was fluid from a corpse. The same taste reverses once he knows its source. Later tellings turn the pool into a skull.",
@@ -1032,13 +1048,14 @@
       "background_sources": [
         "https://plato.stanford.edu/entries/korean-buddhism/"
       ],
-      "linkLabel": "Read the Chinese"
+      "linkLabel": "Read the Chinese",
+      "country": "China",
+      "background_url": "https://plato.stanford.edu/entries/korean-buddhism/"
     },
     {
       "id": "tuwhare-hotere",
       "author": "Hone Tuwhare",
       "date": "1970",
-      "angle": "First, another feed of mussels",
       "quote": "Like, I have to think about it, man",
       "context": "Tuwhare addresses Hotere’s abstract paintings with appetite and bewilderment. Lines, columns, and a bright circle prompt talk of mussels, cigarettes, and cards. Familiar conversation gives him a way to stay with an unfamiliar visual experience. The joke makes room for attention and affection without pretending that understanding comes instantly.",
       "work": "Hotere",
@@ -1064,13 +1081,14 @@
       "background_sources": [
         "https://teara.govt.nz/en/biographies/6t1/tuwhare-hone"
       ],
-      "translation": "“Inā rā, me tino wānanga e tōhoa, e mara” — Māori translation by Patu Hohepa"
+      "translation": "“Inā rā, me tino wānanga e tōhoa, e mara” — Māori translation by Patu Hohepa",
+      "country": "New Zealand",
+      "background_url": "https://teara.govt.nz/en/biographies/6t1/tuwhare-hone"
     },
     {
       "id": "emezi-nigerian-english",
       "author": "Akwaeke Emezi",
       "date": "2018",
-      "angle": "The word looks familiar. Its job is different.",
       "quote": "A lot of it just looks on the surface like it’s American or British English, but it’s not.",
       "context": "An editor sees a missing word; Emezi sees Nigerian English. In their example, traditional works as a noun for clothing. Its familiar spelling disguises a different grammatical job. Emezi describes protecting that usage while deciding when extra context helps readers, including other Nigerians who do not speak Igbo.",
       "work": "A Spirit Born into a Human Body: Talking with Akwaeke Emezi",
@@ -1097,13 +1115,14 @@
       "background_sources": [
         "https://therumpus.net/2018/02/21/the-rumpus-interview-with-akwaeke-emezi/",
         "https://www.akwaeke.com/biography"
-      ]
+      ],
+      "country": "Nigeria / United States",
+      "background_url": "https://www.akwaeke.com/biography"
     },
     {
       "id": "kidjo-rock-african",
       "author": "Angélique Kidjo",
       "date": "2018",
-      "angle": "Familiar to whom?",
       "quote": "Initially, it felt strange to me. People said it was Rock and Roll, but it felt African somehow.",
       "context": "Kidjo heard African musical patterns in Talking Heads at a Paris party. Other listeners dismissed the connection. Decades later, she reworked the album with African percussion and voices. Familiarity helped her hear a relationship that others’ expectations obscured; the same record carried different histories for different listeners.",
       "work": "Remain in Light artist statement and Afropop interview",
@@ -1128,13 +1147,14 @@
       },
       "background_sources": [
         "https://www.kidjo.com/biography"
-      ]
+      ],
+      "country": "Benin / France / United States",
+      "background_url": "https://www.kidjo.com/biography"
     },
     {
       "id": "parton-glam-expectations",
       "author": "Dolly Parton",
       "date": "2022",
-      "angle": "The look that fooled them",
       "quote": "They thought I looked cheap, but I patterned my look after the town tramp and everybody said she was trash.",
       "context": "Parton saw glamour where other people saw cheapness. Advisers warned that her appearance would keep anyone from taking her seriously. She kept it. In an earlier interview, she described using men’s underestimation to her business advantage. A familiar stereotype could mislead its audience while giving its supposed victim room to act.",
       "work": "Dolly Parton Is Burning Up, Not Burning Out",
@@ -1160,13 +1180,14 @@
       "background_sources": [
         "https://www.paramountpressexpress.com/cbs-news-and-stations/releases/?view=21440"
       ],
-      "linkLabel": "Read the transcript"
+      "linkLabel": "Read the transcript",
+      "country": "United States",
+      "background_url": "https://www.paramountpressexpress.com/cbs-news-and-stations/releases/?view=21440"
     },
     {
       "id": "byrne-familiar-surprise",
       "author": "David Byrne",
       "date": "2004",
-      "angle": "A little recognition, a little surprise",
       "quote": "I can sometimes write something that has a certain amount of familiarity but that also has a certain level of surprise",
       "context": "Byrne hopes to give listeners enough recognition for a song to connect and enough surprise to carry them beyond the ordinary. In the interview, he discusses his enjoyment of simple pop alongside experiments with unfamiliar forms. Familiarity can make invention approachable.",
       "work": "Interview with David Byrne",
@@ -1192,15 +1213,16 @@
       },
       "background_sources": [
         "https://www.pacegallery.com/artists/david-byrne/?locale=en"
-      ]
+      ],
+      "country": "United Kingdom / United States",
+      "background_url": "https://www.pacegallery.com/artists/david-byrne/?locale=en"
     },
     {
       "id": "tagore-known-stranger",
       "author": "Rabindranath Tagore",
       "date": "1895 / 1917 translation",
-      "angle": "Knowing a stranger",
       "quote": "আমি চিনি গো চিনি তোমারে, ওগো বিদেশিনী",
-      "context": "The singer recognizes a woman who lives across the sea, in the seasons and in his own heart. Tagore later recalled how a song heard in childhood helped him imagine this stranger, and how melody carried the words beyond their literal sense. Music makes an unfamiliar presence intimate without explaining it away.",
+      "context": "In Ami chini go chini tomare, the singer recognizes a woman who lives across the sea, in the seasons and in his own heart. Tagore later recalled how a song heard in childhood helped him imagine this stranger, and how melody carried the words beyond their literal sense. Music makes an unfamiliar presence intimate without explaining it away.",
       "work": "Ami chini go chini tomare",
       "citation": "Song composed in 1895. Opening line quoted in My Reminiscences, chapter 31, “An Essay on Music,” translated by Surendranath Tagore (1917), pp. 206–207.",
       "url": "https://www.gutenberg.org/files/22217/22217-h/22217-h.htm",
@@ -1226,13 +1248,14 @@
         "https://www.rabindratirtha-wbhidcoltd.co.in/Rabisarani/search"
       ],
       "track": "tagore",
-      "translation": "“I know you, O Woman from the strange land!” — translated by Surendranath Tagore"
+      "translation": "“I know you, O Woman from the strange land!” — translated by Surendranath Tagore",
+      "country": "India / Bangladesh",
+      "background_url": "https://www.rabindratirtha-wbhidcoltd.co.in/Rabisarani/search"
     },
     {
       "id": "richter-musical-conventions",
       "author": "Max Richter",
       "date": "2017",
-      "angle": "Learning to hear",
       "quote": "All music is just a collision of sounds until you know its internal conventions and understand the nuances.",
       "context": "Listening can be learned. Richter connects musical understanding to exposure and contrasts audiences' responses in concert halls and on screen.",
       "work": "It’s time Britain embraced classical heritage, says Taboo composer",
@@ -1257,13 +1280,14 @@
       },
       "background_sources": [
         "https://www.elbphilharmonie.de/en/mediatheque/elbphilharmonie-talk-with-max-richter/621"
-      ]
+      ],
+      "country": "Germany / United Kingdom",
+      "background_url": "https://www.elbphilharmonie.de/en/mediatheque/elbphilharmonie-talk-with-max-richter/621"
     },
     {
       "id": "riaz-unwelcome-resemblance",
       "author": "Fahmida Riaz",
       "date": "1996 / 2015 translation",
-      "angle": "An unwelcome resemblance",
       "quote": "تم بالکل ہم جیسے نکلے",
       "context": "Riaz addresses Indians about a political pattern she recognizes from Pakistan. Her sarcastic congratulations make the resemblance uncomfortable. The poem mocks repeated praise of a glorious past and the practiced refusal to notice present dangers. Familiar national stories can help people avoid recognizing the neighbor’s mistakes in their own politics.",
       "work": "Tum bilkul hum jaise nikle",
@@ -1289,13 +1313,14 @@
       "background_sources": [
         "https://www.rekhta.org/poets/fahmida-riaz/profile"
       ],
-      "translation": "“Turned out you were just like us.” — translated by Shabana Mir"
+      "translation": "“Turned out you were just like us.” — translated by Shabana Mir",
+      "country": "Pakistan / India",
+      "background_url": "https://www.rekhta.org/poets/fahmida-riaz/profile"
     },
     {
       "id": "dharker-right-word",
       "author": "Imtiaz Dharker",
       "date": "2006",
-      "angle": "A familiar face changes the description",
       "quote": "a boy who looks like your son, too.",
       "context": "One figure waits outside a door. The speaker tries familiar political labels, and each produces a different account of the person in the shadows. Then the figure resembles the speaker’s child—and the reader’s. The speaker opens the door and offers food. Recognition changes the encounter, while the earlier descriptions expose how much a label can decide in advance.",
       "work": "The right word",
@@ -1323,13 +1348,14 @@
         "https://www.bloodaxebooks.com/ecs/category/imtiaz-dharker",
         "https://poetryarchive.org/poet/imtiaz-dharker/"
       ],
-      "linkLabel": "Read the poem"
+      "linkLabel": "Read the poem",
+      "country": "Pakistan / United Kingdom / India",
+      "background_url": "https://www.bloodaxebooks.com/ecs/category/imtiaz-dharker"
     },
     {
       "id": "lopatin-thriller",
       "author": "Daniel Lopatin / Oneohtrix Point Never",
       "date": "2014",
-      "angle": "Familiar enough to unsettle",
       "quote": "Thrillers rely on certain archetypes and our familiarity with them is quietly driving all of the tension.",
       "context": "Familiarity can make us uneasy. Lopatin describes thriller conventions working beneath a viewer’s attention, building tension because the patterns are already known. A score can strengthen that effect without announcing itself. Elsewhere in the interview, he describes taking existing sounds and discovering uses that their original settings did not invite.",
       "work": "Oneohtrix Point Never goes intergalactic",
@@ -1344,7 +1370,7 @@
         ],
         "domain": [
           "music",
-          "film"
+          "literature"
         ],
         "geography": [
           "north-america"
@@ -1356,12 +1382,13 @@
       "background_sources": [
         "https://daily.redbullmusicacademy.com/2012/04/oneohtrix-interview/",
         "https://www.umusicpub.com/uk/artists/oneohtrix-point-never"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://www.umusicpub.com/uk/artists/oneohtrix-point-never"
     },
     {
       "id": "wainaina-reader-familiarity",
       "author": "Binyavanga Wainaina",
-      "angle": "Recognition without a stereotype",
       "date": "2011",
       "quote": "I like the idea of readers feeling a familiarity, whether it's with Africa or childhood....",
       "context": "Wainaina welcomes a reader’s sense of recognition while resisting expectations that his writing represent an entire continent. The interview connects these pressures to publishing and funding.",
@@ -1388,13 +1415,14 @@
       },
       "background_sources": [
         "https://literaturfestival.com/en/authors/binyavanga-wainaina/"
-      ]
+      ],
+      "country": "Kenya",
+      "background_url": "https://literaturfestival.com/en/authors/binyavanga-wainaina/"
     },
     {
       "id": "longfellow-nearby-romance",
       "author": "Henry Wadsworth Longfellow",
       "date": "1849",
-      "angle": "The story next door",
       "quote": "for the familiar seems trivial, and only the distant and unknown completely fill and satisfy the mind.",
       "context": "Churchill searches the past for a great story while overlooking Alice’s suffering close to home. Yet he notices the winter landscape in exquisite detail. His failure of attention is selective. A romance he hopes to write about elsewhere has unfolded among people he knows.",
       "work": "Kavanagh, a Tale",
@@ -1419,12 +1447,13 @@
       },
       "background_sources": [
         "https://poets.org/poet/henry-wadsworth-longfellow"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://poets.org/poet/henry-wadsworth-longfellow"
     },
     {
       "id": "suzuki-beginners-mind",
       "author": "Shunryū Suzuki",
-      "angle": "Old friends, new feeling",
       "date": "1970 / 2020",
       "quote": "you will receive them as old friends, even though you appreciate them with new feeling.",
       "context": "Suzuki describes receiving what we encounter with both recognition and freshness. He warns that hearing only an echo of existing opinions prevents us from accepting things as they are.",
@@ -1452,13 +1481,14 @@
       "background_sources": [
         "https://www.shunryusuzuki.com/detail1?ID=301",
         "https://www.cuke.com/ZIRH/anecdotes/0-introduction.htm"
-      ]
+      ],
+      "country": "Japan",
+      "background_url": "https://www.shunryusuzuki.com/detail1?ID=301"
     },
     {
       "id": "dewitt-prat-perception-of-purity",
       "author": "Lindsey DeWitt Prat",
       "date": "2016",
-      "angle": "The mountain people expect",
       "quote": "even when the sacred realm is not entirely pure, the perception that it is so (rather than observable realities) remains foremost in the imagination.",
       "context": "Ōminesan, a sacred mountain in Nara, bars women from its main peak. Signboards defend the ban as religious tradition, yet in 2016 the signs were less than fifty years old. Dorogawa, the village at the boundary, has never matched the pure realm visitors picture. The familiar image of a timeless mountain holds anyway, and it outlasts what anyone can observe there.",
       "work": "Envisioning and Observing Women’s Exclusion from Sacred Mountains in Japan",
@@ -1486,13 +1516,14 @@
       "background_sources": [
         "https://lindseydewittprat.com/"
       ],
-      "linkLabel": "Read the article"
+      "linkLabel": "Read the article",
+      "country": "United States / France",
+      "background_url": "https://lindseydewittprat.com/"
     },
     {
       "id": "james",
       "author": "William James",
       "date": "1879 / 1882",
-      "angle": "Familiarity as explanation",
       "quote": "This means that none of our explanations are complete. They subsume things under heads wider or more familiar…",
       "context": "James considers the appeal and the limits of classifying things. An explanation gathers particulars under a common category, while leaving other features of each thing outside its account.",
       "work": "The Sentiment of Rationality",
@@ -1506,7 +1537,8 @@
           "nineteenth"
         ],
         "domain": [
-          "philosophy"
+          "philosophy",
+          "mind-behavior"
         ],
         "geography": [
           "north-america"
@@ -1518,19 +1550,13 @@
       "background_sources": [
         "https://plato.stanford.edu/entries/james/"
       ],
-      "related": [
-        {
-          "id": "grinfeld-ai-images",
-          "label": "Repetition and credibility",
-          "note": "Grinfeld and colleagues test whether prior exposure changes judgments of AI images. James’s account offers a different question about the satisfaction of a familiar explanation."
-        }
-      ]
+      "country": "United States",
+      "background_url": "https://plato.stanford.edu/entries/james/"
     },
     {
       "id": "mahmood",
       "author": "Saba Mahmood",
       "date": "2001",
-      "angle": "Learning to act spontaneously",
       "quote": "Yet conscious training in the habituation of virtues itself was undertaken, paradoxically, to make consciousness redundant to the practice of these virtues.",
       "context": "Among participants in Cairo’s women’s mosque movement, the desire to pray is something to cultivate. Mahmood describes deliberate training through which prayer becomes habitual, alongside continued attention to intention and conduct. She uses this pedagogy to question Bourdieu’s emphasis on the unconscious acquisition of dispositions. Habit here is an ethical accomplishment that still calls for vigilance.",
       "work": "Rehearsed Spontaneity and the Conventionality of Ritual: Disciplines of Ṣalāt",
@@ -1546,7 +1572,7 @@
           "contemporary"
         ],
         "domain": [
-          "anthropology",
+          "society",
           "religious-studies"
         ],
         "geography": [
@@ -1560,13 +1586,14 @@
       },
       "background_sources": [
         "https://anthropology.berkeley.edu/news/obituary-dr-saba-mahmood-1962-2018"
-      ]
+      ],
+      "country": "Pakistan / United States",
+      "background_url": "https://anthropology.berkeley.edu/news/obituary-dr-saba-mahmood-1962-2018"
     },
     {
       "id": "maathai-changing-perspectives",
       "author": "Wangari Maathai",
       "date": "2010",
-      "angle": "The landscape we learn to call normal",
       "quote": "To the younger generation, however, the hillsides are lush and green precisely because of the coffee and tea bushes.",
       "context": "Maathai describes Kenyan hillsides where cash crops have replaced indigenous vegetation. Younger people can see abundant greenery and accept depleted rivers as normal because that is the landscape they have known. She sets this local view beside longer histories and views from above, asking what each perspective helps people recognize and protect.",
       "work": "Replenishing the Earth: Spiritual Values for Healing Ourselves and the World",
@@ -1592,13 +1619,14 @@
       },
       "background_sources": [
         "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142"
-      ]
+      ],
+      "country": "Kenya",
+      "background_url": "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142"
     },
     {
       "id": "aristotle",
       "author": "Aristotle",
       "date": "4th century BCE",
-      "angle": "The pleasure of a likeness",
       "quote": "διὰ γὰρ τοῦτο χαίρουσι τὰς εἰκόνας ὁρῶντες, ὅτι συμβαίνει θεωροῦντας μανθάνειν καὶ συλλογίζεσθαι τί ἕκαστον",
       "context": "Aristotle connects the enjoyment of representations to recognizing what they depict. His next clause adds a condition. A viewer who has never seen the subject enjoys the workmanship or the color, and the likeness gives no pleasure of its own. Recognition depends on prior acquaintance.",
       "work": "Poetics",
@@ -1627,13 +1655,14 @@
         "https://plato.stanford.edu/entries/aristotle/",
         "https://plato.stanford.edu/entries/aristotle-aesthetics/#Poe"
       ],
-      "translation": "“Seeing a likeness is pleasurable, because in contemplating it, people come to understand (manthanein) through inference, what each of its details are…” — translation quoted in Pierre Destrée, “Aristotle’s Aesthetics”"
+      "translation": "“Seeing a likeness is pleasurable, because in contemplating it, people come to understand (manthanein) through inference, what each of its details are…” — translation quoted in Pierre Destrée, “Aristotle’s Aesthetics”",
+      "country": "Greece",
+      "background_url": "https://plato.stanford.edu/entries/aristotle/"
     },
     {
       "id": "aesop-fox-lion",
       "author": "Aesopic fable (anonymous)",
       "date": "Ancient Greek · date uncertain",
-      "angle": "The third time she met the lion",
       "quote": "ἡ συνήθεια καὶ τὰ φοβερὰ τῶν πραγμάτων καταπραΰνει.",
       "translation": "“familiarity makes it easy to confront even frightening situations.” — translated by Laura Gibbs",
       "context": "A fox who has never seen a lion nearly dies of fright at their first meeting. The second time she is afraid, though less. The third time she walks up and talks to him. The Greek moral says that habit calms what frightens us. English retellings often give this fable the moral “familiarity breeds contempt.” The Greek says nothing about contempt.",
@@ -1658,13 +1687,14 @@
       "background_sources": [
         "https://web.archive.org/web/2023/http://mythfolklore.net/aesopica/perry/10.htm"
       ],
-      "linkLabel": "Read the Greek"
+      "linkLabel": "Read the Greek",
+      "country": "Greece",
+      "background_url": "https://web.archive.org/web/2023/http://mythfolklore.net/aesopica/perry/10.htm"
     },
     {
       "id": "anzaldua-homecoming-alienation",
       "author": "Gloria Anzaldúa",
       "date": "1987",
-      "angle": "Homecoming and alienation together",
       "quote": "When watching Mexican movies, I felt a sense of homecoming as well as alienation.",
       "context": "Mexican films gave Anzaldúa a sense of belonging, but she had also learned that these films and familiar forms of music were beneath people expected to succeed. She could feel shame about the music while her feet still moved to it. Familiarity sustains attachment alongside an internalized judgment against that attachment.",
       "work": "Borderlands/La Frontera: The New Mestiza",
@@ -1679,7 +1709,7 @@
         ],
         "domain": [
           "literature",
-          "sociology"
+          "society"
         ],
         "geography": [
           "north-america"
@@ -1691,13 +1721,14 @@
       "background_sources": [
         "https://gloriaeanzaldua.com/about/"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "United States",
+      "background_url": "https://gloriaeanzaldua.com/about/"
     },
     {
       "id": "lorde-litany",
       "author": "Audre Lorde",
       "date": "1978",
-      "angle": "An illusion of safety",
       "quote": "learning to be afraid with our mother’s milk\nfor by this weapon\nthis illusion of some safety to be found",
       "context": "Lorde writes for people who were taught fear so early that it came with their mother’s milk. The fear promises safety, and she names it a weapon that others hoped would keep them silent. The poem goes on to list how fear follows every condition, speech and silence alike. She concludes that it is better to speak.",
       "work": "A Litany for Survival",
@@ -1723,13 +1754,14 @@
       "background_sources": [
         "https://www.poetryfoundation.org/poets/audre-lorde"
       ],
-      "linkLabel": "Read the poem"
+      "linkLabel": "Read the poem",
+      "country": "United States",
+      "background_url": "https://www.poetryfoundation.org/poets/audre-lorde"
     },
     {
       "id": "rich-unspeakable",
       "author": "Adrienne Rich",
       "date": "1979",
-      "angle": "From unspoken to unspeakable",
       "quote": "whatever is buried in the memory by the collapse of meaning under an inadequate or lying language—this will become, not merely unspoken, but unspeakable.",
       "context": "Rich lists the ways an experience drops out of a shared record. It goes unnamed, it is left out of biographies and letters, or it is called by another name. The language people are used to cannot hold it. What no one says for long enough becomes something no one can say.",
       "work": "On Lies, Secrets, and Silence: Selected Prose 1966–1978",
@@ -1755,13 +1787,14 @@
       "background_sources": [
         "https://jwa.org/blog/adriennerich"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "United States",
+      "background_url": "https://jwa.org/blog/adriennerich"
     },
     {
       "id": "ramdass-family-religion",
       "author": "Ram Dass",
       "date": "Posted 2016 · talk undated",
-      "angle": "Coming back to the familiar",
       "quote": "the last places you end up getting conscious are with your family, and usually in your original religious tradition.",
       "context": "Spiritual discovery can feel easier far from home. Ram Dass describes people recognizing beauty in an unfamiliar tradition while rejecting comparable rituals in their own. Old obligations and emotional reactions can make the familiar difficult to see afresh. Returning becomes possible when inherited practice is approached with renewed participation.",
       "work": "Playing your Part in Family and Religion, Part One",
@@ -1787,13 +1820,14 @@
       "background_sources": [
         "https://www.ramdass.org/obituary-ram-dass/",
         "https://www.ramdass.org/on-playing-your-part-in-family-and-religion-part-one/"
-      ]
+      ],
+      "country": "United States / India",
+      "background_url": "https://www.ramdass.org/obituary-ram-dass/"
     },
     {
       "id": "eco",
       "author": "Umberto Eco",
       "date": "1985",
-      "angle": "The comfort of anticipation",
       "quote": "The series consoles us (the consumers) because it rewards our ability to foresee",
       "context": "Recurring narrative patterns let audiences anticipate events and credit their own perceptiveness. Eco also explores the artistic pleasure of recognizing variations within a familiar structure.",
       "work": "Innovation & Repetition: Between Modern & Postmodern Aesthetics",
@@ -1818,13 +1852,14 @@
       },
       "background_sources": [
         "https://www.unibo.it/en/university/who-we-are/our-history/famous-people-and-students/umberto-eco-1"
-      ]
+      ],
+      "country": "Italy",
+      "background_url": "https://www.unibo.it/en/university/who-we-are/our-history/famous-people-and-students/umberto-eco-1"
     },
     {
       "id": "tawada",
       "author": "Yoko Tawada",
       "date": "2025 translation",
-      "angle": "A category becomes strange",
       "quote": "I never thought anything of it when I lived there, but it now struck me as odd.",
       "context": "Asked about the division between Japanese literature and world literature, Tawada notices its implication that Japan stands outside the world. A once ordinary classification becomes strange when considered from elsewhere.",
       "work": "Exophony",
@@ -1849,13 +1884,14 @@
       },
       "background_sources": [
         "https://ilcs.sas.ac.uk/research-centres/centre-study-contemporary-womens-writing-ccww/ccww-author-pages/german/yoko-tawada"
-      ]
+      ],
+      "country": "Japan",
+      "background_url": "https://ilcs.sas.ac.uk/research-centres/centre-study-contemporary-womens-writing-ccww/ccww-author-pages/german/yoko-tawada"
     },
     {
       "id": "shklovsky-seeing-again",
       "author": "Viktor Shklovsky",
       "date": "1917/1919",
-      "angle": "Seeing takes time",
       "quote": "Целью искусства является дать ощущение вещи, как видение, а не как узнавание",
       "context": "Routine lets us recognize things without attending to them. Shklovsky asks art to interrupt that economy, making perception take time. His examples include Tolstoy’s unsettling descriptions of accepted practices. Yet strangeness depends on context: ordinary speech can disrupt an elevated literary style, and a once-startling device can itself become routine.",
       "work": "Art, as Device",
@@ -1882,13 +1918,14 @@
       "background_sources": [
         "https://api.pageplace.de/preview/DT0400.9781501310409_A29974059/preview-9781501310409_A29974059.pdf"
       ],
-      "translation": "“The goal of art is to create the sensation of seeing, and not merely recognizing, things;” — translated by Alexandra Berlina"
+      "translation": "“The goal of art is to create the sensation of seeing, and not merely recognizing, things;” — translated by Alexandra Berlina",
+      "country": "Russia",
+      "background_url": "https://api.pageplace.de/preview/DT0400.9781501310409_A29974059/preview-9781501310409_A29974059.pdf"
     },
     {
       "id": "oyewumi-invention-women",
       "author": "Oyèrónkẹ́ Oyěwùmí",
       "date": "1997",
-      "angle": "When the category precedes the observation",
       "quote": "Gender, like beauty, is often in the eye of the beholder.",
       "context": "Oyěwùmí began with a project on gender in a Yoruba community, then questioned whether its guiding categories came from that community at all. She argues that researchers can import familiar Western assumptions about bodies and hierarchy into their descriptions of Òyó-Yorùbá life. A seemingly self-evident category can help produce the social reality it claims to describe.",
       "work": "The Invention of Women: Making an African Sense of Western Gender Discourses",
@@ -1902,7 +1939,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "sociology"
+          "society"
         ],
         "geography": [
           "africa"
@@ -1913,13 +1950,14 @@
       },
       "background_sources": [
         "https://www.journals.codesria.org/index.php/codesriabulletin/en/article/view/1973"
-      ]
+      ],
+      "country": "Nigeria",
+      "background_url": "https://www.journals.codesria.org/index.php/codesriabulletin/en/article/view/1973"
     },
     {
       "id": "tagawa",
       "author": "Tagawa Shun’ei",
       "date": "2001 / 2009",
-      "angle": "The everyday goes unnoticed",
       "quote": "our everyday selves are nothing other than part of our everyday scenery",
       "context": "Tagawa asks why ordinary conduct slips past self-examination. In his account of Yogācāra Buddhism, the habits we scarcely notice help shape who we become.",
       "work": "Living Yogācāra: An Introduction to Consciousness-Only Buddhism",
@@ -1946,13 +1984,14 @@
       "background_sources": [
         "https://wisdomexperience.org/product/living-yogacara/",
         "https://www.sekigaku.net/sg/lecturer/535"
-      ]
+      ],
+      "country": "Japan",
+      "background_url": "https://wisdomexperience.org/product/living-yogacara/"
     },
     {
       "id": "mori-uncanny-valley",
       "author": "Mori Masahiro 森政弘",
       "date": "1970",
-      "angle": "Was the valley one of familiarity?",
       "quote": "筆者は、ロボットの外観をより人間に近づけるという登山の道程においてそのロボットに対して人間がいだく親和感に、この谷のような関係があることに気がついた。",
       "translation": "“I have noticed that, in climbing toward the goal of making robots appear human, our affinity for them increases until we come to a valley … which I call the uncanny valley.” — translated by Karl F. MacDorman and Norri Kageki (2012)",
       "context": "Mori proposed that people warm to a robot as it comes to look more human, until a near-human appearance turns eerie. A prosthetic hand that looks real becomes unsettling in a handshake. His word for the warmth is 親和感 (shinwakan). The first English translation in 2005 called it “familiarity,” and the authorized 2012 translation changed it to “affinity.” Much of the English discussion of the valley grew from the first choice.",
@@ -1967,7 +2006,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "asia"
@@ -1979,13 +2018,14 @@
       "background_sources": [
         "https://web.archive.org/web/20120712091046/http://www.getrobo.com/getrobo_blog/2012/06/the-uncanny-valley-by-masahiro-mori.html"
       ],
-      "linkLabel": "Read the English translation"
+      "linkLabel": "Read the English translation",
+      "country": "Japan",
+      "background_url": "https://web.archive.org/web/20120712091046/http://www.getrobo.com/getrobo_blog/2012/06/the-uncanny-valley-by-masahiro-mori.html"
     },
     {
       "id": "smith-insider-research",
       "author": "Linda Tuhiwai Smith",
       "date": "1999",
-      "angle": "Familiar people, changed relationships",
       "quote": "One of the difficult risks insider researchers take is to ‘test’ their own taken-for-granted views about their community.",
       "context": "Smith researched a Māori language nest in which she was already a mother and participant. Visiting women she knew as a researcher, she found spotless homes, prepared food, and children already bathed for bed. Familiar cultural practices helped her recognize that she was being received formally as an outsider. Belonging did not remove the need to negotiate trust.",
       "work": "Decolonizing Methodologies: Research and Indigenous Peoples",
@@ -1999,7 +2039,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "sociology"
+          "society"
         ],
         "geography": [
           "oceania"
@@ -2011,13 +2051,14 @@
       "background_sources": [
         "https://waitangitribunal.govt.nz/en/about/about-the-waitangi-tribunal/tribunal/professor-linda-tuhiwai-smith-cnzm"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "New Zealand",
+      "background_url": "https://waitangitribunal.govt.nz/en/about/about-the-waitangi-tribunal/tribunal/professor-linda-tuhiwai-smith-cnzm"
     },
     {
       "id": "bourdieu-practice",
       "author": "Pierre Bourdieu",
       "date": "1980 / 1990",
-      "angle": "When practical confidence stops fitting",
       "quote": "dispositions durables, capables de survivre aux conditions économiques et sociales de leur propre production",
       "context": "Repeated experience develops a practical feel for situations, allowing people to act without calculating every move. Those dispositions can persist after circumstances change. Bourdieu describes this persistence as a source of both adaptation and misadaptation.",
       "work": "The Logic of Practice",
@@ -2031,7 +2072,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "sociology"
+          "society"
         ],
         "geography": [
           "europe"
@@ -2044,13 +2085,14 @@
         "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
       ],
       "linkLabel": "About the book",
-      "translation": "“durable dispositions that can outlive the economic and social conditions in which they were produced” — translated by Richard Nice"
+      "translation": "“durable dispositions that can outlive the economic and social conditions in which they were produced” — translated by Richard Nice",
+      "country": "France",
+      "background_url": "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
     },
     {
       "id": "bourdieu-distinction",
       "author": "Pierre Bourdieu",
       "date": "1979 / 1984",
-      "angle": "When acquired ease looks innate",
       "quote": "converting differences in the mode of acquisition of culture into differences of nature",
       "context": "Familiarity with cultural works and practices can produce real fluency. Yet the ease acquired through childhood immersion can conceal its history. Socially cultivated confidence then passes for an innate gift, helping inherited advantages appear deserved.",
       "work": "Distinction: A Social Critique of the Judgement of Taste",
@@ -2064,7 +2106,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "sociology"
+          "society"
         ],
         "geography": [
           "europe"
@@ -2076,13 +2118,14 @@
       "background_sources": [
         "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "France",
+      "background_url": "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
     },
     {
       "id": "lugones",
       "author": "María Lugones",
       "date": "1987",
-      "angle": "Too much at ease",
       "quote": "I take this maximal way of being at ease to be somewhat dangerous",
       "context": "Lugones distinguishes ease through fluency, shared norms, loving bonds, and common history. Having all these comforts in one social world can discourage the movement across worlds that loving perception requires.",
       "work": "Playfulness, ‘World’-Travelling, and Loving Perception",
@@ -2097,7 +2140,7 @@
         ],
         "domain": [
           "philosophy",
-          "sociology"
+          "society"
         ],
         "geography": [
           "latin-america-caribbean"
@@ -2109,12 +2152,13 @@
       "background_sources": [
         "https://www.binghamton.edu/news/story/2580/thought-and-practice-maria-lugones-leaves-a-global-legacy/"
       ],
-      "linkLabel": "Read the article"
+      "linkLabel": "Read the article",
+      "country": "Argentina",
+      "background_url": "https://www.binghamton.edu/news/story/2580/thought-and-practice-maria-lugones-leaves-a-global-legacy/"
     },
     {
       "id": "mingyur-familiar-freedom",
       "author": "Yongey Mingyur Rinpoche & Eric Swanson",
-      "angle": "When freedom feels unfamiliar",
       "date": "2007",
       "quote": "Familiarity is just a thought, however, or sometimes a feeling.",
       "context": "After introducing mantra practice, Mingyur describes how freedom can feel unpleasant when familiar constraints have become reassuring. The same chapter uses familiar sensory experience and practice to support meditation.",
@@ -2144,13 +2188,14 @@
         "https://www.tergarsangha.org/en/our-teacher/yongey-mingyur-rinpoche/detailed-biography",
         "https://www.penguinrandomhouse.com/books/115218/the-joy-of-living-by-yongey-mingyur-rinpoche-and-eric-swanson/",
         "https://www.penguinrandomhouseretail.com/author/?authorid=73401"
-      ]
+      ],
+      "country": "Nepal / United States",
+      "background_url": "https://www.tergarsangha.org/en/our-teacher/yongey-mingyur-rinpoche/detailed-biography"
     },
     {
       "id": "pema-chodron-hooked",
       "author": "Pema Chödrön",
       "date": "2003",
-      "angle": "Discomfort mistaken for comfort",
       "quote": "This is how we weaken the patterns that keep us hooked into discomfort that we mistake as comfort.",
       "context": "A criticism can set off a familiar response before we notice what happened. Chödrön describes how the relief associated with that response can keep us repeating it. Her instruction is to practice staying with the initial unease, with kindness toward ourselves, before following the urge to act.",
       "work": "How We Get Hooked and How We Get Unhooked",
@@ -2175,13 +2220,14 @@
       },
       "background_sources": [
         "https://pemachodronfoundation.org/about/"
-      ]
+      ],
+      "country": "United States / Canada",
+      "background_url": "https://pemachodronfoundation.org/about/"
     },
     {
       "id": "douglas",
       "author": "Mary Douglas",
       "date": "1966",
-      "angle": "Examining our filters",
       "quote": "Is it possible to force attention into less habitual tracks? Can we even examine the filtering mechanism itself?",
       "context": "Douglas describes how learned patterns give perception coherence while filtering out discordant information. She also considers how ambiguity can stimulate a revision of those patterns.",
       "work": "Purity and Danger",
@@ -2196,7 +2242,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "anthropology",
+          "society",
           "religious-studies"
         ],
         "geography": [
@@ -2208,13 +2254,14 @@
       },
       "background_sources": [
         "https://www.ucl.ac.uk/population-health-sciences/sites/population_health_sciences/files/ucl_female_firsts_brochure.pdf"
-      ]
+      ],
+      "country": "United Kingdom",
+      "background_url": "https://www.ucl.ac.uk/population-health-sciences/sites/population_health_sciences/files/ucl_female_firsts_brochure.pdf"
     },
     {
       "id": "miner-nacirema",
       "author": "Horace Miner",
       "date": "1956",
-      "angle": "A small bundle of hog hairs",
       "quote": "the ritual consists of inserting a small bundle of hog hairs into the mouth, along with certain magical powders",
       "context": "Miner describes the body rituals of a people he calls the Nacirema in the voice of an ethnographer among strangers. The ritual here is toothbrushing, and Nacirema is American spelled backward. His parody turns the anthropologist’s distance on his own readers’ bathrooms. Daily hygiene looks exotic once someone writes it up that way.",
       "work": "Body Ritual among the Nacirema",
@@ -2228,7 +2275,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "anthropology"
+          "society"
         ],
         "geography": [
           "north-america"
@@ -2240,13 +2287,14 @@
       "background_sources": [
         "https://doi.org/10.1525/aa.1956.58.3.02a00080"
       ],
-      "linkLabel": "Read the article"
+      "linkLabel": "Read the article",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1525/aa.1956.58.3.02a00080"
     },
     {
       "id": "arendt-cliches",
       "author": "Hannah Arendt",
       "date": "1971",
-      "angle": "What stock phrases protect us from",
       "quote": "Clichés, stock phrases, adherence to conventional, standardized codes of expression and conduct have the socially recognized function of protecting us against reality",
       "context": "Arendt had watched Adolf Eichmann answer every question at his trial in ready-made phrases. She concluded that such phrases do a job for everyone. Each event and fact asks for a person’s thinking attention, and familiar formulas turn the request away. She adds that no one could answer every such claim, and that Eichmann seemed to know of none.",
       "work": "Thinking and Moral Considerations",
@@ -2273,13 +2321,14 @@
       "background_sources": [
         "https://plato.stanford.edu/entries/arendt/"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "Germany / United States",
+      "background_url": "https://plato.stanford.edu/entries/arendt/"
     },
     {
       "id": "adichie-single-story",
       "author": "Chimamanda Ngozi Adichie",
       "date": "2009",
-      "angle": "Recognition shaped by repeated stories",
       "quote": "show a people as one thing, as only one thing, over and over again, and that is what they become.",
       "context": "Adichie describes how repeated stories can narrow what people expect to encounter. She includes her own assumptions about poorer Nigerians and Mexicans alongside other people’s expectations of Africa. The power to make one account definitive matters as much as its repetition.",
       "work": "The Danger of a Single Story",
@@ -2305,19 +2354,13 @@
       "background_sources": [
         "https://www.chimamanda.com/about/"
       ],
-      "related": [
-        {
-          "id": "dash-ai-paraphrases",
-          "label": "Repeated stories and apparent consensus",
-          "note": "Dash and colleagues test how AI paraphrases affect perceived consensus. The repetition is measured; Adichie’s lecture addresses a broader political problem."
-        }
-      ]
+      "country": "Nigeria",
+      "background_url": "https://www.chimamanda.com/about/"
     },
     {
       "id": "lewis",
       "author": "C. S. Lewis",
       "date": "1964",
-      "angle": "When habit frees attention",
       "quote": "it ‘works’ best—when, through long familiarity, we don’t have to think about it.",
       "context": "Lewis is describing a church service. Familiar words and actions can free worshipers’ attention for worship itself. Through practice, the form of an activity can recede from conscious attention.",
       "work": "Letters to Malcolm: Chiefly on Prayer",
@@ -2344,13 +2387,14 @@
       },
       "background_sources": [
         "https://www.cslewis.org/resource/cslewis/"
-      ]
+      ],
+      "country": "Ireland / United Kingdom",
+      "background_url": "https://www.cslewis.org/resource/cslewis/"
     },
     {
       "id": "kimmerer-speaking-nature",
       "author": "Robin Wall Kimmerer",
       "date": "2017",
-      "angle": "Ordinary grammar, altered relationships",
       "quote": "Can we unlearn the language of objectification and throw off colonized thought? Can we make a new world with new words?",
       "context": "Kimmerer asks students to revisit a familiar place while changing the words they use for its living inhabitants. Her experience learning Potawatomi leads her to examine the English habit of calling a tree “it.” She considers how everyday grammar can support—or interrupt—relationships with the living world.",
       "work": "Speaking of Nature",
@@ -2376,13 +2420,14 @@
       },
       "background_sources": [
         "https://www.esf.edu/bemighty/discover/kimmerer-cnpe/index.php"
-      ]
+      ],
+      "country": "United States",
+      "background_url": "https://www.esf.edu/bemighty/discover/kimmerer-cnpe/index.php"
     },
     {
       "id": "silko-deceptive-moonlight",
       "author": "Leslie Marmon Silko",
       "date": "1977",
-      "angle": "As visible as in daylight",
       "quote": "he realized how deceptive the moonlight was; exposed root tips and dark rocks waited in deep shadows cast by the moon.",
       "context": "Tayo has just cut a rancher’s fence to recover his uncle’s stolen cattle, and he has been thinking about the lie that let him doubt a white man could be the thief. The moon is bright, and the hills give off a silvery illusion that everything is as visible as in daylight. Then his mare stumbles. A scene that looks fully lit still hides the ground.",
       "work": "Ceremony",
@@ -2408,13 +2453,14 @@
       "background_sources": [
         "https://openlibrary.org/works/OL2004614W"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "United States",
+      "background_url": "https://openlibrary.org/works/OL2004614W"
     },
     {
       "id": "simpson-fairly-normalized",
       "author": "Leanne Betasamosake Simpson",
       "date": "2017",
-      "angle": "Normal enough to miss",
       "quote": "To be honest, most of this is fairly normalized, and unless there is a particular aggression or violence involved in the incident, I often don’t even notice.",
       "context": "Simpson describes time on the land with the elder Doug Williams. They run into police, game wardens, and settlers who keep their own watch. She admits that the surveillance has become ordinary enough that she often misses it. Williams’s stories of the 1923 Williams Treaty bring back the history that her habituation had let slip from view.",
       "work": "As We Have Always Done: Indigenous Freedom through Radical Resistance",
@@ -2428,7 +2474,7 @@
           "contemporary"
         ],
         "domain": [
-          "sociology",
+          "society",
           "ecology"
         ],
         "geography": [
@@ -2441,13 +2487,14 @@
       "background_sources": [
         "https://doi.org/10.5749/j.ctt1pwt77c"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "Canada",
+      "background_url": "https://doi.org/10.5749/j.ctt1pwt77c"
     },
     {
       "id": "diaz-first-water",
       "author": "Natalie Diaz",
       "date": "2020",
-      "angle": "This is not metaphor",
       "quote": "Inyech ‘Aha Makavch ithuum",
       "translation": "“The river runs through the middle of my body.” — Diaz’s own rendering in the poem",
       "context": "Diaz gives her people’s name in Mojave, then in English, and calls the English a poor translation, like all translations. She expects American readers to file the image under surrealism or magical realism. She insists that it is no metaphor. A reader’s familiar literary categories can turn a statement about a dammed river and a people into decoration.",
@@ -2474,13 +2521,14 @@
       "background_sources": [
         "https://emergencemagazine.org/poem/the-first-water-is-the-body/"
       ],
-      "linkLabel": "Read the poem"
+      "linkLabel": "Read the poem",
+      "country": "United States",
+      "background_url": "https://emergencemagazine.org/poem/the-first-water-is-the-body/"
     },
     {
       "id": "huxley-middle-distance",
       "author": "Aldous Huxley",
       "date": "1956",
-      "angle": "The distance we know",
       "quote": "Nature at the middle distance is familiar—so familiar that we are deluded into believing that we really know what it is all about.",
       "context": "Huxley asks what changes when a painter moves very close to a leaf or very far from a human figure. Ordinary scale lets the world feel settled and understood. A shift in scale can unsettle that confidence and allow a small living thing to command attention on its own terms.",
       "work": "Heaven & Hell",
@@ -2507,13 +2555,14 @@
       },
       "background_sources": [
         "https://poets.org/poet/aldous-huxley"
-      ]
+      ],
+      "country": "United Kingdom / United States",
+      "background_url": "https://poets.org/poet/aldous-huxley"
     },
     {
       "id": "mernissi-size-six",
       "author": "Fatema Mernissi",
       "date": "2001",
-      "angle": "Compared to what?",
       "quote": "I am too big compared to what?",
       "context": "A department-store assistant tells Mernissi that her hips are too large. The assistant treats standard clothing sizes as obvious; Mernissi had taken Moroccan compliments about her hips as evidence of a much wider consensus. Their conversation exposes how a local expectation can pass for a universal measure of beauty.",
       "work": "Scheherazade Goes West: Different Cultures, Different Harems",
@@ -2528,7 +2577,7 @@
         ],
         "domain": [
           "literature",
-          "sociology"
+          "society"
         ],
         "geography": [
           "africa"
@@ -2540,19 +2589,13 @@
       "background_sources": [
         "https://fatemamernissi.com/about-us"
       ],
-      "related": [
-        {
-          "id": "bourdieu-distinction",
-          "label": "Pierre Bourdieu · learned taste",
-          "note": "Mernissi later draws on Bourdieu’s account of symbolic violence; her encounter also exposes her own expectations about beauty."
-        }
-      ]
+      "country": "Morocco",
+      "background_url": "https://fatemamernissi.com/about-us"
     },
     {
       "id": "saadawi-tropical-forest",
       "author": "Nawal El Saadawi",
       "date": "1997",
-      "angle": "Rules, measures, laws, and criteria",
       "quote": "difficult to understand by the Western mind accustomed to rules, measures, laws and criteria. We are a tropical forest or desert with its excitement and its dangers.",
       "context": "El Saadawi tells an audience concerned with North–South relations that people in the South are a product of many different things at once. Observers trained on fixed measures find that hard to read. She asks them to lean less on established theories and more on living, observing, listening, and learning from experience.",
       "work": "The Enigmatic South: Different Stages of Development",
@@ -2566,7 +2609,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "sociology",
+          "society",
           "literature"
         ],
         "geography": [
@@ -2579,13 +2622,14 @@
       "background_sources": [
         "https://openlibrary.org/works/OL1602162W"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "Egypt",
+      "background_url": "https://openlibrary.org/works/OL1602162W"
     },
     {
       "id": "nietzsche",
       "author": "Friedrich Nietzsche",
       "date": "1887",
-      "angle": "Facing the familiar",
       "quote": "während es fast etwas Widerspruchsvolles und Widersinniges ist, das Nicht-Fremde überhaupt als Objekt nehmen zu wollen …",
       "context": "Nietzsche questions the reassurance of explaining unfamiliar things through familiar ones. Werner Stegmaier interprets this as a challenge to make what we already know into a problem worth examining.",
       "work": "The Gay Science",
@@ -2612,13 +2656,14 @@
       "background_sources": [
         "https://plato.stanford.edu/entries/nietzsche/"
       ],
-      "translation": "“while it is nearly contradictory and absurd even to want to take the non-strange as one’s object…” — as quoted in Werner Stegmaier, “Fearless Findings”"
+      "translation": "“while it is nearly contradictory and absurd even to want to take the non-strange as one’s object…” — as quoted in Werner Stegmaier, “Fearless Findings”",
+      "country": "Germany",
+      "background_url": "https://plato.stanford.edu/entries/nietzsche/"
     },
     {
       "id": "sand-ploughmans-chant",
       "author": "George Sand",
       "date": "1846",
-      "angle": "The only song for that hour",
       "quote": "quand on s’est habitué à l’entendre, on ne conçoit pas qu’un autre chant pût s’élever à ces heures et dans ces lieux-là",
       "translation": "“anybody, once accustomed to hear it, cannot conceive of another song taking its place at the same hour and in the same place” — translated by Jane Minot Sedgwick and Ellery Sedgwick (1894)",
       "context": "Sand describes the chant that ox-drivers in Berry sing to their teams. It breaks the rules of musical art, and she calls it impossible to write down. A listener who has grown used to it can imagine no other sound for that place and hour. Habit here has made an odd music belong.",
@@ -2646,13 +2691,14 @@
       "background_sources": [
         "https://fr.wikisource.org/wiki/Auteur:George_Sand"
       ],
-      "linkLabel": "Read the French"
+      "linkLabel": "Read the French",
+      "country": "France",
+      "background_url": "https://fr.wikisource.org/wiki/Auteur:George_Sand"
     },
     {
       "id": "rizal-demon-of-comparisons",
       "author": "José Rizal",
       "date": "1887",
-      "angle": "The demon of comparisons",
       "quote": "el demonio de las comparaciones le puso delante de los jardines botánicos de Europa",
       "translation": "“the demon of comparison brought before his mind the Botanical Gardens of Europe” — translated by Charles Derbyshire (1912)",
       "context": "Ibarra returns to Manila after seven years in Europe and rides through streets he knew as a boy. The botanical garden chases away his happy memories, because he now sees the gardens of Europe laid over it. A second familiarity has settled on top of the first, and he cannot look at home without it.",
@@ -2679,13 +2725,14 @@
       "background_sources": [
         "https://es.wikisource.org/wiki/Autor:José_Rizal"
       ],
-      "linkLabel": "Read the Spanish"
+      "linkLabel": "Read the Spanish",
+      "country": "Philippines",
+      "background_url": "https://es.wikisource.org/wiki/Autor:José_Rizal"
     },
     {
       "id": "kartini-used-to-it",
       "author": "Raden Adjeng Kartini",
       "date": "1900",
-      "angle": "So used to it",
       "quote": "Ze zijn er al zoo aan gewend, dat zij er niets meer in vinden, maar dat neemt niet weg, dat die vrouwen er ontzettend onder lijden.",
       "translation": "“They are already so used to it that they see nothing in it any more, but that does not change the fact that those women suffer terribly under it.” — working translation",
       "context": "Kartini, writing from Java to a Dutch friend, describes polygamy in the households of the Javanese nobility. People around her have stopped seeing anything in it. She insists that the women’s suffering has not stopped with the noticing.",
@@ -2701,7 +2748,7 @@
         ],
         "domain": [
           "literature",
-          "sociology"
+          "society"
         ],
         "geography": [
           "asia"
@@ -2713,13 +2760,14 @@
       "background_sources": [
         "https://archive.org/details/doorduisternisto35220gut"
       ],
-      "linkLabel": "Read the Dutch"
+      "linkLabel": "Read the Dutch",
+      "country": "Indonesia",
+      "background_url": "https://archive.org/details/doorduisternisto35220gut"
     },
     {
       "id": "dangarembga-happy-surface",
       "author": "Tsitsi Dangarembga",
       "date": "2013",
-      "angle": "What a recognizable smile can conceal",
       "quote": "Because if someone smiles at you it does not mean they’re happy.",
       "context": "Dangarembga explains why she wanted to question the image of the “happy African.” In the life of her character Tambudzai, apparent compliance can coexist with rage, fear, and injury. Her literary task is to make readers consider the person and the system behind a reassuring appearance.",
       "work": "An Interview with Tsitsi Dangarembga",
@@ -2744,13 +2792,14 @@
       },
       "background_sources": [
         "https://brickmag.com/an-interview-with-tsitsi-dangarembga/"
-      ]
+      ],
+      "country": "Zimbabwe",
+      "background_url": "https://brickmag.com/an-interview-with-tsitsi-dangarembga/"
     },
     {
       "id": "castellanos-another-way",
       "author": "Rosario Castellanos",
       "date": "1985 collection",
-      "angle": "Beyond the available models",
       "quote": "Otro modo de ser humano y libre.",
       "context": "Castellanos invokes well-known fictional women, writers, and religious figures, then refuses their lives as an exhaustive set of possibilities. The poem’s closing demand leaves the alternative open. Familiar examples can furnish a language for thinking about a life while also narrowing what one imagines possible.",
       "work": "Meditación en el umbral",
@@ -2777,13 +2826,14 @@
       },
       "background_sources": [
         "https://coordinaciongenero.unam.mx/2021/05/rosario-castellanos-otro-modo-de-ser/"
-      ]
+      ],
+      "country": "Mexico",
+      "background_url": "https://coordinaciongenero.unam.mx/2021/05/rosario-castellanos-otro-modo-de-ser/"
     },
     {
       "id": "lispector-amor",
       "author": "Clarice Lispector",
       "date": "1960",
-      "angle": "The kitchen after the tram",
       "quote": "Mesmo as coisas que existiam antes do acontecimento estavam agora de sobreaviso, tinham um ar mais hostil, perecível...",
       "translation": "“Even the things that existed before this event were now wary, had a more hostile, perishable aspect …” — translated by Katrina Dodson",
       "context": "From a tram, Ana sees a blind man chewing gum. Nothing else happens. Her groceries, her street, and her well-ordered household come loose from the meanings she had given them. Lispector shows how much work a familiar domestic world had been doing to keep her steady.",
@@ -2810,16 +2860,17 @@
       "background_sources": [
         "https://site.claricelispector.ims.com.br/livro/lacos-de-familia/"
       ],
-      "linkLabel": "Read the story in English"
+      "linkLabel": "Read the story in English",
+      "country": "Brazil",
+      "background_url": "https://site.claricelispector.ims.com.br/livro/lacos-de-familia/"
     },
     {
       "id": "glissant-opacity",
       "author": "Édouard Glissant",
       "date": "1990",
-      "angle": "The right not to be understood",
       "quote": "au droit à l’opacité, qui n’est pas l’enfermement dans une autarcie impénétrable, mais la subsistance dans une singularité non réductible",
       "translation": "“the right to opacity that is not enclosure within an impenetrable autarchy but subsistence within an irreducible singularity” — translated by Betsy Wing",
-      "context": "Glissant argues that understanding, as Western thought has practiced it, asks other people to become transparent and then measures them on a scale already in hand. He asks for a right to opacity. People can live and work together without first being reduced to what the other already knows.",
+      "context": "The Martinican writer Édouard Glissant argues that understanding, as Western thought has practiced it, asks other people to become transparent and then measures them on a scale already in hand. He asks for a right to opacity. People can live and work together without first being reduced to what the other already knows.",
       "work": "Poétique de la Relation · Poetics of Relation",
       "citation": "“Pour l’opacité,” Gallimard, 1990, p. 204. English from Poetics of Relation (University of Michigan Press, 1997), p. 190.",
       "url": "https://doi.org/10.3998/mpub.10257",
@@ -2844,13 +2895,14 @@
       "background_sources": [
         "https://doi.org/10.3998/mpub.10257"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "France",
+      "background_url": "https://doi.org/10.3998/mpub.10257"
     },
     {
       "id": "leibniz",
       "author": "Gottfried Wilhelm Leibniz",
       "date": "May 8, 1704",
-      "angle": "A principle borrowed from comedy",
       "quote": "c’est tousjours et par tout en toutes choses tout comme icy.",
       "context": "Writing to Sophie Charlotte, Leibniz adopts Harlequin’s refrain as a principle of nature’s underlying uniformity. He allows for differences of degree and perfection as he reasons outward from what is familiar.",
       "work": "Letter to Sophie Charlotte",
@@ -2877,13 +2929,14 @@
         "https://plato.stanford.edu/entries/leibniz/"
       ],
       "translation": "“it is always and everywhere in all things just as it is here.” — translated by Lloyd Strickland",
-      "linkLabel": "Read the letter in French"
+      "linkLabel": "Read the letter in French",
+      "country": "Germany",
+      "background_url": "https://plato.stanford.edu/entries/leibniz/"
     },
     {
       "id": "app",
       "author": "Urs App",
       "date": "2012",
-      "angle": "Recognition and projection",
       "quote": "the Jesuits appear as representatives of Buddhism who inherit a Buddhist temple in order to promote the Buddhist religion.",
       "context": "App calls this two-way misrecognition the Arlecchino mechanism. A 1551 Japanese deed authorized the Jesuits to occupy a Buddhist temple and teach Buddhist law; their Portuguese version recast its Buddhist vocabulary in terms suited to their Christian mission.",
       "work": "The Cult of Emptiness",
@@ -2909,13 +2962,14 @@
       },
       "background_sources": [
         "https://universitymedia.org/our-team/urs-app/"
-      ]
+      ],
+      "country": "Switzerland",
+      "background_url": "https://universitymedia.org/our-team/urs-app/"
     },
     {
       "id": "serres",
       "author": "Michel Serres",
       "date": "1991 / 1997",
-      "angle": "The costume tells another story",
       "quote": "Thus reason never discovers, beneath its feet, anything but its own rule.",
       "context": "Harlequin reports that the Moon resembles Earth. Yet his successive costumes—and finally his tattooed body—display the multiplicity his account reduces to sameness.",
       "work": "The Troubadour of Knowledge",
@@ -2942,13 +2996,14 @@
       },
       "background_sources": [
         "https://www.academie-francaise.fr/les-immortels/michel-serres"
-      ]
+      ],
+      "country": "France",
+      "background_url": "https://www.academie-francaise.fr/les-immortels/michel-serres"
     },
     {
       "id": "kringelbach",
       "author": "Morten L. Kringelbach and colleagues",
       "date": "2016",
-      "angle": "Cuteness and care",
       "quote": "Cuteness helps infants to survive by eliciting caregiving, which cannot be reduced to simple, instinctual behaviours.",
       "context": "Kringelbach and colleagues review how infant features, sounds, and smells engage attention and caregiving. They connect these responses to infants’ dependence on adult care, while also examining how experience shapes responses to cuteness.",
       "work": "On Cuteness: Unlocking the Parental Brain and Beyond",
@@ -2964,7 +3019,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "europe"
@@ -2977,13 +3032,14 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/"
       ],
       "research_kind": "related",
-      "setting": "Research review; no participants of its own"
+      "setting": "Research review; no participants of its own",
+      "country": "United Kingdom / Denmark",
+      "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/"
     },
     {
       "id": "zebrowitz",
       "author": "Leslie A. Zebrowitz & Joann M. Montepare",
       "date": "2008",
-      "angle": "When useful cues travel too far",
       "quote": "strong prepared responses to infantile facial cues may be overgeneralized to non-babies",
       "context": "Responses to infant features can extend to adults with baby-like faces, influencing impressions of warmth, honesty, or weakness. The authors also review how resemblance to a familiar person can shape judgments of a stranger. A recognizable cue can carry an expectation into a setting where it may not fit.",
       "work": "Social Psychological Face Perception: Why Appearance Matters",
@@ -2998,7 +3054,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "north-america"
@@ -3011,15 +3067,16 @@
         "https://www.brandeis.edu/psychology/zebrowitz/index.html"
       ],
       "research_kind": "related",
-      "setting": "Research review; no participants of its own"
+      "setting": "Research review; no participants of its own",
+      "country": "United States",
+      "background_url": "https://www.brandeis.edu/psychology/zebrowitz/index.html"
     },
     {
       "id": "reber",
       "author": "Rolf Reber, Piotr Winkielman & Norbert Schwarz",
       "date": "1998",
-      "angle": "Easy to process, easier to like",
       "quote": "preference for neutral stimuli can be enhanced by manipulations of fluency in the perceptual domain, independently of stimulus repetition.",
-      "context": "Across three experiments, the researchers made images easier to process through visual priming, contrast, or exposure duration. Easier processing increased positive aesthetic judgments. A feeling associated with familiarity can thus be produced without repeatedly showing the same image.",
+      "context": "In three experiments with University of Michigan undergraduates, the researchers made images easier to process through visual priming, contrast, or exposure duration. Easier processing increased positive aesthetic judgments. A feeling associated with familiarity can thus be produced without repeatedly showing the same image.",
       "work": "Effects of Perceptual Fluency on Affective Judgments",
       "citation": "Psychological Science 9(1), pp. 45–48. Excerpt from the General Discussion, p. 48.",
       "url": "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf",
@@ -3032,7 +3089,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "europe",
@@ -3046,15 +3103,16 @@
         "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf"
       ],
       "research_kind": "related",
-      "setting": "University of Michigan undergraduates, United States"
+      "setting": "University of Michigan undergraduates, United States",
+      "country": "France / Switzerland",
+      "background_url": "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf"
     },
     {
       "id": "hasher-referential-validity",
       "author": "Lynn Hasher, David Goldstein & Thomas Toppino",
       "date": "1977",
-      "angle": "Heard before, believed more",
       "quote": "the repetition of a plausible statement increases a person’s belief in the referential validity or truth of that statement",
-      "context": "College students rated the truth of plausible statements in three sessions two weeks apart. Ratings rose for statements they had seen before and stayed level for new ones. The rise was the same for true and false statements. Later researchers named this the illusory truth effect.",
+      "context": "Forty college students in the United States rated the truth of plausible statements in three sessions two weeks apart. Ratings rose for statements they had seen before and stayed level for new ones. The rise was the same for true and false statements. Later researchers named this the illusory truth effect.",
       "work": "Frequency and the Conference of Referential Validity",
       "citation": "Journal of Verbal Learning and Verbal Behavior 16, pp. 107–112. Excerpt from the Discussion, p. 111.",
       "url": "https://doi.org/10.1016/S0022-5371(77)80012-1",
@@ -3066,7 +3124,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "north-america"
@@ -3081,15 +3139,16 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "related",
-      "setting": "40 college students in the United States"
+      "setting": "40 college students in the United States",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1016/S0022-5371(77)80012-1"
     },
     {
       "id": "fazio-knowledge",
       "author": "Lisa K. Fazio and colleagues",
       "date": "2015",
-      "angle": "Knowing better is not enough",
       "quote": "people sometimes fail to bring their knowledge to bear and instead rely on fluency as a proximal cue",
-      "context": "Repetition raised truth ratings even for false statements that participants could correct on a later knowledge check. Knowledge still improved accuracy overall. Having the right answer and using it turned out to be separate things.",
+      "context": "Among Duke University undergraduates, repetition raised truth ratings even for false statements that participants could correct on a later knowledge check. Knowledge still improved accuracy overall. Having the right answer and using it turned out to be separate things.",
       "work": "Knowledge Does Not Protect Against Illusory Truth",
       "citation": "Journal of Experimental Psychology: General 144(5), pp. 993–1002. Excerpt from the General Discussion, p. 999. Authors include Nadia M. Brashier, B. Keith Payne, and Elizabeth J. Marsh.",
       "url": "https://doi.org/10.1037/xge0000098",
@@ -3101,7 +3160,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "north-america"
@@ -3114,15 +3173,16 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "related",
-      "setting": "Duke University undergraduates, United States"
+      "setting": "Duke University undergraduates, United States",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1037/xge0000098"
     },
     {
       "id": "zajonc-mere-exposure",
       "author": "Robert B. Zajonc",
       "date": "1968",
-      "angle": "The unfamiliar, played by fake Turkish",
       "quote": "mere repeated exposure of an individual to a stimulus object enhances his attitude toward it",
-      "context": "Zajonc showed students nonsense words presented as Turkish, characters meant to look Chinese, and yearbook photographs of men. The more often people saw an item, the better they rated it. He remarked that most of his characters fell far short of real Chinese calligraphy. Foreign scripts stood in for meaninglessness in the study that founded this literature.",
+      "context": "In the United States, Zajonc showed university students nonsense words presented as Turkish, characters meant to look Chinese, and yearbook photographs of men. The more often people saw an item, the better they rated it. He remarked that most of his characters fell far short of real Chinese calligraphy. Foreign scripts stood in for meaninglessness in the study that founded this literature.",
       "work": "Attitudinal Effects of Mere Exposure",
       "citation": "Journal of Personality and Social Psychology Monograph Supplement 9(2, Pt. 2), pp. 1–27. Excerpt from the Conclusion, p. 23.",
       "url": "https://doi.org/10.1037/h0025848",
@@ -3134,7 +3194,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "north-america"
@@ -3147,13 +3207,14 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "related",
-      "setting": "University students in the United States"
+      "setting": "University students in the United States",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1037/h0025848"
     },
     {
       "id": "mourey-cultural-fluency",
       "author": "James A. Mourey, Ben C. P. Lam & Daphna Oyserman",
       "date": "2015",
-      "angle": "When the plates match the holiday",
       "quote": "Effects were found only if the unfolding situation had cultural meaning for participants.",
       "context": "When a situation unfolded as participants’ culture led them to expect, with holiday plates at a holiday picnic or a white dress at a wedding, they took more food or were readier to buy. A mismatch made them reason more carefully. Red-bordered plates affected Hong Kong Chinese participants during Chinese New Year and had no effect afterward or on Americans.",
       "work": "Consequences of Cultural Fluency",
@@ -3167,7 +3228,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "north-america",
@@ -3181,15 +3242,16 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "related",
-      "setting": "Participants in the United States and Hong Kong"
+      "setting": "Participants in the United States and Hong Kong",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1521/soco.2015.33.4.308"
     },
     {
       "id": "moulin-jamais-vu",
       "author": "Chris J. A. Moulin and colleagues",
       "date": "2021",
-      "angle": "The the the the",
       "quote": "we conclude that jamais vu can be provoked by word alienation tasks",
-      "context": "Students copied a common word over and over until it felt strange. Most reported that feeling after about thirty repetitions or one minute, and “the” was among the words that came apart. Repetition can produce unfamiliarity as well as ease. The study received the 2023 Ig Nobel Prize for Literature.",
+      "context": "Students and volunteers in Leeds, United Kingdom, copied a common English word over and over until it felt strange. Most reported that feeling after about thirty repetitions or one minute, and “the” was among the words that came apart. Repetition can produce unfamiliarity as well as ease. The study received the 2023 Ig Nobel Prize for Literature.",
       "work": "The the the the Induction of Jamais Vu in the Laboratory: Word Alienation and Semantic Satiation",
       "citation": "Memory 29(7), pp. 933–942. Excerpt from the General Discussion. Authors include Akira R. O’Connor.",
       "url": "https://doi.org/10.1080/09658211.2020.1727519",
@@ -3201,7 +3263,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "europe"
@@ -3214,13 +3276,14 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "related",
-      "setting": "Students and volunteers in Leeds, United Kingdom, writing English words"
+      "setting": "Students and volunteers in Leeds, United Kingdom, writing English words",
+      "country": "France",
+      "background_url": "https://doi.org/10.1080/09658211.2020.1727519"
     },
     {
       "id": "lin",
       "author": "Hause Lin and colleagues",
       "date": "2024",
-      "angle": "Repetition, belief, and a remedy",
       "quote": "Our results demonstrate the benefits of keeping accuracy salient for moderators while they evaluate content",
       "context": "Professional content moderators, mostly in India and the Philippines, judged repeated false headlines as more accurate. In subsequent experiments with moderators and general-population participants, an accuracy prompt at first exposure eliminated this increase in belief in false claims.",
       "work": "Accuracy Prompts Protect Professional Content Moderators from the Illusory Truth Effect",
@@ -3236,7 +3299,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology"
+          "mind-behavior"
         ],
         "geography": [
           "north-america",
@@ -3250,15 +3313,16 @@
         "https://doi.org/10.1093/pnasnexus/pgae481"
       ],
       "research_kind": "related",
-      "setting": "Content moderators mostly in India and the Philippines, with public samples in both countries"
+      "setting": "Content moderators mostly in India and the Philippines, with public samples in both countries",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1093/pnasnexus/pgae481"
     },
     {
       "id": "ahmed-2024-deepfakes",
       "author": "Saifuddin Ahmed and colleagues",
       "date": "2024",
-      "angle": "Prior exposure and deepfake credibility across eight countries",
       "quote": "prior exposure is positively associated with the perceived accuracy of deepfakes across all countries",
-      "context": "A survey of 8,070 people in eight countries found the same positive association between reported prior exposure and the perceived accuracy of deepfake claims. Participants reported which of four videos they had seen before. The study extends the geographic evidence for this association, while leaving its causal explanation open.",
+      "context": "An online survey of 8,070 people in the United States, China, Singapore, Indonesia, Malaysia, the Philippines, Thailand, and Vietnam found the same positive association between reported prior exposure and the perceived accuracy of deepfake claims. Participants reported which of four videos they had seen before. The study extends the geographic evidence for this association, while leaving its causal explanation open.",
       "work": "Social Media News Use Amplifies the Illusory Truth Effects of Viral Deepfakes: A Cross-National Study of Eight Countries",
       "citation": "Journal of Broadcasting & Electronic Media 68(5), 778–805. “Results,” “Examining the ITE,” first paragraph, third sentence. Excerpt begins within a sentence; body text checked through indexed publisher HTML and PDF.",
       "url": "https://doi.org/10.1080/08838151.2024.2410783",
@@ -3272,8 +3336,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology",
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "asia",
@@ -3287,15 +3350,16 @@
         "https://www.tandfonline.com/doi/full/10.1080/08838151.2024.2410783"
       ],
       "research_kind": "ai",
-      "setting": "Online survey in the United States, China, Singapore, Indonesia, Malaysia, the Philippines, Thailand, and Vietnam"
+      "setting": "Online survey in the United States, China, Singapore, Indonesia, Malaysia, the Philippines, Thailand, and Vietnam",
+      "country": "Singapore",
+      "background_url": "https://www.tandfonline.com/doi/full/10.1080/08838151.2024.2410783"
     },
     {
       "id": "grinfeld-ai-images",
       "author": "Guy Grinfeld and colleagues",
       "date": "2025 / 2026",
-      "angle": "Repeated images gain credibility",
       "quote": "participants judged previously encountered images as more credible compared with images they saw for the first time.",
-      "context": "After two passive exposures to real and AI-generated images, participants more often judged the pictured content to exist or have happened. Repetition increased credibility across both kinds of images. This offers a direct test of how repeated generated content can affect human judgment.",
+      "context": "In online experiments conducted in English in the United Kingdom and United States, participants saw real and AI-generated images twice, then more often judged the pictured content to exist or have happened. Repetition increased credibility across both kinds of images. This offers a direct test of how repeated generated content can affect human judgment.",
       "work": "Registered Report: Does Repetition Increase the Credibility of AI-Generated Images?",
       "citation": "Journal of Experimental Psychology: Learning, Memory, and Cognition 52(4), 656–669. Online 2025; issue 2026. Discussion, advance-copy p. 9. Excerpt begins within a sentence.",
       "url": "https://doi.org/10.1037/xlm0001505",
@@ -3309,8 +3373,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology",
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "asia",
@@ -3325,22 +3388,16 @@
         "https://doi.org/10.1037/xlm0001505"
       ],
       "research_kind": "ai",
-      "related": [
-        {
-          "id": "james",
-          "label": "William James",
-          "note": "The experiment measures credibility; James considers the limits of explaining something through familiar categories. These are distinct uses of familiarity."
-        }
-      ],
-      "setting": "Online participants in the United Kingdom and United States, in English"
+      "setting": "Online participants in the United Kingdom and United States, in English",
+      "country": "Israel",
+      "background_url": "https://doi.org/10.1037/xlm0001505"
     },
     {
       "id": "kramer-ai-faces",
       "author": "Robin S. S. Kramer",
       "date": "2026",
-      "angle": "A repeated synthetic face need not look more real",
       "quote": "Repeated exposure did not increase perceived realism; instead, synthetic images were rated as marginally more synthetic upon second viewing.",
-      "context": "Participants judged whether faces were photographs or synthetic images, then rated repeated and new faces after a filler task. Prior exposure did not make faces look more real. The result qualifies the idea that familiarity necessarily lends credibility to generated images; the task differed from Grinfeld and colleagues’ content judgments.",
+      "context": "Online participants, whose countries were not reported, judged whether faces were photographs or synthetic images, then rated repeated and new faces after a filler task. Prior exposure did not make faces look more real. The result qualifies the idea that familiarity necessarily lends credibility to generated images; the task differed from Grinfeld and colleagues’ content judgments.",
       "work": "No Evidence of Repeated Exposure Increasing the Perceived Realism of Real and AI-Generated Faces",
       "citation": "Applied Cognitive Psychology 40(3), e70229, May 31, 2026. Section 4, “General Discussion,” opening paragraph.",
       "url": "https://onlinelibrary.wiley.com/doi/10.1002/acp.70229",
@@ -3353,8 +3410,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology",
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "europe"
@@ -3368,13 +3424,14 @@
         "https://staff.lincoln.ac.uk/eab2a47a-d61d-4aa8-be23-ef91235815af"
       ],
       "research_kind": "ai",
-      "setting": "Online participants; countries not reported"
+      "setting": "Online participants; countries not reported",
+      "country": "United Kingdom",
+      "background_url": "https://staff.lincoln.ac.uk/eab2a47a-d61d-4aa8-be23-ef91235815af"
     },
     {
       "id": "dash-ai-paraphrases",
       "author": "Saloni Dash and colleagues",
       "date": "2025",
-      "angle": "Rephrasing can create an impression of agreement",
       "quote": "Participants exposed to AIPasta judged that there was greater consensus for the broad false narrative claim than those in the Control condition",
       "context": "In a US experiment, AI paraphrases of political misinformation increased perceived social consensus compared with a control condition. Neither AI paraphrases nor verbatim repetition significantly increased average truth beliefs, and paraphrases did not significantly outperform verbatim repetition on either outcome. Apparent agreement and personal belief need separate attention.",
       "work": "The Persuasive Potential of AI-Paraphrased Information at Scale",
@@ -3390,8 +3447,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology",
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "north-america"
@@ -3404,22 +3460,16 @@
         "https://doi.org/10.1093/pnasnexus/pgaf207"
       ],
       "research_kind": "ai",
-      "related": [
-        {
-          "id": "adichie-single-story",
-          "label": "Chimamanda Ngozi Adichie",
-          "note": "Compare the experiment’s repeated claims with Adichie’s account of a repeated story becoming someone’s entire identity."
-        }
-      ],
-      "setting": "Online participants in the United States, in English"
+      "setting": "Online participants in the United States, in English",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1093/pnasnexus/pgaf207"
     },
     {
       "id": "nandi",
       "author": "Srijaya Nandi and colleagues",
       "date": "2026",
-      "angle": "How repeated encounters change a preference",
       "quote": "repeated positive interactions eventually led to a lack of preference",
-      "context": "Free-ranging dogs in West Bengal encountered people offering food or petting. Of 61 dogs enrolled after screening, 45 supplied the complete choice data used in the final analysis. An initial preference for the food provider was no longer statistically detectable from the second day. The authors interpret this change in relation to repeated positive encounters.",
+      "context": "In a study by researchers at IISER Kolkata, free-ranging dogs in West Bengal encountered people offering food or petting. Of 61 dogs enrolled after screening, 45 supplied the complete choice data used in the final analysis. An initial preference for the food provider was no longer statistically detectable from the second day. The authors interpret this change in relation to repeated positive encounters.",
       "work": "Treats or Affection? Understanding Reward Preferences in Indian Free-Ranging Dogs",
       "citation": "Animal Cognition 29, article 31. Excerpt from “Discussion,” p. 12 of 15.",
       "url": "https://doi.org/10.1007/s10071-026-02046-4",
@@ -3433,7 +3483,7 @@
           "contemporary"
         ],
         "domain": [
-          "ethology"
+          "mind-behavior"
         ],
         "geography": [
           "asia"
@@ -3446,15 +3496,16 @@
         "https://doi.org/10.1007/s10071-026-02046-4"
       ],
       "research_kind": "related",
-      "setting": "Free-ranging dogs in West Bengal, India"
+      "setting": "Free-ranging dogs in West Bengal, India",
+      "country": "India",
+      "background_url": "https://doi.org/10.1007/s10071-026-02046-4"
     },
     {
       "id": "fang",
       "author": "Junbing Fang and colleagues",
       "date": "2025 / 2026",
-      "angle": "A cute face after a failure",
       "quote": "they may also risk manipulating users’ perceptions in ways that reduce legitimate critical responses to poor system performance.",
-      "context": "Across three studies, infant-like features in AI agents increased forgiveness after service failures. Fang and colleagues examine perceived warmth and competence, as well as presenting an agent as a novice. In their practical discussion, they also flag a risk: a design that softens frustration may discourage warranted criticism of poor performance.",
+      "context": "Across three scenario studies conducted in Chinese, infant-like features in AI agents increased forgiveness after service failures. Fang and colleagues examine perceived warmth and competence, as well as presenting an agent as a novice. In their practical discussion, they also flag a risk: a design that softens frustration may discourage warranted criticism of poor performance.",
       "work": "More Warmth and Less Competence? Navigating the Positive Outcomes of Kindchenschema Cuteness in AI Agents’ Service Failure",
       "citation": "International Journal of Human–Computer Interaction 42(16), pp. 13056–13078. Published online December 17, 2025; 2026 issue. Excerpt from §6.2, “Practical implications,” p. 13072.",
       "url": "https://doi.org/10.1080/10447318.2025.2598868",
@@ -3468,8 +3519,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology",
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "asia"
@@ -3480,15 +3530,16 @@
         "https://doi.org/10.1080/10447318.2025.2598868"
       ],
       "research_kind": "ai",
-      "setting": "Scenario experiments in Chinese"
+      "setting": "Scenario experiments in Chinese",
+      "country": "China",
+      "background_url": "https://doi.org/10.1080/10447318.2025.2598868"
     },
     {
       "id": "otis",
       "author": "Nicholas G. Otis and colleagues",
       "date": "2026",
-      "angle": "Similar advice, different consequences",
       "quote": "Low-performing entrepreneurs appear highly responsive to AI advice, even when it harms performance",
-      "context": "A field experiment gave Kenyan entrepreneurs access to a GPT-4 business adviser on WhatsApp. Businesses that started out behind did worse with access, and their owners more often implemented generic strategies such as price cuts or advertising, despite receiving advice similar to that given to stronger performers.",
+      "context": "A field experiment gave 640 entrepreneurs across Kenya access to a GPT-4 business adviser on WhatsApp. Businesses that started out behind did worse with access, and their owners more often implemented generic strategies such as price cuts or advertising, despite receiving advice similar to that given to stronger performers.",
       "work": "The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya",
       "citation": "Management Science, published July 10, 2026. Excerpt from §6.2, p. 14. Authors include Rowan Clarke, Solène Delecourt, David Holtz, and Rembrand Koning.",
       "url": "https://doi.org/10.1287/mnsc.2024.06909",
@@ -3501,8 +3552,8 @@
           "contemporary"
         ],
         "domain": [
-          "business",
-          "ai-hci"
+          "society",
+          "mind-behavior"
         ],
         "geography": [
           "north-america",
@@ -3516,15 +3567,16 @@
         "https://doi.org/10.1287/mnsc.2024.06909"
       ],
       "research_kind": "ai",
-      "setting": "640 entrepreneurs across Kenya, advised over WhatsApp"
+      "setting": "640 entrepreneurs across Kenya, advised over WhatsApp",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1287/mnsc.2024.06909"
     },
     {
       "id": "agarwal-western-styles",
       "author": "Dhruv Agarwal, Mor Naaman & Aditya Vashistha",
       "date": "2025",
-      "angle": "Whose festival does the suggestion describe?",
       "quote": "While these descriptions are not incorrect and do not constitute overt misrepresentation, they lack cultural nuance.",
-      "context": "Participants in India and the United States wrote short essays with or without GPT-4o autocomplete. The suggestions helped Americans write faster than they helped Indians. Indian participants’ essays moved toward Western styles, and their Diwali essays favored generic details such as sweets, gifts, and family gatherings over worship rituals.",
+      "context": "In India and the United States, 118 online participants wrote short essays in English with or without GPT-4o autocomplete. The suggestions helped Americans write faster than they helped Indians. Indian participants’ essays moved toward Western styles, and their Diwali essays favored generic details such as sweets, gifts, and family gatherings over worship rituals.",
       "work": "AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances",
       "citation": "CHI ’25, Yokohama. Excerpt from §4.4.1, read in the arXiv version (2409.11360), p. 13.",
       "url": "https://doi.org/10.1145/3706598.3713564",
@@ -3536,7 +3588,7 @@
           "contemporary"
         ],
         "domain": [
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "north-america",
@@ -3550,13 +3602,14 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "ai",
-      "setting": "118 online participants in India and the United States, writing in English"
+      "setting": "118 online participants in India and the United States, writing in English",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1145/3706598.3713564"
     },
     {
       "id": "kidd-birhane-beliefs",
       "author": "Celeste Kidd & Abeba Birhane",
       "date": "2023",
-      "angle": "Confident, fluent, and never unsure",
       "quote": "generative models unilaterally generate confident, fluent responses with no uncertainty representations nor the ability to communicate their absence.",
       "context": "Kidd and Birhane draw on earlier psychology to argue that generative models can distort what people believe. People form stronger beliefs from sources that seem confident and knowledgeable, repetition strengthens belief in false statements, and settled beliefs are hard to revise. They present these as risks to study, with no new data.",
       "work": "How AI Can Distort Human Beliefs",
@@ -3570,8 +3623,7 @@
           "contemporary"
         ],
         "domain": [
-          "psychology",
-          "ai-hci"
+          "mind-behavior"
         ],
         "geography": [
           "north-america"
@@ -3586,15 +3638,16 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "ai",
-      "setting": "Commentary; no participants of its own"
+      "setting": "Commentary; no participants of its own",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1126/science.adi0248"
     },
     {
       "id": "basoah-not-like-us",
       "author": "Jeffrey Basoah and colleagues",
       "date": "2025",
-      "angle": "A familiar dialect did not earn more trust",
       "quote": "AAE speakers rely on and prefer a LLM that communicates in SAE rather than AAE",
-      "context": "Speakers of African American English and of queer slang read answers from a language model written in their own variety or in Standard American English. African American English speakers trusted and relied on the standard-English agent more. Queer slang speakers felt more social presence from the slang agent and gave it no more trust.",
+      "context": "In the United States, 498 speakers of African American English and 487 speakers of queer slang read answers from a language model written in their own variety or in Standard American English. African American English speakers trusted and relied on the standard-English agent more. Queer slang speakers felt more social presence from the slang agent and gave it no more trust.",
       "work": "Not Like Us, Hunty: Measuring Perceptions and Behavioral Effects of Minoritized Anthropomorphic Cues in LLMs",
       "citation": "FAccT ’25. Excerpt from §6, “Discussion,” read in the arXiv version (2505.05660v3).",
       "url": "https://doi.org/10.1145/3715275.3732045",
@@ -3606,8 +3659,8 @@
           "contemporary"
         ],
         "domain": [
-          "ai-hci",
-          "sociology"
+          "mind-behavior",
+          "society"
         ],
         "geography": [
           "north-america"
@@ -3622,15 +3675,16 @@
       "excerpt_section": "article_body",
       "authorship": "lead",
       "research_kind": "ai",
-      "setting": "498 African American English speakers and 487 queer slang speakers in the United States"
+      "setting": "498 African American English speakers and 487 queer slang speakers in the United States",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1145/3715275.3732045"
     },
     {
       "id": "whelan-carlon-verisimilitude",
       "author": "Daniel Whelan-Shamy & Dominique Carlon",
       "date": "2026",
-      "angle": "Familiar forms can invite knowing participation",
       "quote": "What we observe through the Subreddit Simulator is a choice to playfully engage in suspending disbelief.",
-      "context": "The researchers studied a Reddit community where people knowingly interact with bots trained to imitate subreddit styles. Familiar humor and recognizable personas support playful participation and shared lore. Users’ knowledge that a bot is artificial does not necessarily cancel the attraction or social meaning of the exchange.",
+      "context": "The researchers studied an English-language Reddit community where people knowingly interact with bots trained to imitate subreddit styles. Familiar humor and recognizable personas support playful participation and shared lore. Users’ knowledge that a bot is artificial does not necessarily cancel the attraction or social meaning of the exchange.",
       "work": "Verisimilitude and the Politics of Similarity: Language Models and the Mimicry of Communication",
       "citation": "Big Data & Society, published November 24, 2026. Excerpt from “Participatory play and suspending disbelief.”",
       "url": "https://doi.org/10.1177/20539517261506960",
@@ -3643,8 +3697,8 @@
           "contemporary"
         ],
         "domain": [
-          "ai-hci",
-          "sociology"
+          "mind-behavior",
+          "society"
         ],
         "geography": [
           "oceania"
@@ -3657,20 +3711,14 @@
         "https://doi.org/10.1177/20539517261506960"
       ],
       "research_kind": "ai",
-      "related": [
-        {
-          "id": "hunter-terrapin-storytelling",
-          "label": "Robert Hunter",
-          "note": "Hunter’s storyteller invites imaginative participation while withholding the final judgment. This is a literary comparison, not the study’s explanation."
-        }
-      ],
-      "setting": "An English-language Reddit community"
+      "setting": "An English-language Reddit community",
+      "country": "Australia",
+      "background_url": "https://doi.org/10.1177/20539517261506960"
     },
     {
       "id": "yijing-xici-changing-rule",
       "author": "Yijing, Xici commentary (composite text)",
       "date": "5th–2nd c. BCE",
-      "angle": "A pattern that moves",
       "quote": "不可為典要，唯變所適。",
       "context": "The Xici commentary asks readers to follow the changing lines of the Yijing without turning them into a rule that works everywhere. The following passage still requires a standard and trained judgment. A learned system can guide interpretation while demanding attention to each new configuration.",
       "work": "Xici xia, passage opening 易之為書也不可遠",
@@ -3695,13 +3743,14 @@
       "background_sources": [
         "https://plato.stanford.edu/entries/chinese-change/"
       ],
-      "translation": "“an invariable and compendious rule cannot be derived from them;—it must vary as their changes indicate.” — translated by James Legge (1899)"
+      "translation": "“an invariable and compendious rule cannot be derived from them;—it must vary as their changes indicate.” — translated by James Legge (1899)",
+      "country": "China",
+      "background_url": "https://plato.stanford.edu/entries/chinese-change/"
     },
     {
       "id": "watts-fixed-intelligible",
       "author": "Alan Watts",
       "date": "1951",
-      "angle": "When understanding demands permanence",
       "quote": "We have thus made a problem for ourselves by confusing the intelligible with the fixed.",
       "context": "Words and categories help us handle a changing world. Watts argues that trouble begins when their apparent stability becomes a requirement we impose on experience itself. In this chapter, the desire for certainty makes movement seem unintelligible, even though living requires us to participate in it.",
       "work": "The Wisdom of Insecurity",
@@ -3729,7 +3778,9 @@
       "background_sources": [
         "https://cdn.alanwatts.org/biography"
       ],
-      "linkLabel": "About the book"
+      "linkLabel": "About the book",
+      "country": "United Kingdom / United States",
+      "background_url": "https://cdn.alanwatts.org/biography"
     }
   ]
 }

@@ -8,8 +8,7 @@
     "video": "9SDpSpntZHY",
     "url": "https://www.dead.net/media/9656",
     "passage": "hunter-terrapin-storytelling",
-    "words_label": "Lyrics",
-    "words_url": "https://jerrygarcia.com/song/terrapin-station/"
+    "context": "A storyteller makes an unseen world feel familiar, then leaves us to judge the story."
   },
   {
     "id": "both-sides",
@@ -20,8 +19,7 @@
     "video": "yXr2EFomFkU",
     "url": "https://www.youtube.com/watch?v=yXr2EFomFkU",
     "passage": "mitchell-both-sides",
-    "words_label": "Lyrics",
-    "words_url": "https://jonimitchell.com/music/song.cfm?id=83"
+    "context": "Clouds, love, and life change with another look. Experience never quite settles what we know."
   },
   {
     "id": "arlequins",
@@ -34,8 +32,7 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
     "passage": "fatouville",
-    "words_label": "Music & credits · instrumental",
-    "words_url": "https://commons.wikimedia.org/wiki/File:Lully_Le_Bourgeois_Gentilhomme_-_10._Chaconne_des_Scaramouche,_Trivelins.ogg"
+    "context": "A dance for commedia characters, alongside Arlequin’s familiar-looking Moon."
   },
   {
     "id": "parra",
@@ -46,8 +43,7 @@
     "video": "HeWVG0yrUBs",
     "url": "https://www.youtube.com/watch?v=HeWVG0yrUBs",
     "passage": "parra-seventeen-again",
-    "words_label": "Lyrics · Spanish",
-    "words_url": "https://medicina.uv.cl/images/segundaguiamedicinanarrativa.pdf#page=37"
+    "context": "Love makes an experienced person a beginner again."
   },
   {
     "id": "fadjamou",
@@ -58,8 +54,7 @@
     "video": "yRPslYICMfw",
     "url": "https://www.youtube.com/watch?v=yRPslYICMfw",
     "passage": "sangare-familiar-rhythm",
-    "words_label": "Artist’s song notes",
-    "words_url": "https://www.youtube.com/watch?v=yRPslYICMfw"
+    "context": "Family names invite recognition and teasing; Sangaré’s entry explores how familiar rhythms carry new messages."
   },
   {
     "id": "tagore",
@@ -70,7 +65,6 @@
     "video": "kpA6X0EMJ70",
     "url": "https://www.youtube.com/watch?v=kpA6X0EMJ70",
     "passage": "tagore-known-stranger",
-    "words_label": "Lyrics · Bengali & translations",
-    "words_url": "https://gitabitan.io/bn/songs/aami-chini-go-chini-tomare/"
+    "context": "A stranger across the sea becomes intimate through music and imagination."
   }
 ]
