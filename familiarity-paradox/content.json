@@ -119,6 +119,38 @@
       ]
     },
     {
+      "id": "aidoo-girl-who-can",
+      "author": "Ama Ata Aidoo",
+      "date": "1997",
+      "angle": "What else can legs do?",
+      "quote": "Thin legs can run . . . then who knows? . . .",
+      "context": "Adjoa’s grandmother worries that the girl’s thin legs will not support childbearing hips. Adjoa becomes a champion runner, and Nana reconsiders. A familiar measure of a girl’s future had narrowed what Nana could imagine for her. Pride in the child’s achievement helps her see another possibility.",
+      "work": "The Girl Who Can",
+      "citation": "The Girl Who Can and Other Stories (Legon, Accra: Sub-Saharan Publishers, 1997), pp. 10–17; quotation p. 17.",
+      "url": "https://blackfeministreadinggroup.wordpress.com/wp-content/uploads/2017/02/aidoo-the-girl-who-can.pdf#page=4",
+      "note": "Nana speaks these words in a story narrated by seven-year-old Adjoa. The ellipses are in Aidoo’s text. This family disagreement should not be treated as a description of all Ghanaian women.",
+      "short_background": "Ghana; writer, teacher, and advocate for African women’s writing",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "africa"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://www.asawomenscaucus.com/services-7",
+        "https://www.amaataaidoocentre.com/about.html"
+      ]
+    },
+    {
       "id": "mitchell-both-sides",
       "author": "Joni Mitchell",
       "date": "1967",
@@ -185,6 +217,38 @@
       ]
     },
     {
+      "id": "wallace-mediated-familiarity",
+      "author": "David Foster Wallace",
+      "date": "1993",
+      "angle": "Already known, barely seen",
+      "quote": "no longer making the strange familiar but making the familiar strange again.",
+      "context": "A televised world can seem already known before we encounter its people. Wallace gives fiction the job of restoring strangeness, exposing the shaping consciousness behind an apparently transparent view. His discussion of Jeopardy! makes the task concrete: familiar entertainment can conceal a complicated set of human interactions.",
+      "work": "A Conversation with David Foster Wallace",
+      "citation": "Interview by Larry McCaffery, Review of Contemporary Fiction 13.2 (Summer 1993); publisher repost 2 August 2013. Exchange following the Lynch–Leyner comparison.",
+      "url": "https://www.dalkeyarchive.com/2013/08/02/a-conversation-with-david-foster-wallace-by-larry-mccaffery/",
+      "note": "The interview first appeared in 1993; the linked publisher’s version was posted in 2013.",
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "philosophy"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://www.amherst.edu/alumni/learn/amherstreads/pastfeatures/2011-features/thepaleking/bio"
+      ]
+    },
+    {
       "id": "sarashina-life-from-stories",
       "author": "Sugawara no Takasue no Musume (Takasue’s daughter)",
       "date": "11th century",
@@ -213,6 +277,40 @@
       },
       "background_sources": [
         "https://www.imuseum.jp/siryo_chosa_kenkyu/kenkyu/satoshi_narumi/3/465.html"
+      ]
+    },
+    {
+      "id": "sor-juana-everyone",
+      "author": "Sor Juana Inés de la Cruz",
+      "date": "1691",
+      "angle": "Doesn’t everyone do this?",
+      "quote": "I believed that it was so with everyone, as well as making verses, until experience taught me otherwise",
+      "context": "Sor Juana describes the questions that arose as she watched children’s games, walked through a dormitory, or cooked. This scrutiny was so habitual that she assumed everyone did it. Her defense of women’s learning includes a correction of her own assumption about what other minds are like.",
+      "work": "Respuesta a Sor Filotea de la Cruz",
+      "citation": "Letter dated March 1, 1691; first printed 1700. Margaret Sayers Peden’s translation, A Woman of Genius (1982), passage beginning ‘This manner of reflection has always been my habit.’",
+      "url": "https://she-philosopher.com/library/juana-kitchen-philosophy_Pt2.html",
+      "note": "The passage belongs to a defense of study under religious authority. Sor Juana understands the ordinary world as God’s creation, available for inquiry even when books are forbidden.",
+      "short_background": "New Spain, in present-day Mexico",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-modern"
+        ],
+        "domain": [
+          "literature",
+          "philosophy",
+          "religion"
+        ],
+        "geography": [
+          "latin-america-caribbean"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://www.cervantesvirtual.com/portales/sor_juana_ines_de_la_cruz/autora_apunte/",
+        "https://she-philosopher.com/library/juana-kitchen-philosophy_Pt1.html"
       ]
     },
     {
@@ -305,6 +403,39 @@
       ],
       "translation": "“I base it on the rhythm because I don’t want to create something that people’s ears aren’t used to.” — translation for this collection",
       "track": "fadjamou"
+    },
+    {
+      "id": "dylan-learning-vernacular",
+      "author": "Bob Dylan",
+      "date": "2017",
+      "angle": "A vocabulary for invention",
+      "quote": "By listening to all the early folk artists and singing the songs yourself, you pick up the vernacular.",
+      "context": "Dylan learns the language of folk music by listening and singing. Familiar melodies, phrases, and narrative patterns become resources for songs nobody has heard before. He describes entering an unfamiliar musical world, then acquiring the repertoire and judgment to compose within it.",
+      "work": "Nobel Lecture",
+      "citation": "Opening discussion of learning folk music; lecture released 5 June 2017.",
+      "url": "https://www.svenskaakademien.se/en/nobel-lecture",
+      "note": "Delivered for the 2016 Nobel Prize in Literature; released in 2017. The lecture closes by asking listeners to hear songs performed.",
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "music",
+          "literature"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://www.nobelprize.org/uploads/2018/06/bio-bibl-40.pdf",
+        "https://www.pulitzer.org/winners/bob-dylan"
+      ]
     },
     {
       "id": "fagunwa-wrong-tree",
@@ -404,6 +535,38 @@
       ]
     },
     {
+      "id": "wolfe-group-codes",
+      "author": "Tom Wolfe",
+      "date": "1968",
+      "angle": "Whose ordinary?",
+      "quote": "this is nothing special, just the usual, the usual in the head world of San Francisco",
+      "context": "What looks outrageous from the pavement is routine inside the Pranksters' truck. Wolfe’s own smart New York clothes fare differently in San Francisco: his polished shoes mark him as an outsider. The opening keeps shifting the observer, showing how quickly the ordinary becomes strange when its social setting changes.",
+      "work": "The Electric Kool-Aid Acid Test",
+      "citation": "Chapter I, “Black Shiny FBI Shoes”; opening truck scene. Publisher’s continuous excerpt, 2008 ebook edition.",
+      "url": "https://us.macmillan.com/books/9781429961141/theelectrickoolaidacidtest/",
+      "note": "Quoted from the publisher’s ebook excerpt. The scene shifts among street spectators, Pranksters and Wolfe’s visiting narrator.",
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "sociology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://www.neh.gov/about/awards/jefferson-lecture/tom-wolfe-biography"
+      ]
+    },
+    {
       "id": "hunter-terrapin-storytelling",
       "author": "Robert Hunter",
       "date": "1977",
@@ -441,6 +604,37 @@
           "label": "Choosing to play along",
           "note": "A study of a bot-filled forum describes people knowingly participating in a fiction. That choice offers a comparison with Hunter’s listeners."
         }
+      ]
+    },
+    {
+      "id": "garcia-improvisation",
+      "author": "Jerry Garcia",
+      "date": "1992",
+      "angle": "Returning for something different",
+      "quote": "They know that it’s gonna be different every night.",
+      "context": "Garcia describes listeners returning night after night because the music will change. A continuing relationship with the band makes room for an experience that cannot be repeated exactly. He also admits that a performance the musicians find difficult can be the audience’s favorite. Familiarity provides expectations without settling the outcome.",
+      "work": "Jerry Garcia on Improvisation: The On the Edge Interview",
+      "citation": "Interview by Derek Bailey; broadcast 23 February 1992. Edited transcript in Proceedings of the Grateful Dead Studies Association 1 (2021), p.117.",
+      "url": "https://deadstudies.org/wp-content/uploads/2022/04/Proceedings_v1_Bailey.pdf",
+      "note": "Garcia is the speaker; Bailey is the interviewer. The published transcription was edited for clarity.",
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "music"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://jerrygarcia.com/jerrys-story/"
       ]
     },
     {
@@ -606,6 +800,38 @@
       ]
     },
     {
+      "id": "byrne-familiar-surprise",
+      "author": "David Byrne",
+      "date": "2004",
+      "angle": "A little recognition, a little surprise",
+      "quote": "I can sometimes write something that has a certain amount of familiarity but that also has a certain level of surprise",
+      "context": "Byrne hopes to give listeners enough recognition for a song to connect and enough surprise to carry them beyond the ordinary. In the interview, he discusses his enjoyment of simple pop alongside experiments with unfamiliar forms. Familiarity can make invention approachable.",
+      "work": "Interview with David Byrne",
+      "citation": "Tony Clayton-Lea, originally Irish Times/The Ticket (2004); interviewer’s republication, 5 April 2020. Answer on Byrne’s distinctive contribution.",
+      "url": "https://www.tonyclaytonlea.com/interview-david-byrne/",
+      "note": "The source date is 2004; the linked version is the interviewer’s later republication.",
+      "short_background": "Scotland · United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "music"
+        ],
+        "geography": [
+          "europe",
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://www.pacegallery.com/artists/david-byrne/?locale=en"
+      ]
+    },
+    {
       "id": "tagore-known-stranger",
       "author": "Rabindranath Tagore",
       "date": "1895 / 1917 translation",
@@ -639,6 +865,37 @@
       "track": "tagore"
     },
     {
+      "id": "richter-musical-conventions",
+      "author": "Max Richter",
+      "date": "2017",
+      "angle": "Learning to hear",
+      "quote": "All music is just a collision of sounds until you know its internal conventions and understand the nuances.",
+      "context": "Listening can be learned. Richter connects musical understanding to exposure and contrasts audiences' responses in concert halls and on screen.",
+      "work": "It’s time Britain embraced classical heritage, says Taboo composer",
+      "citation": "Interview reported by Vanessa Thorpe, The Observer, 22 January 2017; paragraph on early musical exposure.",
+      "url": "https://www.theguardian.com/music/2017/jan/22/britain-must-embrace-classical-music-says-taboo-composer",
+      "note": "Originally published in The Observer.",
+      "short_background": "Germany · United Kingdom",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "music"
+        ],
+        "geography": [
+          "europe"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://www.elbphilharmonie.de/en/mediatheque/elbphilharmonie-talk-with-max-richter/621"
+      ]
+    },
+    {
       "id": "riaz-unwelcome-resemblance",
       "author": "Fahmida Riaz",
       "date": "1996 / 2015 translation",
@@ -667,6 +924,39 @@
       },
       "background_sources": [
         "https://www.rekhta.org/poets/fahmida-riaz/profile"
+      ]
+    },
+    {
+      "id": "lopatin-thriller",
+      "author": "Daniel Lopatin / Oneohtrix Point Never",
+      "date": "2014",
+      "angle": "Familiar enough to unsettle",
+      "quote": "Thrillers rely on certain archetypes and our familiarity with them is quietly driving all of the tension.",
+      "context": "Familiarity can make us uneasy. Lopatin describes thriller conventions working beneath a viewer’s attention, building tension because the patterns are already known. A score can strengthen that effect without announcing itself. Elsewhere in the interview, he describes taking existing sounds and discovering uses that their original settings did not invite.",
+      "work": "Oneohtrix Point Never goes intergalactic",
+      "citation": "Interview by Aurora Mitchell, Dazed, 3 October 2014; answer on psychological thrillers.",
+      "url": "https://www.dazeddigital.com/music/article/22050/1/oneohtrix-point-never-goes-intergalactic",
+      "note": "Lopatin was preparing a live rescore of Magnetic Rose. His remarks distinguish what familiar conventions do from how noticeable they are.",
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "music",
+          "literature"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://daily.redbullmusicacademy.com/2012/04/oneohtrix-interview/",
+        "https://www.umusicpub.com/uk/artists/oneohtrix-point-never"
       ]
     },
     {
@@ -935,6 +1225,38 @@
       ]
     },
     {
+      "id": "ramdass-family-religion",
+      "author": "Ram Dass",
+      "date": "Posted 2016 · talk undated",
+      "angle": "Coming back to the familiar",
+      "quote": "the last places you end up getting conscious are with your family, and usually in your original religious tradition.",
+      "context": "Spiritual discovery can feel easier far from home. Ram Dass describes people recognizing beauty in an unfamiliar tradition while rejecting comparable rituals in their own. Old obligations and emotional reactions can make the familiar difficult to see afresh. Returning becomes possible when inherited practice is approached with renewed participation.",
+      "work": "Playing your Part in Family and Religion, Part One",
+      "citation": "Love Serve Remember Foundation; web publication 9 February 2016, updated 14 August 2020. Original talk date unestablished.",
+      "url": "https://www.ramdass.org/on-playing-your-part-in-family-and-religion-part-one/",
+      "note": "The date and era refer to the published web text. The foundation does not identify the date of the original talk.",
+      "short_background": "United States · teaching lineage in India",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "religion"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://www.ramdass.org/obituary-ram-dass/",
+        "https://www.ramdass.org/on-playing-your-part-in-family-and-religion-part-one/"
+      ]
+    },
+    {
       "id": "eco",
       "author": "Umberto Eco",
       "date": "1985",
@@ -994,6 +1316,38 @@
       },
       "background_sources": [
         "https://ilcs.sas.ac.uk/research-centres/centre-study-contemporary-womens-writing-ccww/ccww-author-pages/german/yoko-tawada"
+      ]
+    },
+    {
+      "id": "shklovsky-seeing-again",
+      "author": "Viktor Shklovsky",
+      "date": "1917/1919",
+      "angle": "Seeing takes time",
+      "quote": "The goal of art is to create the sensation of seeing, and not merely recognizing, things;",
+      "context": "Routine lets us recognize things without attending to them. Shklovsky asks art to interrupt that economy, making perception take time. His examples include Tolstoy’s unsettling descriptions of accepted practices. Yet strangeness depends on context: ordinary speech can disrupt an elevated literary style, and a once-startling device can itself become routine.",
+      "work": "Art, as Device",
+      "citation": "Translated and introduced by Alexandra Berlina, Poetics Today 36.3 (2015), p.162. Translation follows the expanded 1919 text.",
+      "url": "https://doi.org/10.1215/03335372-3160709",
+      "note": "English translation by Alexandra Berlina. The expanded 1919 version follows the essay first published in 1917.",
+      "short_background": "Russia",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "philosophy"
+        ],
+        "geography": [
+          "europe"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://api.pageplace.de/preview/DT0400.9781501310409_A29974059/preview-9781501310409_A29974059.pdf"
       ]
     },
     {
@@ -1155,6 +1509,37 @@
       ]
     },
     {
+      "id": "pinker-negotiating-relationship",
+      "author": "Steven Pinker",
+      "date": "2007",
+      "angle": "How close are we?",
+      "quote": "So every sentence has to do two things at once: convey a message and continue to negotiate that relationship.",
+      "context": "Familiarity between speakers is something language helps make. Pinker examines how a request or insinuation can convey information while claiming a degree of closeness or authority. The risk is that the relationship presumed by one speaker is not accepted by the other.",
+      "work": "Words Don’t Mean What They Mean",
+      "citation": "TIME, 6 September 2007; excerpt from The Stuff of Thought. Paragraph on conversational partners and familiarity.",
+      "url": "https://time.com/archive/6682074/book-excerpt-steven-pinker-words-dont-mean-what-they-mean/",
+      "note": "His examples include requests, innuendo and diplomatic ambiguity.",
+      "short_background": "Canada · United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "psychology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://stevenpinker.com/biocv"
+      ]
+    },
+    {
       "id": "mingyur-familiar-freedom",
       "author": "Yongey Mingyur Rinpoche & Eric Swanson",
       "angle": "When freedom feels unfamiliar",
@@ -1187,6 +1572,37 @@
         "https://www.tergarsangha.org/en/our-teacher/yongey-mingyur-rinpoche/detailed-biography",
         "https://www.penguinrandomhouse.com/books/115218/the-joy-of-living-by-yongey-mingyur-rinpoche-and-eric-swanson/",
         "https://www.penguinrandomhouseretail.com/author/?authorid=73401"
+      ]
+    },
+    {
+      "id": "pema-chodron-hooked",
+      "author": "Pema Chödrön",
+      "date": "2003",
+      "angle": "Discomfort mistaken for comfort",
+      "quote": "This is how we weaken the patterns that keep us hooked into discomfort that we mistake as comfort.",
+      "context": "A criticism can set off a familiar response before we notice what happened. Chödrön describes how the relief associated with that response can keep us repeating it. Her instruction is to practice staying with the initial unease, with kindness toward ourselves, before following the urge to act.",
+      "work": "How We Get Hooked and How We Get Unhooked",
+      "citation": "Shambhala Sun, March 2003; republished by Lion’s Roar, January 13, 2023. Paragraph beginning “We train in sitting still with our desire to scratch.”",
+      "url": "https://www.lionsroar.com/how-we-get-hooked-shenpa-and-how-we-get-unhooked/",
+      "note": "Chödrön develops this teaching through meditation and communal practice at Gampo Abbey. Her account includes becoming attached to a supposedly successful meditation session.",
+      "short_background": "United States; Tibetan Buddhist monastic teaching in Canada",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "religion"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://pemachodronfoundation.org/about/"
       ]
     },
     {
@@ -1354,6 +1770,45 @@
       },
       "background_sources": [
         "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
+      ]
+    },
+    {
+      "id": "mernissi-size-six",
+      "author": "Fatema Mernissi",
+      "date": "2001",
+      "angle": "Compared to what?",
+      "quote": "I am too big compared to what?",
+      "context": "A department-store assistant tells Mernissi that her hips are too large. The assistant treats standard clothing sizes as obvious; Mernissi had taken Moroccan compliments about her hips as evidence of a much wider consensus. Their conversation exposes how a local expectation can pass for a universal measure of beauty.",
+      "work": "Scheherazade Goes West: Different Cultures, Different Harems",
+      "citation": "Chapter “Size 6: The Western Women’s Harem.” Quoted from the authorized abridgment in Writing Responsibly: Communities in Conversation (2012), p. 160.",
+      "url": "https://www.simonandschuster.com/books/Scheherazade-Goes-West/Fatema-Mernissi/9780743422536",
+      "note": "Mernissi later draws on Bourdieu’s account of symbolic violence. Her broad East–West comparisons are part of her argument; the encounter does not establish uniform beauty standards across either region.",
+      "short_background": "Morocco; study and scholarly work in France and the United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature",
+          "sociology"
+        ],
+        "geography": [
+          "africa"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://fatemamernissi.com/about-us"
+      ],
+      "related": [
+        {
+          "id": "bourdieu-distinction",
+          "label": "Pierre Bourdieu · learned taste",
+          "note": "Mernissi later draws on Bourdieu’s account of symbolic violence; her encounter also exposes her own expectations about beauty."
+        }
       ]
     },
     {
@@ -2037,6 +2492,39 @@
       },
       "background_sources": [
         "https://plato.stanford.edu/entries/chinese-change/"
+      ]
+    },
+    {
+      "id": "watts-fixed-intelligible",
+      "author": "Alan Watts",
+      "date": "1951",
+      "angle": "When understanding demands permanence",
+      "quote": "We have thus made a problem for ourselves by confusing the intelligible with the fixed.",
+      "context": "Words and categories help us handle a changing world. Watts argues that trouble begins when their apparent stability becomes a requirement we impose on experience itself. In this chapter, the desire for certainty makes movement seem unintelligible, even though living requires us to participate in it.",
+      "work": "The Wisdom of Insecurity",
+      "citation": "Chapter III, “The Great Stream”; PDF p.34 in the later Vintage edition consulted.",
+      "url": "https://www.crisrieder.org/thejourney/wp-content/uploads/2024/05/The-Wisdom-of-Insecurity-Alan-Watts.pdf#page=34",
+      "note": "The page link refers to the later Vintage edition consulted, not first-edition pagination.",
+      "short_background": "England · United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "philosophy",
+          "religion"
+        ],
+        "geography": [
+          "europe",
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://cdn.alanwatts.org/biography"
       ]
     }
   ]
