@@ -185,6 +185,66 @@
       ]
     },
     {
+      "id": "sarashina-life-from-stories",
+      "author": "Sugawara no Takasue no Musume (Takasue’s daughter)",
+      "date": "11th century",
+      "angle": "A life learned from stories",
+      "quote": "I would be just like the Shining Genji’s Yūgao or the Uji captain’s Ukifune",
+      "context": "Reading Genji brings a grieving girl comfort and delight. Its passages become so familiar that she knows them by heart; its heroines become models for the woman she expects to be. Looking back, she questions those expectations. The pleasure of inhabiting a story and the risk of letting it script a life sit close together.",
+      "work": "The Sarashina Diary",
+      "citation": "Reader’s Edition, translated by Sonja Arntzen and Itō Moriyuki (Columbia University Press, 2018), pp. 13–14.",
+      "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Sarashina_Diary.pdf#page=45",
+      "note": "Retrospective literary self-presentation, with sophisticated allusions beneath its apparent naïveté. This is not a simple progression from fiction to Buddhist truth. The excerpt ends within a sentence. The author’s personal name is unrecorded.",
+      "short_background": "Heian Japan · Kazusa and Kyoto",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "middle-period"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://www.imuseum.jp/siryo_chosa_kenkyu/kenkyu/satoshi_narumi/3/465.html"
+      ]
+    },
+    {
+      "id": "taketori-jeweled-branch",
+      "author": "Anonymous · The Tale of the Bamboo Cutter",
+      "date": "c. 9th–10th century",
+      "angle": "Just as described",
+      "quote": "’tis just such as you described, failing in no particular",
+      "context": "Asked to bring a jeweled branch from Hōrai, Prince Kuramochi secretly commissions craftsmen to make it. The branch fits the description, and his account of the journey moves Kaguya’s adoptive father to tears. Then the unpaid craftsmen arrive. A story and object that satisfy expectations turn out to have a very different history.",
+      "work": "Taketori monogatari / The Tale of the Bamboo Cutter",
+      "citation": "“The Story of the Old Bamboo Wicker-Worker,” Book IV, in F. Victor Dickins, Primitive & Mediaeval Japanese Texts (1906), p. 340; episode pp. 338–346.",
+      "url": "https://archive.org/details/primitivemediaev00dickuoft/page/340/mode/2up",
+      "note": "The branch is extraordinary, not an ordinary familiar-looking object. The comparison concerns confidence in a convincing account and a match to expectations. Early Heian composition; precise date and author unknown.",
+      "short_background": "Japanese tale · anonymous authorship",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "middle-period"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": []
+      },
+      "background_sources": [
+        "https://rmda.kulib.kyoto-u.ac.jp/item/rb00010893/explanation/taketori"
+      ]
+    },
+    {
       "id": "analects-warm-old-know-new",
       "author": "Confucius, as portrayed in the Analects",
       "date": "Ancient China",
