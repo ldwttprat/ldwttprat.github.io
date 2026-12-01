@@ -293,3 +293,13 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
   .passage .study-source-link { float:none; width:min(100%,280px); margin:0 auto 24px }
   .passage .study-source-link .author-portrait { width:100%; max-width:100%; margin:0 }
 }
+
+/* Give the broad musician cutouts the same visual weight as tall portraits. */
+#byrne-familiar-surprise .author-portrait,
+#garcia-improvisation .author-portrait { float:none; display:block; width:min(100%,560px,var(--portrait-max-width,560px)); max-width:100%; height:min(400px,var(--portrait-max-height,400px)); margin:0 auto 28px }
+.intro { padding-left:18px; padding-right:18px }
+@media (max-width:520px) {
+  #byrne-familiar-surprise .author-portrait,
+  #garcia-improvisation .author-portrait { height:auto; max-height:min(300px,var(--portrait-max-height,300px)); margin-bottom:24px }
+  .intro { padding-left:16px; padding-right:16px }
+}
