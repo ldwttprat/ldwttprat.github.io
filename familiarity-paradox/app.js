@@ -97,7 +97,7 @@ function startParade() {
     const bounds = cards.getBoundingClientRect();
     const readingTop = document.querySelector('.topbar').getBoundingClientRect().height +
       document.querySelector('.collection-nav').getBoundingClientRect().height;
-    return bounds.top <= readingTop + 32 && bounds.bottom > readingTop + 120;
+    return bounds.top <= readingTop && bounds.bottom > readingTop + 160;
   }
   function requestVisit() {
     if (!enabled || document.hidden || active || !cardsAreVisible() || performance.now() < nextAllowedAt) return false;
@@ -112,7 +112,11 @@ function startParade() {
     // Fit the rotated silhouette between the sticky navigation and floating controls.
     // Oversized viewport-relative images cropped off the head in the earlier design.
     const density = Math.max(1, window.devicePixelRatio || 1);
-    const topInset = document.querySelector('.topbar').getBoundingClientRect().height + 90;
+    const topInset = Math.max(
+      document.querySelector('.topbar').getBoundingClientRect().bottom,
+      document.querySelector('.collection-nav').getBoundingClientRect().bottom,
+      byId('cards').getBoundingClientRect().top
+    ) + 40;
     const bottomInset = window.innerWidth <= 520 ? 128 : 92;
     const availableHeight = Math.max(120, window.innerHeight - topInset - bottomInset);
     const radians = Math.abs(turn) * Math.PI / 180;
@@ -153,6 +157,7 @@ function startParade() {
   }, {passive:true});
   window.addEventListener('scroll', () => {
     document.body.classList.toggle('at-hero', heroIsVisible());
+    if (active && !cardsAreVisible()) clearVisit();
     const threshold = Math.max(360, Math.min(650, window.innerHeight * .75));
     scrollDistance = Math.min(threshold, scrollDistance + Math.abs(window.scrollY - lastScrollY));
     lastScrollY = window.scrollY;
@@ -380,6 +385,7 @@ async function start() {
     const artwork = [
       ['Opening engraving', 'Gabriel Huquier after Claude Gillot · Bibliothèque nationale de France · Public domain. Unmodified.'],
       ['Derby porcelain, front and profile', 'Metropolitan Museum of Art · CC0.'],
+      ['Animated hero', 'Adapted from Lindsey’s existing Canva animation of the Derby porcelain bust; transparent crop and lossless WebP conversion. Original object images: Metropolitan Museum of Art · CC0.'],
       ['Frightened Harlequin', 'Meissen · Metropolitan Museum of Art · CC0.'],
       ['Arlequin illustration', 'Maurice Sand, 1860 · Public domain.'],
       ['Tristano Martinelli', 'Seventeenth-century costume image · Public domain.'],

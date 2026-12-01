@@ -332,3 +332,14 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
   #chomei-same-city .author-portrait { float:none; width:min(100%,var(--portrait-max-width,560px)); max-width:100%; height:auto; max-height:min(300px,var(--portrait-max-height,300px)); margin:0 auto 24px }
   .intro { padding-left:16px; padding-right:16px }
 }
+
+/* Frame the existing turning-bust animation without the scroll drift. */
+.hero-figure img.hero-animation { top:2%; right:0; height:145%; animation:none }
+@media (max-width:520px) { .hero-figure img.hero-animation { top:6%; right:-18vw; height:125% } }
+
+@media (prefers-reduced-motion:reduce) {
+  .hero-figure img.hero-animation { top:-9%; right:-3vw; height:126% }
+}
+@media (prefers-reduced-motion:reduce) and (max-width:520px) {
+  .hero-figure img.hero-animation { top:0; right:-40vw; height:110% }
+}
