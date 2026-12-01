@@ -5,10 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Familiarity Paradox · Lindsey DeWitt Prat</title>
   <meta name="description" content="A curated collection by Lindsey DeWitt Prat. Writers, artists, and thinkers on what the familiar helps us see—and what it can hide.">
-  <meta name="theme-color" content="#22223b">
+  <meta name="theme-color" content="#000000">
   <link rel="preload" href="assets/ibm-plex-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;900&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261201-all-images1">
-  <script src="app.js?v=20261201-all-images1" defer></script>
+  <link rel="stylesheet" href="redesign.css?v=20261201-release3">
+  <script src="app.js?v=20261201-release3" defer></script>
 </head>
 <body id="page-top" data-collection="passages">
   <a class="skip" href="#collection">Skip to passages</a>
@@ -24,26 +28,33 @@
   </header>
   <main>
     <section class="hero" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <p class="curator-credit">Curated lovingly (and subjectively) by <a href="/bio/">Lindsey DeWitt Prat</a>, to accompany my <a href="https://inclusiveailab.org/" target="_blank" rel="noopener noreferrer">Inclusive AI Lab</a> blog.</p>
-        <h1 id="page-title">The familiarity <em>paradox</em></h1>
-        <p class="hero-context">The familiar helps us find our way. It can also make us think we know more than we do. These passages, songs, and studies explore the pleasures and pitfalls of recognition across languages, places, and centuries.</p>
-        <a class="hero-start" href="#collection">Wander through the collection ↓</a>
-      </div>
-      <figure class="hero-art">
-        <a href="./#fatouville" aria-label="Read the Arlequin entry"><img src="assets/arlequin-huquier-gillot.jpg" width="2864" height="2467" alt="An engraving of masked Arlequin on a donkey cart, dressed as an ambassador from the Moon, with other characters gathered around him." fetchpriority="high"></a>
-        <figcaption><a href="./#fatouville">Arlequin’s Moon. “It’s just like here.”</a><span>Gabriel Huquier after Claude Gillot · BnF · Public domain</span></figcaption>
+      <figure class="hero-figure">
+        <img src="assets/arlequin-front.png" width="1280" height="1610" alt="A porcelain bust of Harlequin in a black half-mask, white hat and ruff, and a coat of colored diamonds." fetchpriority="high">
+        <figcaption>Derby Porcelain Manufactory, <i>Bust of Harlequin</i>, ca. 1770s · The Met · CC0</figcaption>
       </figure>
+      <p class="hero-prelude">We may crave the familiar, but <span class="hero-warning">watch out</span>—its allure can make appearances easy to believe. <a class="arlequin-invitation" href="./?view=passages#fatouville">Just ask Arlequin.</a></p>
+      <h1 id="page-title"><span class="title-line">the familiarity</span><em class="title-script">paradox</em></h1>
     </section>
+    <div class="collection-opening">
+      <div class="welcome-copy">
+      <p>Welcome to a collection of <span id="collection-size" class="collection-size">111</span> passages, songs, and studies exploring the pleasures and pitfalls of recognition across languages, places, and centuries.</p>
+      <p class="welcome-credit">Curated lovingly (and subjectively) by me, Lindsey DeWitt Prat, to accompany my <a href="https://inclusiveailab.org/" target="_blank" rel="noopener noreferrer">Inclusive AI Lab</a> blog post.<br>Have a wander, and <button class="listen-inline" type="button" aria-controls="listening" aria-expanded="false">a listen</button> too!</p>
+      </div>
+      <div class="collection-explore">
+        <div class="thinker-cloud" aria-hidden="true">
+          <div class="name-band name-band-top"><div class="name-track"></div></div>
+          <div class="name-band name-band-bottom"><div class="name-track"></div></div>
+        </div>
+      <label class="index-label screen-reader" for="entry-index">Jump to an entry</label>
+      <select id="entry-index" class="entry-index"><option value="">Choose a writer or work…</option></select>
+      </div>
+    </div>
     <div class="layout">
-    <aside id="browse" class="intro" aria-labelledby="browse-title">
-      <h2 class="browse-title" id="browse-title">Find a way in</h2>
+    <aside id="browse" class="intro" aria-label="Browse filters">
       <nav class="browse" aria-label="Browse the collection">
-        <button id="all" class="all-button" type="button" aria-pressed="true">All passages <span id="all-count"></span></button>
         <div id="facets"></div>
       </nav>
       <div id="active-filters" aria-label="Selected filters"></div>
-      <button id="surprise" class="quiet-button" type="button">Surprise me</button>
 
       <p class="suggest-shortcut"><a href="https://github.com/ldwttprat/ldwttprat.github.io/issues/new?template=suggest-familiarity-entry.yml" target="_blank" rel="noopener noreferrer" title="Public suggestion form on GitHub; account required">Suggest an entry ↗</a></p>
     </aside>
@@ -51,15 +62,11 @@
       <nav class="collection-nav" aria-label="Collections">
         <a href="./?view=featured#collection" data-collection-link="featured" hidden>Featured <span></span></a>
         <a href="./?view=passages#collection" data-collection-link="passages">Passages <span></span></a>
-        <a href="research.html" data-collection-link="research" aria-label="AI and related studies">Studies <span></span></a>
+        <a href="research.html" data-collection-link="research" aria-label="AI and related studies">AI &amp; related studies <span></span></a>
       </nav>
 
       <h2 class="screen-reader">The passages</h2>
-      <p class="collection-intro" id="collection-intro">Browse by curiosity, follow a connection, or let a song take you somewhere.</p>
-      <div class="collection-head" tabindex="-1" id="reading-top"><span id="count" role="status" aria-live="polite">Loading entries…</span><a class="browse-shortcut" href="#browse">Browse filters ↑</a></div>
-      <label class="index-label" for="entry-index">Jump to an entry</label>
-      <select id="entry-index" class="entry-index"><option value="">Choose a writer or work…</option></select>
-      <nav id="pages-top" class="pagination" aria-label="Entry pages"></nav>
+      <div class="collection-head" tabindex="-1" id="reading-top"><span id="count" class="screen-reader" role="status" aria-live="polite">Loading entries…</span><a class="browse-shortcut" href="#browse">Browse filters ↑</a></div>
       <div id="empty" hidden><p>No matches for this combination.</p><button id="reset" class="quiet-button" type="button">Show all passages</button></div>
       <div id="cards"></div>
       <div class="page-ending" id="page-ending">
@@ -79,6 +86,7 @@
       <div id="media-credit-list"></div>
     </details>
   </footer>
+  <div class="bottom-bar" aria-hidden="true"></div>
       <section class="listening" id="listening" aria-labelledby="music-heading" hidden>
         <div class="music-heading"><h2 id="music-heading">Listen while you wander</h2><div class="music-window-controls"><button id="stop-music" class="close-music" type="button" aria-label="Stop and close music" title="Stop and close">×</button></div></div>
         <label class="screen-reader" for="track">Choose a recording</label>
@@ -89,8 +97,8 @@
         <div class="music-links"><a id="track-entry" href="#hunter-terrapin-storytelling">Read the entry</a></div>
       </section>
   <button id="music-toggle" class="music-toggle" type="button" aria-expanded="false" aria-controls="listening">♫ Listen</button>
-  <button id="parade-toggle" class="parade-toggle" type="button" aria-controls="arlequin-parade" hidden>Pause Arlequins</button>
   <a id="back-to-top" class="back-to-top" href="#page-top" hidden>↑ Back to top</a>
+  <span id="new-tab-note" class="screen-reader">Opens in a new tab.</span>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

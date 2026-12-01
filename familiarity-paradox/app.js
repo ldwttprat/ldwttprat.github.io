@@ -6,9 +6,20 @@ const node = (tag, text, className) => {
   if (className) element.className = className;
   return element;
 };
+function describeOutsideLink(anchor) {
+  const url = new URL(anchor.href, location.href);
+  const base = new URL('./', location.href).pathname;
+  if (url.origin === location.origin && [base, `${base}index.html`, `${base}research.html`].includes(url.pathname)) return;
+  anchor.target = '_blank'; anchor.rel = 'noopener noreferrer';
+  anchor.setAttribute('aria-describedby', 'new-tab-note');
+  if (!anchor.title) anchor.title = 'Opens in a new tab';
+  if (anchor.textContent.trim() && !anchor.textContent.includes('↗') && !anchor.querySelector('img,.external-link-mark')) {
+    const mark = node('span', ' ↗', 'external-link-mark'); mark.setAttribute('aria-hidden', 'true'); anchor.append(mark);
+  }
+}
 const link = (text, href) => {
   const a = node('a', text); a.href = href;
-  if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+  describeOutsideLink(a);
   return a;
 };
 const button = (text, className, action) => {
@@ -21,6 +32,29 @@ function toast(message) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => byId('toast').textContent = '', 3500);
 }
+const displayAuthor = author => author.replace(/\s*\(composite text\)/gi, '');
+function startThinkerCloud(cards) {
+  const cloud = document.querySelector('.thinker-cloud');
+  const first = ['zhuangzi-well-frog', 'maathai-changing-perspectives', 'novalis-romanticizing',
+    'emezi-nigerian-english', 'sor-juana-everyone', 'leibniz', 'mitchell-both-sides', 'serres'];
+  const ordered = [...first.map(id => cards.find(card => card.id === id)), ...cards].filter(Boolean);
+  const names = [...new Set(ordered.map(card => displayAuthor(card.author)))];
+  cloud.dataset.nameCount = String(names.length);
+  const tracks = [...cloud.querySelectorAll('.name-track')];
+  tracks.forEach((track, index) => {
+    const offset = index ? Math.ceil(names.length / 2) : 0;
+    const sequence = [...names.slice(offset), ...names.slice(0, offset)].join(' · ') + ' · ';
+    track.replaceChildren(node('span', sequence), node('span', sequence));
+  });
+  const updateSpeed = () => tracks.forEach(track => {
+    track.style.setProperty('--marquee-duration', `${track.scrollWidth / 2 / 32}s`);
+  });
+  document.fonts.ready.then(updateSpeed);
+  new ResizeObserver(updateSpeed).observe(cloud);
+  const updateVisibility = () => { cloud.classList.toggle('is-paused', document.hidden); };
+  document.addEventListener('visibilitychange', updateVisibility);
+  updateVisibility();
+}
 async function readJSON(path) {
   const response = await fetch(path, {cache:'no-cache'});
   if (!response.ok) throw new Error(`Could not load ${path}`);
@@ -29,15 +63,14 @@ async function readJSON(path) {
 function startParade() {
   const stage = byId('arlequin-parade');
   const track = byId('parade-track');
-  const control = byId('parade-toggle');
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   // Original PNG dimensions keep every cutout below its available pixel resolution.
   const figures = [
-    ['sand', 939, 1676, 155, -8], ['fokine', 1061, 1482, 175, 8],
-    ['early', 1133, 1388, 145, -12], ['front', 1280, 1610, 185, 6],
-    ['meissen', 909, 1731, 165, -3], ['martinelli', 1009, 1559, 155, 12],
-    ['profile', 1280, 1610, 185, -6], ['puppet', 754, 2084, 190, 10],
-    ['caylus', 1233, 1275, 135, 4]
+    ['sand', 939, 1676, .98, -4], ['fokine', 1061, 1482, .95, 3],
+    ['early', 1133, 1388, .96, -2], ['front', 1280, 1610, .98, 3],
+    ['meissen', 909, 1731, .98, 2], ['martinelli', 1009, 1559, .98, -3],
+    ['profile', 1280, 1610, .98, 3], ['puppet', 754, 2084, 1, -2],
+    ['caylus', 1233, 1275, .92, 2]
   ];
   let enabled = !preference.matches;
   let active = false;
@@ -47,31 +80,54 @@ function startParade() {
   let scrollDistance = 0;
   let lastScrollY = window.scrollY;
   let viewportWidth = window.innerWidth;
+  let viewportHeight = window.innerHeight;
   let pixelRatio = window.devicePixelRatio;
   function clearVisit(cooldown = true) {
     visitToken += 1;
     track.replaceChildren(); active = false; stage.hidden = true;
     if (cooldown) nextAllowedAt = performance.now() + 12000;
   }
-  function updateControl() {
-    control.textContent = enabled ? 'Pause Arlequins' : 'Show Arlequins';
-    control.title = enabled ? 'Pause the occasional moving figures' : 'Enable occasional moving figures';
+  function heroIsVisible() {
+    return document.querySelector('.hero').getBoundingClientRect().bottom >
+      document.querySelector('.topbar').getBoundingClientRect().height + 90;
+  }
+  function cardsAreVisible() {
+    const cards = byId('cards');
+    if (!cards) return false;
+    const bounds = cards.getBoundingClientRect();
+    const readingTop = document.querySelector('.topbar').getBoundingClientRect().height +
+      document.querySelector('.collection-nav').getBoundingClientRect().height;
+    return bounds.top <= readingTop + 32 && bounds.bottom > readingTop + 120;
   }
   function requestVisit() {
-    if (!enabled || document.hidden || active || performance.now() < nextAllowedAt) return false;
+    if (!enabled || document.hidden || active || !cardsAreVisible() || performance.now() < nextAllowedAt) return false;
     active = true; scrollDistance = 0; stage.hidden = false;
     const token = ++visitToken;
     const index = nextFigure++ % figures.length;
-    const [name, width, height, viewportHeight, lift] = figures[index];
+    const [name, width, height, scale, turn] = figures[index];
     const visitor = node('div', undefined, 'parade-visitor');
     const image = node('img', undefined, 'parade-figure');
     image.src = `assets/arlequin-${name}.png`; image.alt = ''; image.draggable = false;
     image.width = width; image.height = height; image.decoding = 'async';
-    image.style.setProperty('--figure-height', `${viewportHeight}svh`);
-    image.style.setProperty('--figure-lift', `${lift}svh`);
-    image.style.setProperty('--figure-turn', `${[-6, 4, -3, 5, 2, -5, 4, -3, 3][index]}deg`);
+    // Fit the rotated silhouette between the sticky navigation and floating controls.
+    // Oversized viewport-relative images cropped off the head in the earlier design.
     const density = Math.max(1, window.devicePixelRatio || 1);
-    image.style.setProperty('--resolution-cap', `${height / density}px`);
+    const topInset = document.querySelector('.topbar').getBoundingClientRect().height + 90;
+    const bottomInset = window.innerWidth <= 520 ? 128 : 92;
+    const availableHeight = Math.max(120, window.innerHeight - topInset - bottomInset);
+    const radians = Math.abs(turn) * Math.PI / 180;
+    const ratio = width / height;
+    const rotatedHeight = Math.cos(radians) + ratio * Math.sin(radians);
+    const rotatedWidth = ratio * Math.cos(radians) + Math.sin(radians);
+    const displayHeight = Math.min(availableHeight * scale / rotatedHeight,
+      (window.innerWidth - 40) / rotatedWidth, height / density);
+    const boundsHeight = displayHeight * rotatedHeight;
+    const centerY = topInset + availableHeight / 2;
+    image.style.setProperty('--figure-height', `${displayHeight}px`);
+    image.style.setProperty('--figure-turn', `${turn}deg`);
+    visitor.style.setProperty('--visit-top', `${centerY - displayHeight / 2}px`);
+    visitor.dataset.visibleTop = String(centerY - boundsHeight / 2);
+    visitor.dataset.visibleBottom = String(centerY + boundsHeight / 2);
     visitor.append(image); track.replaceChildren(visitor);
     image.decode().then(() => {
       if (token !== visitToken) return;
@@ -86,27 +142,23 @@ function startParade() {
     visitor.addEventListener('animationend', () => { if (token === visitToken) clearVisit(); }, {once:true});
     return true;
   }
-  control.addEventListener('click', () => {
-    enabled = !enabled; updateControl();
-    if (!enabled) clearVisit(false);
-    else { nextAllowedAt = 0; requestVisit(); }
-  });
   preference.addEventListener('change', () => {
-    if (preference.matches) { enabled = false; clearVisit(false); updateControl(); }
+    enabled = !preference.matches;
+    if (!enabled) clearVisit(false);
   });
   document.addEventListener('visibilitychange', () => stage.classList.toggle('is-paused', document.hidden));
   window.addEventListener('resize', () => {
-    if (active && (window.innerWidth !== viewportWidth || window.devicePixelRatio !== pixelRatio)) clearVisit();
-    viewportWidth = window.innerWidth; pixelRatio = window.devicePixelRatio;
+    if (active && (window.innerWidth !== viewportWidth || window.innerHeight !== viewportHeight || window.devicePixelRatio !== pixelRatio)) clearVisit();
+    viewportWidth = window.innerWidth; viewportHeight = window.innerHeight; pixelRatio = window.devicePixelRatio;
   }, {passive:true});
   window.addEventListener('scroll', () => {
+    document.body.classList.toggle('at-hero', heroIsVisible());
     const threshold = Math.max(360, Math.min(650, window.innerHeight * .75));
     scrollDistance = Math.min(threshold, scrollDistance + Math.abs(window.scrollY - lastScrollY));
     lastScrollY = window.scrollY;
     if (scrollDistance >= threshold) requestVisit();
   }, {passive:true});
-  control.hidden = false;
-  updateControl();
+  document.body.classList.toggle('at-hero', heroIsVisible());
   return {request:requestVisit};
 }
 const arlequinVisits = startParade();
@@ -127,14 +179,29 @@ async function start() {
   let kind, itemName, plural;
   let cards = [];
   const indexed = new Map(allCards.map(card => [card.id, card]));
+  byId('collection-size').textContent = String(allCards.length);
+  startThinkerCloud(allCards);
   const featuredCards = [...new Set(featured)].map(id => indexed.get(id)).filter(Boolean);
+  const entryIndex = byId('entry-index');
+  const indexPrompt = node('option', 'Choose a writer or work…'); indexPrompt.value = '';
+  entryIndex.replaceChildren(indexPrompt);
+  const alphabeticalCards = [...allCards].sort((a, b) =>
+    displayAuthor(a.author).localeCompare(displayAuthor(b.author), 'en', {sensitivity:'base'}) ||
+    a.work.localeCompare(b.work, 'en', {sensitivity:'base'}));
+  for (const [label, entries] of [['Featured', featuredCards], ['Full collection · A–Z', alphabeticalCards]]) {
+    const group = node('optgroup'); group.label = label;
+    for (const c of entries) {
+      const option = node('option', `${displayAuthor(c.author)} · ${c.work}`);
+      option.value = c.id; group.append(option);
+    }
+    entryIndex.append(group);
+  }
   const selected = Object.fromEntries(facets.map(f => [f.id, new Set()]));
   const rendered = new Map();
   const inputs = [];
   const groups = [];
   const pageSize = () => kind === 'featured' ? Math.max(1, cards.length) : 6;
   let currentPage = 1;
-  let lastSurprise;
   const passageURL = c => `${c.collection === 'research' ? 'research.html' : './'}#${c.id}`;
   const tagsFor = (c, id) => c.tags[id] || [];
   function matches(c, ignore) {
@@ -157,7 +224,18 @@ async function start() {
     byId('reading-top').scrollIntoView({behavior:motion(), block:'start'});
     arlequinVisits.request();
   }
-  function changedFilters() { currentPage = 1; apply(); writeURL(); arlequinVisits.request(); }
+  const filterCards = () => kind === 'featured' ? allCards.filter(c => c.collection === 'passages') : cards;
+  function changedFilters() {
+    if (kind === 'featured') {
+      const openFacets = [...document.querySelectorAll('#facets details')].map(detail => detail.open);
+      const focused = document.activeElement;
+      const focusFacet = focused?.dataset.facet, focusTerm = focused?.value;
+      renderCollection('passages');
+      [...document.querySelectorAll('#facets details')].forEach((detail, index) => { detail.open = openFacets[index]; });
+      inputs.find(({facet, term}) => facet === focusFacet && term === focusTerm)?.input.focus({preventScroll:true});
+    }
+    currentPage = 1; apply(); writeURL(); arlequinVisits.request();
+  }
   function clear() { Object.values(selected).forEach(values => values.clear()); changedFilters(); }
   function filter(facet, term) {
     selected[facet].add(term); changedFilters(); readingTop();
@@ -177,7 +255,7 @@ async function start() {
   }
   function pagination(total) {
     const pages = Math.ceil(total / pageSize());
-    for (const id of ['pages-top', 'pages-bottom']) {
+    for (const id of ['pages-bottom']) {
       const nav = byId(id); nav.replaceChildren(); nav.hidden = pages < 2;
       if (pages < 2) continue;
       const previous = button('← Previous', 'page-button', () => goToPage(currentPage - 1));
@@ -201,27 +279,24 @@ async function start() {
     currentPage = Math.max(1, Math.min(currentPage, Math.ceil(total / size) || 1));
     const offset = (currentPage - 1) * size;
     const visible = new Set(active.slice(offset, offset + size).map(c => c.id));
-    for (const c of cards) rendered.get(c.id).hidden = !visible.has(c.id);
+    let visibleIndex = 0;
+    for (const c of cards) {
+      const article = rendered.get(c.id);
+      article.hidden = !visible.has(c.id);
+      article.classList.toggle('featured', !article.hidden && visibleIndex++ % 2 === 0);
+    }
     byId('count').textContent = kind === 'featured' ? `${total} ${total === 1 ? itemName : plural}` : total ? `${offset + 1}–${Math.min(offset + size, total)} of ${total} ${total === 1 ? itemName : plural}` : `0 ${plural}`;
     pagination(total);
-    const index = byId('entry-index'); index.replaceChildren();
-    const prompt = node('option', total ? 'Choose a writer or work…' : 'No matching entries'); prompt.value = ''; index.append(prompt);
-    for (const c of [...active].sort((a,b) => a.author.localeCompare(b.author))) {
-      const option = node('option', `${c.author} · ${c.work}`); option.value = c.id; index.append(option);
-    }
-    index.disabled = total === 0;
     byId('empty').hidden = total > 0;
-    byId('surprise').disabled = total === 0;
     byId('active-filters').replaceChildren();
     for (const {input, number, label, facet, term} of inputs) {
-      const count = cards.filter(c => matches(c, facet) && tagsFor(c, facet).includes(term)).length;
+      const count = filterCards().filter(c => matches(c, facet) && tagsFor(c, facet).includes(term)).length;
       input.checked = selected[facet].has(term);
       input.disabled = count === 0 && !input.checked;
       number.textContent = count;
-      input.setAttribute('aria-label', `${label}, ${count} ${count === 1 ? itemName : plural}`);
+      input.setAttribute('aria-label', `${label}, ${count} ${kind === 'featured' ? (count === 1 ? 'passage' : 'passages') : (count === 1 ? itemName : plural)}`);
       if (input.checked) byId('active-filters').append(button(`${label} ×`, 'selected-filter', () => { selected[facet].delete(term); changedFilters(); }));
     }
-    byId('all').setAttribute('aria-pressed', String(Object.values(selected).every(v => !v.size)));
     for (const {heading, members} of groups) heading.hidden = !members.some(c => visible.has(c.id));
   }
   function renderFacets() {
@@ -230,7 +305,7 @@ async function start() {
     detail.append(node('summary', f.label));
     const options = node('div', undefined, 'facet-options');
     for (const [term, label] of Object.entries(f.terms)) {
-      if (!cards.some(c => tagsFor(c, f.id).includes(term))) continue;
+      if (!filterCards().some(c => tagsFor(c, f.id).includes(term))) continue;
       const row = node('label', undefined, 'facet-option');
       const input = node('input'); input.type = 'checkbox'; input.dataset.facet = f.id; input.value = term;
       const number = node('span', '', 'number'); number.setAttribute('aria-hidden', 'true');
@@ -253,10 +328,14 @@ async function start() {
       portrait.src = c.portrait.src; portrait.alt = c.portrait.alt || `Portrait of ${c.author}`;
       portrait.loading = 'lazy'; portrait.decoding = 'async';
       portrait.style.setProperty('--portrait-turn', `${[-3, 2, -1, 4][allCards.indexOf(c) % 4]}deg`);
-      article.append(portrait);
+      if (c.collection === 'research') {
+        const sourceLink = link('', c.url); sourceLink.className = 'study-source-link';
+        sourceLink.setAttribute('aria-label', `Read the study by ${c.author}`);
+        sourceLink.append(portrait); article.append(sourceLink);
+      } else article.append(portrait);
     }
     const head = node('div', undefined, 'card-head');
-    const heading = node('div'); heading.append(node('h2', c.author));
+    const heading = node('div'); heading.append(node('h2', displayAuthor(c.author)));
     heading.append(node('p', `${c.country} · ${c.date}`, 'author-connections'));
     head.append(heading); article.append(head);
     const quote = node('blockquote', undefined, 'quote'); quote.cite = c.url; quote.append(node('p', `“${c.quote}”`)); article.append(quote);
@@ -365,24 +444,22 @@ async function start() {
     if (a.dataset.collectionLink === kind) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
-  byId('all').firstChild.textContent = kind === 'research' ? 'All studies ' : kind === 'featured' ? 'All featured entries ' : 'All passages ';
-  byId('all-count').textContent = cards.length;
   byId('reset').textContent = `Show all ${plural}`;
   if (kind === 'research') {
-    byId('collection-intro').textContent = 'AI studies and related research on repetition, recognition, and judgment.';
     byId('collection').setAttribute('aria-label','AI and related studies');
   } else if (kind === 'featured') {
-    byId('collection-intro').textContent = 'A few places to begin, chosen by Lindsey. Explore all passages and studies in the tabs above.';
     byId('collection').setAttribute('aria-label','Featured entries');
   } else {
-    byId('collection-intro').textContent = 'Browse by curiosity, follow a connection, or let a song take you somewhere.';
     byId('collection').setAttribute('aria-label','Passages');
   }
   }
-  byId('all').addEventListener('click', clear);
   byId('reset').addEventListener('click', clear);
   byId('entry-index').addEventListener('change', event => {
-    const c = indexed.get(event.target.value); if (c) showEntry(c);
+    const c = indexed.get(event.target.value);
+    if (!c) return;
+    if (cards.includes(c)) showEntry(c);
+    else { history.pushState(null, '', passageURL(c)); followHash(); }
+    event.target.value = '';
   });
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -392,6 +469,13 @@ async function start() {
     const base = new URL('./', location.href).pathname;
     const collectionPath = [base, `${base}index.html`, `${base}research.html`].includes(url.pathname);
     if (url.origin !== location.origin || !collectionPath) return;
+    if (anchor.matches('.hero-start, .skip, .browse-shortcut')) {
+      event.preventDefault();
+      history.pushState(null, '', url);
+      if (url.hash === '#browse') byId('browse').scrollIntoView({behavior:motion(), block:'start'});
+      else readingTop();
+      return;
+    }
     const c = indexed.get(url.hash.slice(1));
     if (c) {
       event.preventDefault();
@@ -404,21 +488,13 @@ async function start() {
       else readingTop();
     }
   });
-  function surprise() {
-    const active = cards.filter(c => matches(c));
-    const pool = active.length > 1 ? active.filter(c => c !== lastSurprise) : active;
-    if (!pool.length) return;
-    const c = pool[Math.floor(Math.random() * pool.length)]; lastSurprise = c;
-    showEntry(c);
-  }
-  byId('surprise').addEventListener('click', surprise);
   let followedHash = false;
   function followHash() {
     const target = indexed.get(location.hash.slice(1));
     const params = new URL(location.href).searchParams;
     const isResearch = location.pathname.endsWith('/research.html');
     const isBrowsing = params.has('page') || facets.some(f => params.has(f.id));
-    const wantsFeatured = featuredCards.length && !isResearch && (params.get('view') === 'featured' || (!params.has('view') && !isBrowsing && !target));
+    const wantsFeatured = featuredCards.length && !isResearch && !facets.some(f => params.has(f.id)) && (params.get('view') === 'featured' || (!params.has('view') && !isBrowsing && !target));
     const nextKind = wantsFeatured && (!target || featuredCards.includes(target)) ? 'featured' : target?.collection || (isResearch ? 'research' : 'passages');
     if (nextKind !== kind) renderCollection(nextKind);
     for (const f of facets) selected[f.id] = new Set((params.get(f.id) || '').split(',').filter(term => term in f.terms));
@@ -472,11 +548,16 @@ function openTrack(id) {
   byId('track').value = id; describeTrack();
   loadPlayer(true); toggleMusic(true);
 }
+let musicOpener = null;
 function toggleMusic(open) {
+  const wasHidden = byId('listening').hidden;
+  if (open && wasHidden) musicOpener = document.activeElement;
   byId('listening').hidden = !open;
   byId('music-toggle').setAttribute('aria-expanded', String(open));
+  document.querySelectorAll('.listen-inline').forEach(button => button.setAttribute('aria-expanded', String(open)));
   byId('music-toggle').textContent = open ? '♫ Minimize' : (loadedTrack ? '♫ Music' : '♫ Listen');
-  if (!open) byId('music-toggle').focus({preventScroll:true});
+  if (open && wasHidden) byId('track').focus({preventScroll:true});
+  if (!open) (musicOpener?.isConnected && musicOpener !== document.body ? musicOpener : byId('music-toggle')).focus({preventScroll:true});
 }
 async function startMusic() {
   tracks = await musicData; byId('track').replaceChildren();
@@ -490,9 +571,10 @@ async function startMusic() {
   byId('play-track').addEventListener('click', () => loadPlayer(true));
 }
 byId('music-toggle').addEventListener('click', () => toggleMusic(byId('listening').hidden));
+document.querySelectorAll('.listen-inline').forEach(button => button.addEventListener('click', () => toggleMusic(byId('listening').hidden)));
 byId('stop-music').addEventListener('click', () => { stopPlayer(); toggleMusic(false); });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && !byId('listening').hidden) toggleMusic(false); });
-start().catch(error => { console.error(error); byId('count').textContent = 'The collection could not load. Please refresh the page.'; });
+start().catch(error => { console.error(error); byId('count').classList.remove('screen-reader'); byId('count').textContent = 'The collection could not load. Please refresh the page.'; });
 startMusic().catch(error => { console.error(error); byId('track-context').textContent = 'Recordings could not load. Please refresh the page.'; });
 const topbar = document.querySelector('.topbar');
 new ResizeObserver(() => document.documentElement.style.setProperty('--header-height', `${topbar.getBoundingClientRect().height}px`)).observe(topbar);
@@ -504,3 +586,15 @@ byId('back-to-top').addEventListener('click', event => {
   byId('page-title').tabIndex = -1; byId('page-title').focus({preventScroll:true});
 });
 updateBackToTop();
+
+document.querySelectorAll('a[href]').forEach(describeOutsideLink);
+
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const numberObserver = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      byId('collection-size').classList.add('number-arrived');
+      numberObserver.disconnect();
+    }
+  }, {threshold:.5});
+  numberObserver.observe(byId('collection-size'));
+}
