@@ -94,6 +94,35 @@ async function start() {
       label.append(select); nav.append(previous, label, next);
     }
   }
+  const arlequins = ['sand', 'fokine', 'early', 'front', 'meissen', 'martinelli', 'profile', 'puppet', 'caylus'];
+  const entrances = new IntersectionObserver(items => {
+    for (const item of items) if (item.isIntersecting) {
+      item.target.classList.add('arrived'); entrances.unobserve(item.target);
+    }
+  }, {threshold:0.2});
+  function sprinkleArlequins(pageCards) {
+    entrances.disconnect();
+    for (const image of document.querySelectorAll('.arlequin-interlude')) image.remove();
+    if (!pageCards.length) return;
+    const seed = currentPage - 1 + (kind === 'research' ? 15 : 0);
+    const choices = [seed % arlequins.length, (seed + 3 + Math.floor(seed / arlequins.length)) % arlequins.length];
+    const slots = [Math.min(seed % 2, pageCards.length - 1)];
+    if (pageCards.length > 3) slots.push(Math.min(4 + seed % 2, pageCards.length - 1));
+    slots.forEach((slot, i) => {
+      const character = arlequins[choices[i]];
+      const stage = node('div', undefined, `arlequin-interlude ${((seed + i) % 2) ? 'from-left' : 'from-right'}`);
+      stage.setAttribute('aria-hidden', 'true');
+      const image = node('img', undefined, 'arlequin-sprinkle');
+      image.src = `assets/arlequin-${character}.png`; image.alt = ''; image.loading = 'lazy'; image.draggable = false;
+      const height = character === 'puppet' ? 210 : 112 + ((seed * 7 + i * 19) % 35);
+      stage.style.setProperty('--figure-height', `${height}px`);
+      stage.style.setProperty('--figure-turn', `${[-8, 5, -4, 8, 2, -6][(seed + i) % 6]}deg`);
+      stage.style.setProperty('--figure-inset', `${3 + (seed * 11 + i * 23) % 36}%`);
+      stage.append(image);
+      const target = rendered.get(pageCards[slot].id);
+      target.before(stage); entrances.observe(stage);
+    });
+  }
   function apply() {
     const active = cards.filter(c => matches(c));
     const total = active.length;
@@ -103,10 +132,7 @@ async function start() {
     for (const c of cards) rendered.get(c.id).hidden = !visible.has(c.id);
     byId('count').textContent = total ? `${offset + 1}–${Math.min(offset + pageSize, total)} of ${total} ${total === 1 ? itemName : plural}` : `0 ${plural}`;
     pagination(total);
-    const egg = byId('arlequin-egg');
-    egg.hidden = total <= pageSize || currentPage % 3 !== 2;
-    byId('page-ending').classList.toggle('has-arlequin', !egg.hidden);
-    if (!egg.hidden) egg.querySelector('img').src = ['assets/arlequin-front.png', 'assets/arlequin-sand.png', 'assets/arlequin-profile.png'][Math.floor(currentPage / 3) % 3];
+    sprinkleArlequins(active.slice(offset, offset + pageSize));
     const index = byId('entry-index'); index.replaceChildren();
     const prompt = node('option', total ? 'Choose a writer or work…' : 'No matching entries'); prompt.value = ''; index.append(prompt);
     for (const c of [...active].sort((a,b) => a.author.localeCompare(b.author))) {
@@ -250,7 +276,6 @@ async function start() {
     showEntry(c);
   }
   byId('surprise').addEventListener('click', surprise);
-  byId('arlequin-egg').addEventListener('click', surprise);
   function followHash() {
     const target = indexed.get(location.hash.slice(1));
     const nextKind = target?.collection || (location.pathname.endsWith('/research.html') ? 'research' : 'passages');
@@ -283,9 +308,6 @@ function describeTrack() {
   byId('track-entry').href = `./#${t.passage}`;
   byId('track-entry').textContent = 'Read the entry';
   byId('track-entry').setAttribute('aria-label', `Read the entry for ${t.title}`);
-  const video = byId('track-video');
-  video.hidden = t.type !== 'youtube';
-  video.href = t.type === 'youtube' ? `https://www.youtube.com/watch?v=${t.video}` : t.url;
 }
 function loadPlayer(autoplay = false) {
   const t = tracks.find(t => t.id === byId('track').value); if (!t || loadedTrack === t.id) return;
