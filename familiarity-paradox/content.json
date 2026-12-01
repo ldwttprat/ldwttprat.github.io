@@ -56,10 +56,10 @@
       "author": "Anne Mauduit de Fatouville",
       "date": "1684",
       "quote": "C’est tout comme ici.",
-      "translation": "“It’s just like here!”",
+      "translation": "“It’s just like here!” — translation for this collection",
       "context": "In Arlequin, empereur dans la lune, Arlequin describes his supposed lunar empire in terms his Parisian listeners recognize. The doctor and Colombine respond with the same delighted refrain. Recognition helps the trick succeed.",
       "work": "Arlequin, empereur dans la lune",
-      "citation": "Scene VIII, 1725 printing, p. 41. English rendering supplied here.",
+      "citation": "Scene VIII, 1725 printing, p. 41.",
       "url": "https://www.theatre-classique.fr/pages/pdf/FATOUVILLE_ARLEQUINEMPEREURDANSLALUNE.pdf#page=41",
       "note": "The refrain is spoken by several characters. This wording follows the modern transcription of the 1725 printing; the play was first performed in 1684.",
       "short_background": "France",
@@ -524,7 +524,7 @@
       "author": "Zeami Motokiyo",
       "date": "early 15th century",
       "quote": "昨日面白かりつる心慣らい、今日はめづらしからぬによりて、悪しと見るなり。",
-      "translation": "“What delighted yesterday has become habit, and today, no longer novel, it looks poor.” — working translation",
+      "translation": "“What delighted yesterday has become habit, and today, no longer novel, it looks poor.” — translation for this collection",
       "context": "Zeami tells actors that the flower, the interesting, and the novel are one and the same in an audience’s mind. A performance that charmed yesterday disappoints today for no fault in the playing. The audience has grown used to it. He treats familiarity as something an actor must plan around across a whole career.",
       "work": "風姿花伝 · 別紙口伝",
       "citation": "Besshi kuden (the separate secret teaching). Japanese from the Hosei University Noh Research Institute text.",
@@ -589,7 +589,7 @@
       "author": "Kongzi jiayu (compiled text)",
       "date": "Han dynasty or earlier",
       "quote": "與善人居，如入芝蘭之室，久而不聞其香；即與之化矣。",
-      "translation": "“Live with good people and it is like entering a room of orchids. After a while you no longer smell the fragrance, for you have been changed along with it.” — working translation",
+      "translation": "“Live with good people and it is like entering a room of orchids. After a while you no longer smell the fragrance, for you have been changed along with it.” — translation for this collection",
       "context": "Confucius predicts that one disciple will improve and another decline because of the company each keeps. The saying comes in a pair. Its second half sends the reader into a salt-fish shop, where the stench also fades. A person stops noticing a surrounding at the moment it has finished changing them.",
       "work": "孔子家語 · School Sayings of Confucius",
       "citation": "Juan 4, “Liu ben” 六本 (chapter 15). Chinese text read at Chinese Wikisource.",
@@ -787,7 +787,7 @@
       "author": "Gabriela Mistral",
       "date": "1938",
       "quote": "Vivirá entre nosotros ochenta años,\npero siempre será como si llega,",
-      "translation": "She’ll live among us eighty years,\nyet always seem newly arrived. (English rendering supplied here.)",
+      "translation": "“She’ll live among us eighty years,\nyet always seem newly arrived.” — translation for this collection",
       "context": "The neighbors describe a woman whose speech, prayers, and plants unsettle their familiar world. They imagine her living among them for eighty years without ceasing to seem foreign. Mistral gives their judgment a collective voice. Long acquaintance need not produce belonging when people keep interpreting a neighbor through the category of the stranger.",
       "work": "La extranjera, in Tala",
       "citation": "Lines 11–12. Biblioteca Virtual Miguel de Cervantes digital edition (2000), based on the undated Andrés Bello edition, p. 97. First collection published by Sur, Buenos Aires, 1938.",
@@ -954,7 +954,7 @@
       "author": "Violeta Parra",
       "date": "1960s",
       "quote": "sin ser sabio competente",
-      "translation": "“without being a learned expert” — working translation",
+      "translation": "“without being a learned expert” — translation for this collection",
       "context": "In Volver a los diecisiete, Parra’s speaker has lived long enough to know better, yet love makes her a beginner again. She tries to read its signs without an expert’s command. The song returns her to the vulnerability and possibility of youth. Experience does not settle what something means; an encounter can change how a familiar life feels.",
       "work": "Volver a los diecisiete",
       "citation": "Las últimas composiciones (1966). Text in Poesía, p. 48, reproduced by the Universidad de Valparaíso in its second Guía de ejercicios de medicina narrativa, p. 37.",
@@ -1023,7 +1023,7 @@
       "author": "Yongming Yanshou, on Wŏnhyo",
       "date": "961",
       "quote": "故知美惡在我，實非水乎。",
-      "translation": "“So I know that sweet and foul are in me. They are surely not in the water.” — working translation",
+      "translation": "“So I know that sweet and foul are in me. They are surely not in the water.” — translation for this collection",
       "context": "Wŏnhyo, a seventh-century Korean monk, shelters for the night on his way to Tang China. Thirsty in the dark, he scoops water from a pool beside him and finds it delicious. By daylight he sees that it was fluid from a corpse. The same taste reverses once he knows its source. Later tellings turn the pool into a skull.",
       "work": "宗鏡錄 (Zongjing lu), juan 11",
       "citation": "T48, no. 2016, p. 477a22–28, read at CBETA. The skull version is in Juefan Huihong’s Linjian lu (1107), X87, no. 1624, p. 247b–c.",
@@ -1889,6 +1889,40 @@
       "background_url": "https://ilcs.sas.ac.uk/research-centres/centre-study-contemporary-womens-writing-ccww/ccww-author-pages/german/yoko-tawada"
     },
     {
+      "id": "novalis-romanticizing",
+      "author": "Novalis",
+      "date": "1798",
+      "quote": "Indem ich dem Gemeinen einen hohen Sinn, dem Gewöhnlichen ein geheimnisvolles Ansehn, dem Bekannten die Würde des Unbekannten, dem Endlichen einen unendlichen Schein gebe, so romantisiere ich es.",
+      "translation": "“By giving the commonplace a high meaning, the ordinary a mysterious appearance, the familiar the dignity of the unknown, the finite an infinite semblance, I romanticize it.” — translation for this collection",
+      "context": "In this 1798 fragment, collected in Aphorismen, the German poet and philosopher describes romanticizing as giving the ordinary a mysterious significance. He pairs this with a reverse movement, giving the higher, unknown, or infinite a familiar expression. Familiarity works in both directions here. Everyday things can acquire the dignity of the unknown, while familiar language can bring what seems beyond us into reach.",
+      "work": "Aphorismen",
+      "citation": "Aphorismen, “V. Aphorismen und Fragmente,” no. 20. Insel Verlag, 1992.",
+      "url": "https://projekt-gutenberg.org/authors/novalis/books/aphorismen/chapter/6/",
+      "short_background": "Germany; German Early Romantic poet and philosopher",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-modern"
+        ],
+        "domain": [
+          "philosophy",
+          "literature"
+        ],
+        "geography": [
+          "europe"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://plato.stanford.edu/entries/novalis/",
+        "https://www.lichtgedanken.uni-jena.de/1188/die-welt-muss-romantisiert-werden"
+      ],
+      "country": "Germany",
+      "background_url": "https://plato.stanford.edu/entries/novalis/"
+    },
+    {
       "id": "shklovsky-seeing-again",
       "author": "Viktor Shklovsky",
       "date": "1917/1919",
@@ -2734,7 +2768,7 @@
       "author": "Raden Adjeng Kartini",
       "date": "1900",
       "quote": "Ze zijn er al zoo aan gewend, dat zij er niets meer in vinden, maar dat neemt niet weg, dat die vrouwen er ontzettend onder lijden.",
-      "translation": "“They are already so used to it that they see nothing in it any more, but that does not change the fact that those women suffer terribly under it.” — working translation",
+      "translation": "“They are already so used to it that they see nothing in it any more, but that does not change the fact that those women suffer terribly under it.” — translation for this collection",
       "context": "Kartini, writing from Java to a Dutch friend, describes polygamy in the households of the Javanese nobility. People around her have stopped seeing anything in it. She insists that the women’s suffering has not stopped with the noticing.",
       "work": "Door duisternis tot licht",
       "citation": "Letter to Stella Zeehandelaar, August 23, 1900. Dutch read in the 1912 printing at the Internet Archive.",
@@ -2805,8 +2839,8 @@
       "work": "Meditación en el umbral",
       "citation": "Poem collected in the 1985 Fondo de Cultura Económica anthology of the same name. Original publication date not independently verified; the displayed date is the anthology’s.",
       "url": "https://ideasfem.wordpress.com/textos/l/l04/",
-      "note": "Spanish poem in Ideas feministas de Nuestra América’s transcription. The English rendering is supplied here. The displayed collection date does not establish the poem’s first publication.",
-      "translation": "English rendering: “Another way to be human and free.”",
+      "note": "Spanish poem in Ideas feministas de Nuestra América’s transcription. Translation for this collection. The displayed collection date does not establish the poem’s first publication.",
+      "translation": "“Another way to be human and free.” — translation for this collection",
       "short_background": "Mexico",
       "collection": "passages",
       "tags": {

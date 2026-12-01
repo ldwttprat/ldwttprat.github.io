@@ -104,7 +104,7 @@ async function start() {
     entrances.disconnect();
     for (const image of document.querySelectorAll('.arlequin-interlude')) image.remove();
     if (!pageCards.length) return;
-    const seed = currentPage - 1 + (kind === 'research' ? 15 : 0);
+    const seed = currentPage - 1 + (kind === 'research' ? Math.ceil(allCards.filter(c => c.collection === 'passages').length / pageSize) : 0);
     const choices = [seed % arlequins.length, (seed + 3 + Math.floor(seed / arlequins.length)) % arlequins.length];
     const slots = [Math.min(seed % 2, pageCards.length - 1)];
     if (pageCards.length > 3) slots.push(Math.min(4 + seed % 2, pageCards.length - 1));
