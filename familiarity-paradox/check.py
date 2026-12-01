@@ -12,6 +12,10 @@ vocabulary = {f['id']: f['terms'] for f in data['facets']}
 ids = {c['id'] for c in cards}
 track_ids = {t['id'] for t in music}
 assert len(ids) == len(cards), 'Duplicate passage IDs'
+featured = data.get('featured', [])
+assert isinstance(featured, list) and all(isinstance(ident, str) for ident in featured), 'Featured must be an array of entry IDs'
+assert len(featured) == len(set(featured)), 'Duplicate featured IDs'
+assert all(ident in ids for ident in featured), 'Unknown featured entry'
 assert len(track_ids) == len(music), 'Duplicate recording IDs'
 for card in cards:
     for key in ('id', 'author', 'quote', 'context', 'work', 'citation', 'url', 'date', 'country', 'short_background'):
@@ -25,6 +29,10 @@ for card in cards:
         assert all(t in vocabulary[facet] for t in terms), f'{card["id"]}: unknown tag'
     assert all(card['tags'].get(f) for f in ('era', 'domain', 'geography')), f'{card["id"]}: unpopulated facet'
     if card.get('track'): assert card['track'] in track_ids, card['id']
+    if portrait := card.get('portrait'):
+        assert (ROOT / portrait['src']).is_file(), f'{card["id"]}: missing portrait file'
+        assert all(portrait.get(key) for key in ('alt', 'credit', 'source_url', 'license', 'license_url')), f'{card["id"]}: incomplete portrait attribution'
+        assert portrait['source_url'].startswith('https://') and portrait['license_url'].startswith('https://'), card['id']
     assert card.get('background_url', '').startswith('https://'), f'{card["id"]}: missing exploration link'
 for track in music:
     assert track['passage'] in ids, track['id']

@@ -26,12 +26,78 @@ async function readJSON(path) {
   if (!response.ok) throw new Error(`Could not load ${path}`);
   return response.json();
 }
+function startParade() {
+  const stage = byId('arlequin-parade');
+  const viewport = byId('parade-viewport');
+  const track = byId('parade-track');
+  const control = byId('parade-toggle');
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  const mobile = matchMedia('(max-width: 850px)');
+  // Original PNG dimensions keep every cutout below its available pixel resolution.
+  const figures = [
+    ['sand', 939, 1676, 480, 280], ['fokine', 1061, 1482, 440, 260],
+    ['early', 1133, 1388, 400, 240], ['front', 1280, 1610, 520, 300],
+    ['meissen', 909, 1731, 500, 290], ['martinelli', 1009, 1559, 460, 270],
+    ['profile', 1280, 1610, 520, 300], ['puppet', 754, 2084, 520, 300],
+    ['caylus', 1233, 1275, 360, 220]
+  ];
+  const group = node('div', undefined, 'parade-group');
+  figures.forEach(([name, width, height, desktopHeight, mobileHeight], index) => {
+    const image = node('img', undefined, 'parade-figure');
+    image.src = `assets/arlequin-${name}.png`; image.alt = ''; image.draggable = false;
+    image.width = width; image.height = height; image.decoding = 'async';
+    image.dataset.sourceHeight = height;
+    image.style.setProperty('--figure-desktop', `${desktopHeight}px`);
+    image.style.setProperty('--figure-mobile', `${mobileHeight}px`);
+    image.style.setProperty('--figure-turn', `${[-2, 2, -1, 3, 1, -2, 2, -1, 1][index]}deg`);
+    group.append(image);
+  });
+  const copy = group.cloneNode(true); copy.classList.add('parade-copy');
+  track.append(group, copy);
+  let paused = preference.matches;
+  let still = preference.matches;
+  let visible = true;
+  function updatePlayback() {
+    stage.classList.toggle('is-paused', paused || !visible || document.hidden);
+    stage.classList.toggle('is-still', still);
+    control.textContent = paused ? 'Play parade' : 'Pause parade';
+    viewport.tabIndex = still ? 0 : -1;
+    if (still) viewport.setAttribute('aria-label', 'Arlequin figures; scroll horizontally to see them');
+    else viewport.removeAttribute('aria-label');
+  }
+  function sizeParade() {
+    const density = Math.max(1, window.devicePixelRatio || 1);
+    for (const image of track.querySelectorAll('img')) {
+      image.style.setProperty('--resolution-cap', `${Number(image.dataset.sourceHeight) / density}px`);
+    }
+    // Keep a steady, unhurried pace as the figures change size across screens.
+    stage.style.setProperty('--parade-duration', `${group.getBoundingClientRect().width / (mobile.matches ? 28 : 38)}s`);
+  }
+  control.addEventListener('click', () => {
+    paused = !paused;
+    if (!paused) { still = false; viewport.scrollLeft = 0; }
+    updatePlayback();
+  });
+  preference.addEventListener('change', () => {
+    if (preference.matches) { paused = true; still = true; updatePlayback(); }
+  });
+  document.addEventListener('visibilitychange', updatePlayback);
+  new IntersectionObserver(items => {
+    visible = items[0].isIntersecting; updatePlayback();
+  }).observe(stage);
+  new ResizeObserver(sizeParade).observe(group);
+  window.addEventListener('resize', sizeParade, {passive:true});
+  stage.hidden = false;
+  updatePlayback(); sizeParade();
+}
+startParade();
 const musicData = readJSON('music.json');
 async function start() {
-  const [{facets, cards: allCards}, recordings] = await Promise.all([readJSON('content.json'), musicData.catch(() => [])]);
+  const [{facets, cards: allCards, featured = []}, recordings] = await Promise.all([readJSON('content.json'), musicData.catch(() => [])]);
   let kind, itemName, plural;
   let cards = [];
   const indexed = new Map(allCards.map(card => [card.id, card]));
+  const featuredCards = [...new Set(featured)].map(id => indexed.get(id)).filter(Boolean);
   const selected = Object.fromEntries(facets.map(f => [f.id, new Set()]));
   const rendered = new Map();
   const inputs = [];
@@ -47,6 +113,8 @@ async function start() {
   function writeURL(hash = '', replace = false) {
     const url = new URL(location.href);
     url.search = '';
+    if (kind === 'featured') url.searchParams.set('view', 'featured');
+    else if (kind === 'passages' && featuredCards.length) url.searchParams.set('view', 'passages');
     for (const [facet, terms] of Object.entries(selected)) {
       if (terms.size) url.searchParams.set(facet, [...terms].join(','));
     }
@@ -94,35 +162,6 @@ async function start() {
       label.append(select); nav.append(previous, label, next);
     }
   }
-  const arlequins = ['sand', 'fokine', 'early', 'front', 'meissen', 'martinelli', 'profile', 'puppet', 'caylus'];
-  const entrances = new IntersectionObserver(items => {
-    for (const item of items) if (item.isIntersecting) {
-      item.target.classList.add('arrived'); entrances.unobserve(item.target);
-    }
-  }, {threshold:0.2});
-  function sprinkleArlequins(pageCards) {
-    entrances.disconnect();
-    for (const image of document.querySelectorAll('.arlequin-interlude')) image.remove();
-    if (!pageCards.length) return;
-    const seed = currentPage - 1 + (kind === 'research' ? Math.ceil(allCards.filter(c => c.collection === 'passages').length / pageSize) : 0);
-    const choices = [seed % arlequins.length, (seed + 3 + Math.floor(seed / arlequins.length)) % arlequins.length];
-    const slots = [Math.min(seed % 2, pageCards.length - 1)];
-    if (pageCards.length > 3) slots.push(Math.min(4 + seed % 2, pageCards.length - 1));
-    slots.forEach((slot, i) => {
-      const character = arlequins[choices[i]];
-      const stage = node('div', undefined, `arlequin-interlude ${((seed + i) % 2) ? 'from-left' : 'from-right'}`);
-      stage.setAttribute('aria-hidden', 'true');
-      const image = node('img', undefined, 'arlequin-sprinkle');
-      image.src = `assets/arlequin-${character}.png`; image.alt = ''; image.loading = 'lazy'; image.draggable = false;
-      const height = character === 'puppet' ? 210 : 112 + ((seed * 7 + i * 19) % 35);
-      stage.style.setProperty('--figure-height', `${height}px`);
-      stage.style.setProperty('--figure-turn', `${[-8, 5, -4, 8, 2, -6][(seed + i) % 6]}deg`);
-      stage.style.setProperty('--figure-inset', `${3 + (seed * 11 + i * 23) % 36}%`);
-      stage.append(image);
-      const target = rendered.get(pageCards[slot].id);
-      target.before(stage); entrances.observe(stage);
-    });
-  }
   function apply() {
     const active = cards.filter(c => matches(c));
     const total = active.length;
@@ -132,7 +171,6 @@ async function start() {
     for (const c of cards) rendered.get(c.id).hidden = !visible.has(c.id);
     byId('count').textContent = total ? `${offset + 1}–${Math.min(offset + pageSize, total)} of ${total} ${total === 1 ? itemName : plural}` : `0 ${plural}`;
     pagination(total);
-    sprinkleArlequins(active.slice(offset, offset + pageSize));
     const index = byId('entry-index'); index.replaceChildren();
     const prompt = node('option', total ? 'Choose a writer or work…' : 'No matching entries'); prompt.value = ''; index.append(prompt);
     for (const c of [...active].sort((a,b) => a.author.localeCompare(b.author))) {
@@ -173,6 +211,13 @@ async function start() {
   function render(c, featured) {
     const article = node('article', undefined, `passage${featured ? ' featured' : ''}`);
     article.id = c.id; article.tabIndex = -1;
+    if (c.portrait?.src) {
+      const portrait = node('img', undefined, 'author-portrait');
+      portrait.src = c.portrait.src; portrait.alt = c.portrait.alt || `Portrait of ${c.author}`;
+      portrait.loading = 'lazy'; portrait.decoding = 'async';
+      portrait.style.setProperty('--portrait-turn', `${[-3, 2, -1, 4][allCards.indexOf(c) % 4]}deg`);
+      article.append(portrait);
+    }
     const head = node('div', undefined, 'card-head');
     const heading = node('div'); heading.append(node('h2', c.author));
     heading.append(node('p', `${c.country} · ${c.date}`, 'author-connections'));
@@ -186,7 +231,6 @@ async function start() {
     }
     article.append(tags);
     const actions = node('div', undefined, 'card-actions');
-    actions.append(link(c.linkLabel || 'Read the source', c.url));
     actions.append(button('Link to this entry', 'permalink', async () => {
       const url = new URL(passageURL(c), location.href); history.replaceState(null, '', url);
       try { await navigator.clipboard.writeText(url.href); toast('Entry link copied'); }
@@ -196,31 +240,81 @@ async function start() {
     article.append(actions);
     const source = node('details', undefined, 'source-note'); source.append(node('summary', 'Sources'));
     const citation = node('p'); citation.append(node('cite', c.work), document.createTextNode(`. ${c.citation}`)); source.append(citation);
-    if (c.background_url) {
-      const background = node('p'); background.append(link('Explore further', c.background_url)); source.append(background);
-    }
-    const recording = recordings.find(t => t.id === c.track);
-    if (recording) {
-      const credit = node('p', `${recording.credit} `);
-      credit.append(link('Recording', recording.url));
-      if (recording.license) credit.append(document.createTextNode(' · '), link(recording.license, recording.license_url));
-      source.append(credit);
-    }
+    const background = node('p'); background.append(link('Explore further', c.background_url || c.url)); source.append(background);
     article.append(source);
     rendered.set(c.id, article); return article;
   }
+  function renderMediaCredits() {
+    const disclosure = byId('media-credits');
+    const credits = byId('media-credit-list');
+    const portraits = new Map();
+    for (const c of allCards) {
+      if (!c.portrait?.src) continue;
+      const key = c.portrait.source_url || c.portrait.src;
+      if (!portraits.has(key)) portraits.set(key, {portrait:c.portrait, names:new Set()});
+      portraits.get(key).names.add(c.author);
+    }
+    const uniqueRecordings = [...new Map(recordings.map(recording => [recording.url || recording.video || recording.id, recording])).values()];
+    const addLicense = (paragraph, media) => {
+      if (!media.license) return;
+      paragraph.append(document.createTextNode(' · '));
+      paragraph.append(media.license_url ? link(media.license, media.license_url) : document.createTextNode(media.license));
+    };
+    // Recorded provenance for the existing blog engraving and SMA cutouts; see README.
+    const artwork = [
+      ['Opening engraving', 'Gabriel Huquier after Claude Gillot · Bibliothèque nationale de France · Public domain. Unmodified.'],
+      ['Derby porcelain, front and profile', 'Metropolitan Museum of Art · CC0.'],
+      ['Frightened Harlequin', 'Meissen · Metropolitan Museum of Art · CC0.'],
+      ['Arlequin illustration', 'Maurice Sand, 1860 · Public domain.'],
+      ['Tristano Martinelli', 'Seventeenth-century costume image · Public domain.'],
+      ['Fossard-type woodcut', 'Late sixteenth century · Public domain.'],
+      ['Michel Fokine', 'Photographed by Atelier Jaeger, 1914 · Public domain.'],
+      ['Harlequin puppet', 'Eighteenth century · Cooper Hewitt · Public domain.'],
+      ['Head of Harlequin', 'Caylus after Watteau · Rijksmuseum, RP-P-OB-42.545 · CC0.']
+    ];
+    credits.append(node('h3', 'Artwork'));
+    for (const [title, attribution] of artwork) {
+      const credit = node('p');
+      credit.append(node('strong', title), document.createTextNode(` · ${attribution}`));
+      credits.append(credit);
+    }
+    credits.append(node('p', 'Parade cutouts: backgrounds removed, some with AI assistance.'));
+    if (portraits.size) {
+      credits.append(node('h3', 'Portraits'));
+      credits.append(node('p', 'Portrait cutouts use AI-assisted background removal. Original images and licenses are linked below.'));
+      for (const {portrait, names} of portraits.values()) {
+        const credit = node('p');
+        credit.append(node('strong', [...names].join(', ')), document.createTextNode(' · '));
+        credit.append(link(portrait.credit || 'Source', portrait.source_url || portrait.src));
+        addLicense(credit, portrait);
+        if (portrait.modified) credit.append(document.createTextNode(' · background removed'));
+        credits.append(credit);
+      }
+    }
+    if (uniqueRecordings.length) {
+      credits.append(node('h3', 'Recordings'));
+      for (const recording of uniqueRecordings) {
+        const credit = node('p');
+        credit.append(link(recording.title, recording.url), document.createTextNode(` · ${recording.artist}. ${recording.credit || ''}`));
+        addLicense(credit, recording);
+        credits.append(credit);
+      }
+    }
+    disclosure.hidden = false;
+  }
+  renderMediaCredits();
   function renderCollection(nextKind) {
     kind = nextKind;
-    itemName = kind === 'research' ? 'study' : 'passage';
-    plural = kind === 'research' ? 'studies' : 'passages';
-    cards = allCards.filter(card => card.collection === kind);
+    itemName = kind === 'research' ? 'study' : kind === 'featured' ? 'featured entry' : 'passage';
+    plural = kind === 'research' ? 'studies' : kind === 'featured' ? 'featured entries' : 'passages';
+    cards = kind === 'featured' ? [...featuredCards] : allCards.filter(card => card.collection === kind);
     rendered.clear(); inputs.length = 0; groups.length = 0;
     byId('cards').replaceChildren(); byId('facets').replaceChildren();
     renderFacets();
     document.body.dataset.collection = kind;
     document.title = `${kind === 'research' ? 'AI & related studies · ' : ''}The Familiarity Paradox · Lindsey DeWitt Prat`;
-    document.querySelector('#collection > h2').textContent = kind === 'research' ? 'AI & related studies' : 'The passages';
-    document.querySelector('.skip').textContent = kind === 'research' ? 'Skip to studies' : 'Skip to passages';
+    document.querySelector('#collection > h2').textContent = kind === 'research' ? 'AI & related studies' : kind === 'featured' ? 'Featured entries' : 'The passages';
+    document.querySelector('.skip').textContent = kind === 'research' ? 'Skip to studies' : kind === 'featured' ? 'Skip to featured entries' : 'Skip to passages';
   if (kind === 'research') cards.sort((a,b) => Number(b.research_kind === 'ai') - Number(a.research_kind === 'ai'));
   const subsets = kind === 'research' ? [['AI studies', cards.filter(c => c.research_kind === 'ai')], ['Related research', cards.filter(c => c.research_kind !== 'ai')]] : [[null,cards]];
   for (const [title,members] of subsets) {
@@ -228,16 +322,21 @@ async function start() {
     for (const c of members) byId('cards').append(render(c, c === cards[0]));
   }
   for (const a of document.querySelectorAll('[data-collection-link]')) {
-    a.querySelector('span').textContent = allCards.filter(c => c.collection === a.dataset.collectionLink).length;
+    const isFeatured = a.dataset.collectionLink === 'featured';
+    a.hidden = isFeatured && !featuredCards.length;
+    a.querySelector('span').textContent = isFeatured ? featuredCards.length : allCards.filter(c => c.collection === a.dataset.collectionLink).length;
     if (a.dataset.collectionLink === kind) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
-  byId('all').firstChild.textContent = kind === 'research' ? 'All studies ' : 'All passages ';
+  byId('all').firstChild.textContent = kind === 'research' ? 'All studies ' : kind === 'featured' ? 'All featured entries ' : 'All passages ';
   byId('all-count').textContent = cards.length;
   byId('reset').textContent = `Show all ${plural}`;
   if (kind === 'research') {
     byId('collection-intro').textContent = 'AI studies and related research on repetition, recognition, and judgment.';
     byId('collection').setAttribute('aria-label','AI and related studies');
+  } else if (kind === 'featured') {
+    byId('collection-intro').textContent = 'A few places to begin, chosen by Lindsey. Explore all passages and studies in the tabs above.';
+    byId('collection').setAttribute('aria-label','Featured entries');
   } else {
     byId('collection-intro').textContent = 'Browse by curiosity, follow a connection, or let a song take you somewhere.';
     byId('collection').setAttribute('aria-label','Passages');
@@ -259,7 +358,7 @@ async function start() {
     const c = indexed.get(url.hash.slice(1));
     if (c) {
       event.preventDefault();
-      if (c.collection === kind) showEntry(c);
+      if (cards.includes(c)) showEntry(c);
       else { history.pushState(null, '', passageURL(c)); followHash(); }
     } else if (anchor.matches('[data-collection-link], .topnote')) {
       event.preventDefault();
@@ -278,9 +377,12 @@ async function start() {
   byId('surprise').addEventListener('click', surprise);
   function followHash() {
     const target = indexed.get(location.hash.slice(1));
-    const nextKind = target?.collection || (location.pathname.endsWith('/research.html') ? 'research' : 'passages');
-    if (nextKind !== kind) renderCollection(nextKind);
     const params = new URL(location.href).searchParams;
+    const isResearch = location.pathname.endsWith('/research.html');
+    const isBrowsing = params.has('page') || facets.some(f => params.has(f.id));
+    const wantsFeatured = featuredCards.length && !isResearch && (params.get('view') === 'featured' || (!params.has('view') && !isBrowsing && !target));
+    const nextKind = wantsFeatured && (!target || featuredCards.includes(target)) ? 'featured' : target?.collection || (isResearch ? 'research' : 'passages');
+    if (nextKind !== kind) renderCollection(nextKind);
     for (const f of facets) selected[f.id] = new Set((params.get(f.id) || '').split(',').filter(term => term in f.terms));
     const page = Number(params.get('page'));
     currentPage = Number.isSafeInteger(page) && page > 0 ? page : 1;

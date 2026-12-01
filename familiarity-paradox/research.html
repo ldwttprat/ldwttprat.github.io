@@ -7,8 +7,8 @@
   <meta name="description" content="A curated collection by Lindsey DeWitt Prat. Writers, artists, and thinkers on what the familiar helps us see—and what it can hide.">
   <meta name="theme-color" content="#22223b">
   <link rel="preload" href="assets/ibm-plex-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261201-arlequins1">
-  <script src="app.js?v=20261201-novalis1" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261201-parade1">
+  <script src="app.js?v=20261201-parade1" defer></script>
 </head>
 <body id="page-top" data-collection="research">
   <a class="skip" href="#collection">Skip to studies</a>
@@ -32,6 +32,10 @@
         <figcaption><a href="./#fatouville">Arlequin’s Moon. “It’s just like here.”</a><span>Gabriel Huquier after Claude Gillot · BnF · Public domain</span></figcaption>
       </figure>
     </section>
+    <section class="arlequin-parade" id="arlequin-parade" aria-label="Arlequin parade" hidden>
+      <div class="parade-controls"><button id="parade-toggle" type="button" aria-controls="parade-viewport">Pause parade</button></div>
+      <div class="parade-viewport" id="parade-viewport"><div class="parade-track" id="parade-track" aria-hidden="true"></div></div>
+    </section>
     <div class="layout">
     <aside id="browse" class="intro" aria-labelledby="browse-title">
       <h2 class="browse-title" id="browse-title">Find a way in</h2>
@@ -46,8 +50,9 @@
     </aside>
     <section class="collection" id="collection" aria-label="Passages">
       <nav class="collection-nav" aria-label="Collections">
-        <a href="./" data-collection-link="passages">Passages <span></span></a>
-        <a href="research.html" data-collection-link="research">AI &amp; related studies <span></span></a>
+        <a href="./?view=featured#collection" data-collection-link="featured" hidden>Featured <span></span></a>
+        <a href="./?view=passages#collection" data-collection-link="passages">Passages <span></span></a>
+        <a href="research.html" data-collection-link="research" aria-label="AI and related studies">Studies <span></span></a>
       </nav>
 
       <h2 class="screen-reader">AI &amp; related studies</h2>
@@ -71,6 +76,9 @@
           <p>Counts show entries in the current collection. Disciplines group related fields so each offers several ways in; combined filters may narrow the selection further. Eras follow the original work, with translation dates in the source notes. Countries beneath names indicate documented author or work connections, not citizenship; historical places use present-day country names. Study locations and participants are described in the commentary. Geography filters also include study locations. Quotations appear in their original language where a reliable text was available, followed by a translation. They do not assign nationality or make anyone a representative of a region.</p>
           <p>Gender follows self-description or documented biography. Women and men include trans women and trans men; nonbinary is used where explicitly described. Collective works and unconfirmed identities are left untagged.</p>
         </details>
+    <details class="source-note media-credits" id="media-credits" hidden><summary>Media credits</summary>
+      <div id="media-credit-list"></div>
+    </details>
   </footer>
       <section class="listening" id="listening" aria-labelledby="music-heading" hidden>
         <div class="music-heading"><h2 id="music-heading">Listen while you wander</h2><div class="music-window-controls"><button id="stop-music" class="close-music" type="button" aria-label="Stop and close music" title="Stop and close">×</button></div></div>

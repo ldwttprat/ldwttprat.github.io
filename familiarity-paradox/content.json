@@ -116,7 +116,16 @@
       ],
       "linkLabel": "Read the play",
       "country": "United Kingdom",
-      "background_url": "https://archive.org/details/theworksofaphrab10039gut"
+      "background_url": "https://archive.org/details/theworksofaphrab10039gut",
+      "portrait": {
+        "src": "assets/portraits/aphra-behn.png",
+        "alt": "Aphra Behn, cut out from Mary Beale’s painted portrait.",
+        "credit": "Mary Beale, 17th century · Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aphra_Behn_by_Mary_Beale_2.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true
+      }
     },
     {
       "id": "grace-butterflies",
@@ -125,7 +134,7 @@
       "quote": "your teacher, she buy all her cabbages from the supermarket and that’s why.",
       "context": "In Māori writer Patricia Grace’s story, a girl writes that she killed butterflies. Her teacher objects that butterflies are beautiful. Back home, her grandparents are tending their vegetables. Her grandfather supplies the missing context—the teacher buys her cabbages. Grace’s tiny story makes a familiar creature change meaning between classroom and garden.",
       "work": "Butterflies",
-      "citation": "Final sentence; 1987 collection, 2017 publisher republication",
+      "citation": "Electric City and Other Stories (1987); Penguin republication, 2017.",
       "url": "https://www.penguin.co.nz/article/1607-short-story-club-29-june",
       "note": "Final sentence of “Butterflies,” collected in Electric City and Other Stories (1987), republished by Penguin in 2017. The story does not identify the teacher’s ethnicity.",
       "short_background": "Māori · Aotearoa New Zealand",
@@ -148,7 +157,16 @@
         "https://www.read-nz.org/writers-files/writer/grace-patricia"
       ],
       "country": "New Zealand",
-      "background_url": "https://www.read-nz.org/writers-files/writer/grace-patricia"
+      "background_url": "https://www.read-nz.org/writers-files/writer/grace-patricia",
+      "portrait": {
+        "src": "assets/portraits/patricia-grace.png",
+        "alt": "Patricia Grace, cut out from the credited photograph.",
+        "credit": "Marcushobsonauthor",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Patricia_Grace_in_2016.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modified": true
+      }
     },
     {
       "id": "aidoo-girl-who-can",
@@ -249,7 +267,16 @@
       ],
       "track": "both-sides",
       "country": "Canada / United States",
-      "background_url": "https://jonimitchell.com/library/view.cfm?id=2042"
+      "background_url": "https://jonimitchell.com/library/view.cfm?id=2042",
+      "portrait": {
+        "src": "assets/portraits/joni-mitchell.png",
+        "alt": "Joni Mitchell, cut out from the credited photograph.",
+        "credit": "David Leyes",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2013_Joni_Mitchell.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "modified": true
+      }
     },
     {
       "id": "hurston-spyglass",
@@ -283,7 +310,16 @@
       ],
       "linkLabel": "About the book",
       "country": "United States",
-      "background_url": "https://www.zoranealehurston.com/about/"
+      "background_url": "https://www.zoranealehurston.com/about/",
+      "portrait": {
+        "src": "assets/portraits/zora-neale-hurston.png",
+        "alt": "Zora Neale Hurston, cut out from the credited photograph.",
+        "credit": "Carl Van Vechten, 1938 · Library of Congress",
+        "source_url": "https://www.loc.gov/pictures/item/2004663047/",
+        "license": "Public domain / no known copyright restrictions",
+        "license_url": "https://www.loc.gov/rr/print/res/079_vanv.html",
+        "modified": true
+      }
     },
     {
       "id": "zitkala-sa-short-hair",
@@ -292,7 +328,7 @@
       "quote": "Among our people, short hair was worn by mourners, and shingled hair by cowards!",
       "context": "On her first day at boarding school, a Dakota girl hears that the staff plan to cut the children’s long hair. For the school this is routine. Her mother has taught her that enemies shingle the hair of captured warriors and that mourners wear theirs short. Her friend says they must submit. She slips away to hide.",
       "work": "The School Days of an Indian Girl",
-      "citation": "Part II, “The Cutting of My Long Hair.” First published in the Atlantic Monthly, February 1900; collected in American Indian Stories (1921). Read in the University of Pennsylvania’s A Celebration of Women Writers.",
+      "citation": "Part II, “The Cutting of My Long Hair.” Atlantic Monthly, February 1900; collected in American Indian Stories (1921).",
       "url": "https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html",
       "note": "Autobiographical writing shaped for a magazine readership. The passage gives the meanings she learned at home and does not speak for every Dakota community.",
       "short_background": "Yankton Dakota",
@@ -315,7 +351,16 @@
         "https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html"
       ],
       "country": "United States",
-      "background_url": "https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html"
+      "background_url": "https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html",
+      "portrait": {
+        "src": "assets/portraits/zitkala-sa.png",
+        "alt": "Zitkala-Ša, cut out from the credited photograph.",
+        "credit": "Gertrude Käsebier, 1898 · Smithsonian Institution, via Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zitkala-Sa,_1898.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true
+      }
     },
     {
       "id": "wallace-mediated-familiarity",
@@ -417,7 +462,16 @@
         "https://she-philosopher.com/library/juana-kitchen-philosophy_Pt1.html"
       ],
       "country": "Mexico",
-      "background_url": "https://www.cervantesvirtual.com/portales/sor_juana_ines_de_la_cruz/autora_apunte/"
+      "background_url": "https://www.cervantesvirtual.com/portales/sor_juana_ines_de_la_cruz/autora_apunte/",
+      "portrait": {
+        "src": "assets/portraits/sor-juana.png",
+        "alt": "Sor Juana Inés de la Cruz in Miguel Cabrera’s posthumous painting, about 1750.",
+        "credit": "Miguel Cabrera, c. 1750 · Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sor_Juana_by_Miguel_Cabrera.png",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true
+      }
     },
     {
       "id": "stein-familiar-importance",
@@ -592,7 +646,7 @@
       "translation": "“Live with good people and it is like entering a room of orchids. After a while you no longer smell the fragrance, for you have been changed along with it.” — translation for this collection",
       "context": "Confucius predicts that one disciple will improve and another decline because of the company each keeps. The saying comes in a pair. Its second half sends the reader into a salt-fish shop, where the stench also fades. A person stops noticing a surrounding at the moment it has finished changing them.",
       "work": "孔子家語 · School Sayings of Confucius",
-      "citation": "Juan 4, “Liu ben” 六本 (chapter 15). Chinese text read at Chinese Wikisource.",
+      "citation": "Juan 4, “Liu ben” 六本 (chapter 15). Chinese text, Wikisource.",
       "url": "https://zh.wikisource.org/wiki/孔子家語/卷四",
       "note": "The received text comes through Wang Su (third century CE) and was long called a forgery. A nearly identical saying appears in Liu Xiang’s Shuoyuan (first century BCE), so the saying is Han at the latest.",
       "short_background": "China",
@@ -624,7 +678,7 @@
       "translation": "“You can’t discuss the ocean with a well frog—he’s limited by the space he lives in.” — translated by Burton Watson",
       "context": "The god of the North Sea explains to the River Lord why some conversations cannot happen. A summer insect cannot discuss ice, and a scholar bound by his doctrines cannot discuss the Way. Later in the chapter a frog boasts of his well to a sea turtle, who cannot fit one foot inside. The well gives the frog real delight and no measure of scale.",
       "work": "莊子 · 秋水 (Autumn Floods)",
-      "citation": "Chapter 17. Chinese text read at Chinese Wikisource. English from Burton Watson, The Complete Works of Chuang Tzu (Columbia University Press, 1968).",
+      "citation": "Chapter 17. English translation by Burton Watson, The Complete Works of Chuang Tzu (Columbia University Press, 1968).",
       "url": "https://zh.wikisource.org/wiki/莊子/秋水",
       "note": "Other editions print 井蛙 and 拘於虛. This is one of the later chapters of a layered text, and Zhuang Zhou’s own authorship is uncertain. The page number in Watson was not verified.",
       "short_background": "China",
@@ -657,7 +711,7 @@
       "translation": "“Arguing, they dispute, / the folk who see just one part.” — translated by Bhikkhu Sujato",
       "context": "A king has men who were blind from birth each shown one part of an elephant. Each names it after a household object he knows, a pot or a winnowing fan or a plow or a broom, and they come to blows. The Buddha tells the story about rival ascetics who each insist that their view alone is true. A comparison drawn from familiar things hardens into a claim about the whole.",
       "work": "Paṭhamanānātitthiyasutta",
-      "citation": "Udāna 6.4, closing verse. Pali and English read in parallel at SuttaCentral; English from Bhikkhu Sujato, Heartfelt Sayings.",
+      "citation": "Udāna 6.4, closing verse. English translation by Bhikkhu Sujato, Heartfelt Sayings, SuttaCentral.",
       "url": "https://suttacentral.net/ud6.4/pi/sujato",
       "note": "The frame is a polemic against other sects. Rumi’s dark-room version in this collection gives the story a different cause; the path between the two was not traced here.",
       "short_background": "South Asia",
@@ -752,13 +806,13 @@
     {
       "id": "fagunwa-wrong-tree",
       "author": "D. O. Fagunwa",
-      "date": "1930s / 2013 translation",
+      "date": "1938",
       "quote": "that I had camped at his feet was not enough, I had to climb the head of the unoffending man.",
       "context": "A hunter makes a fire beneath a tree and settles down with a yam. When strange traders arrive, he climbs the tree for safety—onto their ruler’s head. Fagunwa turns ordinary camping habits into a comic insult. The hunter’s experience and spells help him escape; they do not prevent the mistake.",
       "work": "Forest of a Thousand Daemons",
-      "citation": "First sojourn, p. 12. City Lights edition (2013), translated from Yorùbá by Wole Soyinka.",
-      "url": "https://citylights.com/city-lights-published/forest-of-a-thousand-daemons/",
-      "note": "The novel belongs to a fictional world with its own beings. Bibliographies differ between 1938 and 1939 for the original; the displayed decade avoids implying a settled first-edition year.",
+      "citation": "Original written in 1938. First sojourn, p. 12, City Lights edition (2013), translated from Yorùbá by Wole Soyinka.",
+      "url": "https://citylights.com/city-lights-published/forest-of-a-thousand-daemons-tr-soyinka/",
+      "note": "The novel belongs to a fictional world with its own beings. The publisher dates composition to 1938; bibliographies differ between 1938 and 1939 for the first printing.",
       "short_background": "Yorùbáland · Nigeria",
       "collection": "passages",
       "tags": {
@@ -814,41 +868,16 @@
         "https://www.mgmistral.gob.cl/colecciones/hitos-de-la-vida-de-gabriela-mistral/gabriela-mistral-primera-consul-chilena"
       ],
       "country": "Chile",
-      "background_url": "https://www.memoriachilena.gob.cl/602/w3-article-3429.html"
-    },
-    {
-      "id": "alok-familiar-absurdity",
-      "author": "ALOK",
-      "date": "2023",
-      "quote": "You think I look absurd? What’s absurd is a world that genders inanimate objects and emotions.",
-      "context": "ALOK turns the joke around. A colorful outfit attracts stares, while everyday rules that assign gender to clothes and feelings pass as ordinary. In this travel interview, humor helps the performer question those rules and make room for more ways of moving through the world.",
-      "work": "Talking Gender Fluidity, Travel, and a Texas Childhood With Alok Vaid-Menon",
-      "citation": "Interview by Sarika Bansal, Afar, June 2, 2023. Answer about identity and moving through the world, second paragraph.",
-      "url": "https://www.afar.com/magazine/an-interview-with-alok-vaid-menon-on-identity-queerness-and-travel",
-      "note": "A travel interview and social criticism. ALOK discusses being nonbinary in a separate Antidote interview (November 11, 2022), linked under author background.",
-      "short_background": "Indian diaspora · Texas & New York, US",
-      "excerpt_section": "interview_body",
-      "collection": "passages",
-      "tags": {
-        "era": [
-          "contemporary"
-        ],
-        "domain": [
-          "literature"
-        ],
-        "geography": [
-          "north-america"
-        ],
-        "gender": [
-          "nonbinary"
-        ]
-      },
-      "background_sources": [
-        "https://magazineantidote.com/alok-vaid-menon-interview/",
-        "https://www.afar.com/magazine/an-interview-with-alok-vaid-menon-on-identity-queerness-and-travel"
-      ],
-      "country": "United States",
-      "background_url": "https://magazineantidote.com/alok-vaid-menon-interview/"
+      "background_url": "https://www.memoriachilena.gob.cl/602/w3-article-3429.html",
+      "portrait": {
+        "src": "assets/portraits/gabriela-mistral.png",
+        "alt": "Gabriela Mistral, cut out from the credited photograph.",
+        "credit": "Unknown photographer, 1922 · Archivo Gabriela Mistral, Biblioteca Nacional de Chile",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gabriela_Mistral_(1922).jpg",
+        "license": "Public domain (Chile)",
+        "license_url": "https://commons.wikimedia.org/wiki/Template:PD-Chile",
+        "modified": true
+      }
     },
     {
       "id": "wolfe-group-codes",
@@ -857,7 +886,7 @@
       "quote": "this is nothing special, just the usual, the usual in the head world of San Francisco",
       "context": "What looks outrageous from the pavement is routine inside the Pranksters' truck. Wolfe’s own smart New York clothes fare differently in San Francisco: his polished shoes mark him as an outsider. The opening keeps shifting the observer, showing how quickly the ordinary becomes strange when its social setting changes.",
       "work": "The Electric Kool-Aid Acid Test",
-      "citation": "Chapter I, “Black Shiny FBI Shoes”; opening truck scene. Publisher’s continuous excerpt, 2008 ebook edition.",
+      "citation": "Chapter I, “Black Shiny FBI Shoes.” First published 1968; 2008 ebook edition.",
       "url": "https://us.macmillan.com/books/9781429961141/theelectrickoolaidacidtest/",
       "note": "Quoted from the publisher’s ebook excerpt. The scene shifts among street spectators, Pranksters and Wolfe’s visiting narrator.",
       "short_background": "United States",
@@ -947,19 +976,28 @@
         "https://jerrygarcia.com/jerrys-story/"
       ],
       "country": "United States",
-      "background_url": "https://jerrygarcia.com/jerrys-story/"
+      "background_url": "https://jerrygarcia.com/jerrys-story/",
+      "portrait": {
+        "src": "assets/portraits/jerry-garcia.png",
+        "alt": "Jerry Garcia, cut out from the credited photograph.",
+        "credit": "Carl Lender",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jerry-Garcia-01.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "modified": true
+      }
     },
     {
       "id": "parra-seventeen-again",
       "author": "Violeta Parra",
-      "date": "1960s",
+      "date": "1962",
       "quote": "sin ser sabio competente",
       "translation": "“without being a learned expert” — translation for this collection",
       "context": "In Volver a los diecisiete, Parra’s speaker has lived long enough to know better, yet love makes her a beginner again. She tries to read its signs without an expert’s command. The song returns her to the vulnerability and possibility of youth. Experience does not settle what something means; an encounter can change how a familiar life feels.",
       "work": "Volver a los diecisiete",
-      "citation": "Las últimas composiciones (1966). Text in Poesía, p. 48, reproduced by the Universidad de Valparaíso in its second Guía de ejercicios de medicina narrativa, p. 37.",
+      "citation": "Composed 1962; released on Las últimas composiciones (1966). Text in Poesía, p. 48, reproduced by the Universidad de Valparaíso in its second Guía de ejercicios de medicina narrativa, p. 37.",
       "url": "https://medicina.uv.cl/images/segundaguiamedicinanarrativa.pdf#page=37",
-      "note": "Spanish original. The English gloss is supplied here. Parra wrote both words and music; this reading concerns the song’s speaker, without treating it as a literal account of the songwriter’s life.",
+      "note": "Spanish original. Translation for this collection. Parra wrote both words and music; this reading concerns the song’s speaker, without treating it as a literal account of the songwriter’s life.",
       "short_background": "Chile",
       "collection": "passages",
       "tags": {
@@ -1026,7 +1064,7 @@
       "translation": "“So I know that sweet and foul are in me. They are surely not in the water.” — translation for this collection",
       "context": "Wŏnhyo, a seventh-century Korean monk, shelters for the night on his way to Tang China. Thirsty in the dark, he scoops water from a pool beside him and finds it delicious. By daylight he sees that it was fluid from a corpse. The same taste reverses once he knows its source. Later tellings turn the pool into a skull.",
       "work": "宗鏡錄 (Zongjing lu), juan 11",
-      "citation": "T48, no. 2016, p. 477a22–28, read at CBETA. The skull version is in Juefan Huihong’s Linjian lu (1107), X87, no. 1624, p. 247b–c.",
+      "citation": "Taishō Tripiṭaka, vol. 48, no. 2016, p. 477a22–28. CBETA.",
       "url": "https://cbetaonline.dila.edu.tw/T2016_011",
       "note": "This is hagiography written three centuries after Wŏnhyo (617–686). Zanning’s biography of 988 has a tomb and no drink at all. Robert Buswell and Donald Lopez note in the Princeton Dictionary of Buddhism (2014, pp. 997–998) that the story grew more horrific as it was retold.",
       "short_background": "China; the story concerns a Korean monk",
@@ -1092,7 +1130,7 @@
       "quote": "A lot of it just looks on the surface like it’s American or British English, but it’s not.",
       "context": "An editor sees a missing word; Emezi sees Nigerian English. In their example, traditional works as a noun for clothing. Its familiar spelling disguises a different grammatical job. Emezi describes protecting that usage while deciding when extra context helps readers, including other Nigerians who do not speak Igbo.",
       "work": "A Spirit Born into a Human Body: Talking with Akwaeke Emezi",
-      "citation": "Interview by Deesha Philyaw, The Rumpus, February 21, 2018. Answer about editorial unfamiliarity with cultural material, fourth paragraph.",
+      "citation": "Interview by Deesha Philyaw, The Rumpus, February 21, 2018.",
       "url": "https://therumpus.net/2018/02/21/the-rumpus-interview-with-akwaeke-emezi/",
       "note": "Emezi describes being nonbinary in this interview. Their discussion of ogbanje is not a synonym for nonbinary identity.",
       "short_background": "Nigeria · United States",
@@ -1117,7 +1155,16 @@
         "https://www.akwaeke.com/biography"
       ],
       "country": "Nigeria / United States",
-      "background_url": "https://www.akwaeke.com/biography"
+      "background_url": "https://www.akwaeke.com/biography",
+      "portrait": {
+        "src": "assets/portraits/akwaeke-emezi.png",
+        "alt": "Akwaeke Emezi, cut out from the credited photograph.",
+        "credit": "National Book Foundation",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Akwaeke_Emezi_(cropped).png",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modified": true
+      }
     },
     {
       "id": "kidjo-rock-african",
@@ -1126,7 +1173,7 @@
       "quote": "Initially, it felt strange to me. People said it was Rock and Roll, but it felt African somehow.",
       "context": "Kidjo heard African musical patterns in Talking Heads at a Paris party. Other listeners dismissed the connection. Decades later, she reworked the album with African percussion and voices. Familiarity helped her hear a relationship that others’ expectations obscured; the same record carried different histories for different listeners.",
       "work": "Remain in Light artist statement and Afropop interview",
-      "citation": "May 9, 2018 artist statement; first paragraph second and third sentences; Banning Eyre Afropop interview June 8, 2018",
+      "citation": "Artist statement, May 9, 2018; interview by Banning Eyre, Afropop Worldwide, June 8, 2018.",
       "url": "https://www.kidjo.com/videos/remain-in-light",
       "note": "Artist statement accompanying Remain in Light (2018); Banning Eyre’s Afropop interview supplies further context.",
       "short_background": "Benin · later France and United States",
@@ -1220,7 +1267,7 @@
     {
       "id": "tagore-known-stranger",
       "author": "Rabindranath Tagore",
-      "date": "1895 / 1917 translation",
+      "date": "1895",
       "quote": "আমি চিনি গো চিনি তোমারে, ওগো বিদেশিনী",
       "context": "In Ami chini go chini tomare, the singer recognizes a woman who lives across the sea, in the seasons and in his own heart. Tagore later recalled how a song heard in childhood helped him imagine this stranger, and how melody carried the words beyond their literal sense. Music makes an unfamiliar presence intimate without explaining it away.",
       "work": "Ami chini go chini tomare",
@@ -1250,7 +1297,16 @@
       "track": "tagore",
       "translation": "“I know you, O Woman from the strange land!” — translated by Surendranath Tagore",
       "country": "India / Bangladesh",
-      "background_url": "https://www.rabindratirtha-wbhidcoltd.co.in/Rabisarani/search"
+      "background_url": "https://www.rabindratirtha-wbhidcoltd.co.in/Rabisarani/search",
+      "portrait": {
+        "src": "assets/portraits/tagore.png",
+        "alt": "Rabindranath Tagore, cut out from Georg Pahl’s 1930 photograph.",
+        "credit": "Bundesarchiv, Bild 102-01073 / Georg Pahl · 1930",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-01073,_Rabindranath_Tagore.jpg",
+        "license": "CC BY-SA 3.0 DE",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "modified": true
+      }
     },
     {
       "id": "richter-musical-conventions",
@@ -1259,7 +1315,7 @@
       "quote": "All music is just a collision of sounds until you know its internal conventions and understand the nuances.",
       "context": "Listening can be learned. Richter connects musical understanding to exposure and contrasts audiences' responses in concert halls and on screen.",
       "work": "It’s time Britain embraced classical heritage, says Taboo composer",
-      "citation": "Interview reported by Vanessa Thorpe, The Observer, 22 January 2017; paragraph on early musical exposure.",
+      "citation": "Interview reported by Vanessa Thorpe, The Observer, January 22, 2017.",
       "url": "https://www.theguardian.com/music/2017/jan/22/britain-must-embrace-classical-music-says-taboo-composer",
       "note": "Originally published in The Observer.",
       "short_background": "Germany · United Kingdom",
@@ -1287,7 +1343,7 @@
     {
       "id": "riaz-unwelcome-resemblance",
       "author": "Fahmida Riaz",
-      "date": "1996 / 2015 translation",
+      "date": "1996",
       "quote": "تم بالکل ہم جیسے نکلے",
       "context": "Riaz addresses Indians about a political pattern she recognizes from Pakistan. Her sarcastic congratulations make the resemblance uncomfortable. The poem mocks repeated praise of a glorious past and the practiced refusal to notice present dangers. Familiar national stories can help people avoid recognizing the neighbor’s mistakes in their own politics.",
       "work": "Tum bilkul hum jaise nikle",
@@ -1393,7 +1449,7 @@
       "quote": "I like the idea of readers feeling a familiarity, whether it's with Africa or childhood....",
       "context": "Wainaina welcomes a reader’s sense of recognition while resisting expectations that his writing represent an entire continent. The interview connects these pressures to publishing and funding.",
       "work": "Talking About Writing About Africa",
-      "citation": "Interview report by Sasha Watson, Publishers Weekly, July 22, 2011; July 25 print issue. Final paragraph.",
+      "citation": "Interview report by Sasha Watson, Publishers Weekly, July 22, 2011; July 25 print issue.",
       "url": "https://www2.publishersweekly.com/pw/print/20110725/48093-binyavanga-wainaina-talking-about-writing-about-africa.html",
       "linkLabel": "Read the source",
       "note": "The interview concerns Wainaina’s aims for his memoir and the pressures on African writers. It does not establish a uniform reader response.",
@@ -1454,7 +1510,7 @@
     {
       "id": "suzuki-beginners-mind",
       "author": "Shunryū Suzuki",
-      "date": "1970 / 2020",
+      "date": "1970",
       "quote": "you will receive them as old friends, even though you appreciate them with new feeling.",
       "context": "Suzuki describes receiving what we encounter with both recognition and freshness. He warns that hearing only an echo of existing opinions prevents us from accepting things as they are.",
       "work": "Zen Mind, Beginner’s Mind",
@@ -1492,7 +1548,7 @@
       "quote": "even when the sacred realm is not entirely pure, the perception that it is so (rather than observable realities) remains foremost in the imagination.",
       "context": "Ōminesan, a sacred mountain in Nara, bars women from its main peak. Signboards defend the ban as religious tradition, yet in 2016 the signs were less than fifty years old. Dorogawa, the village at the boundary, has never matched the pure realm visitors picture. The familiar image of a timeless mountain holds anyway, and it outlasts what anyone can observe there.",
       "work": "Envisioning and Observing Women’s Exclusion from Sacred Mountains in Japan",
-      "citation": "Journal of Asian Humanities at Kyushu University 1 (2016), pp. 19–28. Excerpt from p. 27. Published as Lindsey E. DeWitt.",
+      "citation": "Journal of Asian Humanities at Kyushu University 1 (2016), pp. 19–28, at p. 27. Published as Lindsey E. DeWitt.",
       "url": "https://doi.org/10.5109/1654566",
       "note": "The excerpt begins within a sentence. The article draws on fieldwork at Ōminesan and in Dorogawa and on the mountain’s documentary record.",
       "short_background": "United States · France; fieldwork in Japan",
@@ -1523,11 +1579,11 @@
     {
       "id": "james",
       "author": "William James",
-      "date": "1879 / 1882",
+      "date": "1879",
       "quote": "This means that none of our explanations are complete. They subsume things under heads wider or more familiar…",
       "context": "James considers the appeal and the limits of classifying things. An explanation gathers particulars under a common category, while leaving other features of each thing outside its account.",
       "work": "The Sentiment of Rationality",
-      "citation": "In The Will to Believe and Other Essays in Popular Philosophy, 1919 printing, p. 67.",
+      "citation": "First published in Mind 4(15) (1879). Quoted from The Will to Believe and Other Essays in Popular Philosophy, 1919 printing, p. 67.",
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/William_James_essays_in_popular_philosophy_1919.pdf#page=92",
       "note": "The essay developed through publications in 1879 and 1882 and was collected in 1897.",
       "short_background": "United States",
@@ -1560,7 +1616,7 @@
       "quote": "Yet conscious training in the habituation of virtues itself was undertaken, paradoxically, to make consciousness redundant to the practice of these virtues.",
       "context": "Among participants in Cairo’s women’s mosque movement, the desire to pray is something to cultivate. Mahmood describes deliberate training through which prayer becomes habitual, alongside continued attention to intention and conduct. She uses this pedagogy to question Bourdieu’s emphasis on the unconscious acquisition of dispositions. Habit here is an ethical accomplishment that still calls for vigilance.",
       "work": "Rehearsed Spontaneity and the Conventionality of Ritual: Disciplines of Ṣalāt",
-      "citation": "American Ethnologist 28(4), pp. 827–853. Excerpt from “Habitus and (un)conscious intentions,” p. 838.",
+      "citation": "American Ethnologist 28(4) (2001), pp. 827–853, at p. 838.",
       "url": "https://doi.org/10.1525/ae.2001.28.4.827",
       "linkLabel": "Read the article",
       "note": "Mahmood warns against equating cultivated virtue with perfunctory conduct. She also distinguishes competing accounts of prayer within contemporary Egypt; this case does not stand for all Muslims.",
@@ -1597,7 +1653,7 @@
       "quote": "To the younger generation, however, the hillsides are lush and green precisely because of the coffee and tea bushes.",
       "context": "Maathai describes Kenyan hillsides where cash crops have replaced indigenous vegetation. Younger people can see abundant greenery and accept depleted rivers as normal because that is the landscape they have known. She sets this local view beside longer histories and views from above, asking what each perspective helps people recognize and protect.",
       "work": "Replenishing the Earth: Spiritual Values for Healing Ourselves and the World",
-      "citation": "Doubleday Religion, 2010. Chapter 3, “Changing Perspectives.” Reflowed digital edition, eISBN 9780307591159; no stable print page verified.",
+      "citation": "Doubleday Religion, 2010. Chapter 3, “Changing Perspectives.” Reflowed digital edition, eISBN 9780307591159.",
       "url": "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142",
       "note": "Maathai also discusses inherited ecological knowledge and the uses of established practices. Her argument does not make familiarity uniformly damaging.",
       "short_background": "Kenya",
@@ -1621,7 +1677,16 @@
         "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142"
       ],
       "country": "Kenya",
-      "background_url": "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142"
+      "background_url": "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142",
+      "portrait": {
+        "src": "assets/portraits/wangari-maathai.png",
+        "alt": "Wangari Maathai, cut out from the credited photograph.",
+        "credit": "Demosh",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wangari_Maathai.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "modified": true
+      }
     },
     {
       "id": "aristotle",
@@ -1732,7 +1797,7 @@
       "quote": "learning to be afraid with our mother’s milk\nfor by this weapon\nthis illusion of some safety to be found",
       "context": "Lorde writes for people who were taught fear so early that it came with their mother’s milk. The fear promises safety, and she names it a weapon that others hoped would keep them silent. The poem goes on to list how fear follows every condition, speech and silence alike. She concludes that it is better to speak.",
       "work": "A Litany for Survival",
-      "citation": "From The Black Unicorn (1978). Read in full at the Poetry Foundation, from The Collected Poems of Audre Lorde (W. W. Norton).",
+      "citation": "The Black Unicorn (1978); reprinted in The Collected Poems of Audre Lorde (W. W. Norton).",
       "url": "https://www.poetryfoundation.org/poems/147275/a-litany-for-survival",
       "note": "The excerpt is three lines from the second stanza and begins within a sentence.",
       "short_background": "United States",
@@ -1756,18 +1821,27 @@
       ],
       "linkLabel": "Read the poem",
       "country": "United States",
-      "background_url": "https://www.poetryfoundation.org/poets/audre-lorde"
+      "background_url": "https://www.poetryfoundation.org/poets/audre-lorde",
+      "portrait": {
+        "src": "assets/portraits/audre-lorde.png",
+        "alt": "Audre Lorde, cut out from the credited photograph.",
+        "credit": "K. Kendall",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audre_Lorde.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "modified": true
+      }
     },
     {
       "id": "rich-unspeakable",
       "author": "Adrienne Rich",
-      "date": "1979",
+      "date": "1976",
       "quote": "whatever is buried in the memory by the collapse of meaning under an inadequate or lying language—this will become, not merely unspoken, but unspeakable.",
       "context": "Rich lists the ways an experience drops out of a shared record. It goes unnamed, it is left out of biographies and letters, or it is called by another name. The language people are used to cannot hold it. What no one says for long enough becomes something no one can say.",
-      "work": "On Lies, Secrets, and Silence: Selected Prose 1966–1978",
-      "citation": "W. W. Norton, 1979. Wording as quoted by the Jewish Women’s Archive; essay and page not yet checked against the book.",
-      "url": "https://archive.org/details/onliessecretssil00rich",
-      "note": "The excerpt is the close of a longer sentence.",
+      "work": "It Is the Lesbian in Us…",
+      "citation": "Presented in 1976; Sinister Wisdom 3 (Spring 1977), p. 6. Collected in On Lies, Secrets, and Silence (W. W. Norton, 1979).",
+      "url": "https://www.sinisterwisdom.org/sites/default/files/Sinister%20Wisdom%203.pdf#page=8",
+      "note": "The quoted sentence appears in “It Is the Lesbian in Us…,” first delivered at the MLA convention in December 1976.",
       "short_background": "United States",
       "collection": "passages",
       "tags": {
@@ -1794,7 +1868,7 @@
     {
       "id": "ramdass-family-religion",
       "author": "Ram Dass",
-      "date": "Posted 2016 · talk undated",
+      "date": "Undated",
       "quote": "the last places you end up getting conscious are with your family, and usually in your original religious tradition.",
       "context": "Spiritual discovery can feel easier far from home. Ram Dass describes people recognizing beauty in an unfamiliar tradition while rejecting comparable rituals in their own. Old obligations and emotional reactions can make the familiar difficult to see afresh. Returning becomes possible when inherited practice is approached with renewed participation.",
       "work": "Playing your Part in Family and Religion, Part One",
@@ -1859,11 +1933,11 @@
     {
       "id": "tawada",
       "author": "Yoko Tawada",
-      "date": "2025 translation",
+      "date": "2003",
       "quote": "I never thought anything of it when I lived there, but it now struck me as odd.",
       "context": "Asked about the division between Japanese literature and world literature, Tawada notices its implication that Japan stands outside the world. A once ordinary classification becomes strange when considered from elsewhere.",
       "work": "Exophony",
-      "citation": "Translated by Lisa Hofmann-Kuroda. “Gainesville: World Literature, Reconsidered,” opening paragraph.",
+      "citation": "Japanese original, Iwanami Shoten, 2003. Exophony, translated by Lisa Hofmann-Kuroda (2025), “Gainesville: World Literature, Reconsidered.”",
       "url": "https://wasafiri.org/content/exclusive-extract-exophony-by-yoko-tawada/",
       "note": "Authorized chapter extract published by Wasafiri on August 27, 2025. The chapter and paragraph identify the passage; no print page is supplied.",
       "short_background": "Japan",
@@ -1920,12 +1994,21 @@
         "https://www.lichtgedanken.uni-jena.de/1188/die-welt-muss-romantisiert-werden"
       ],
       "country": "Germany",
-      "background_url": "https://plato.stanford.edu/entries/novalis/"
+      "background_url": "https://projekt-gutenberg.org/authors/novalis/books/aphorismen/chapter/6/",
+      "portrait": {
+        "src": "assets/portraits/novalis.png",
+        "alt": "Novalis, cut out from Friedrich Eduard Eichens’s engraving.",
+        "credit": "Friedrich Eduard Eichens · Meyers Enzyklopädie, 1906, via Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Novalis.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true
+      }
     },
     {
       "id": "shklovsky-seeing-again",
       "author": "Viktor Shklovsky",
-      "date": "1917/1919",
+      "date": "1917",
       "quote": "Целью искусства является дать ощущение вещи, как видение, а не как узнавание",
       "context": "Routine lets us recognize things without attending to them. Shklovsky asks art to interrupt that economy, making perception take time. His examples include Tolstoy’s unsettling descriptions of accepted practices. Yet strangeness depends on context: ordinary speech can disrupt an elevated literary style, and a once-startling device can itself become routine.",
       "work": "Art, as Device",
@@ -1991,11 +2074,11 @@
     {
       "id": "tagawa",
       "author": "Tagawa Shun’ei",
-      "date": "2001 / 2009",
+      "date": "2001",
       "quote": "our everyday selves are nothing other than part of our everyday scenery",
       "context": "Tagawa asks why ordinary conduct slips past self-examination. In his account of Yogācāra Buddhism, the habits we scarcely notice help shape who we become.",
       "work": "Living Yogācāra: An Introduction to Consciousness-Only Buddhism",
-      "citation": "Translated and introduced by Charles Muller, 2009. Chapter 5, “Seeds and Manifest Activity.”",
+      "citation": "Japanese original 2001. Translated and introduced by Charles Muller (2009), chapter 5, “Seeds and Manifest Activity.”",
       "url": "https://wisdomexperience.org/product/living-yogacara/",
       "linkLabel": "About the book",
       "note": "Japanese original published in 2001. The cited digital edition does not preserve print pagination. The lowercase opening follows the excerpt’s position within a sentence.",
@@ -2054,7 +2137,7 @@
       ],
       "linkLabel": "Read the English translation",
       "country": "Japan",
-      "background_url": "https://web.archive.org/web/20120712091046/http://www.getrobo.com/getrobo_blog/2012/06/the-uncanny-valley-by-masahiro-mori.html"
+      "background_url": "https://spectrum.ieee.org/the-uncanny-valley"
     },
     {
       "id": "smith-insider-research",
@@ -2092,7 +2175,7 @@
     {
       "id": "bourdieu-practice",
       "author": "Pierre Bourdieu",
-      "date": "1980 / 1990",
+      "date": "1980",
       "quote": "dispositions durables, capables de survivre aux conditions économiques et sociales de leur propre production",
       "context": "Repeated experience develops a practical feel for situations, allowing people to act without calculating every move. Those dispositions can persist after circumstances change. Bourdieu describes this persistence as a source of both adaptation and misadaptation.",
       "work": "The Logic of Practice",
@@ -2121,40 +2204,16 @@
       "linkLabel": "About the book",
       "translation": "“durable dispositions that can outlive the economic and social conditions in which they were produced” — translated by Richard Nice",
       "country": "France",
-      "background_url": "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
-    },
-    {
-      "id": "bourdieu-distinction",
-      "author": "Pierre Bourdieu",
-      "date": "1979 / 1984",
-      "quote": "converting differences in the mode of acquisition of culture into differences of nature",
-      "context": "Familiarity with cultural works and practices can produce real fluency. Yet the ease acquired through childhood immersion can conceal its history. Socially cultivated confidence then passes for an innate gift, helping inherited advantages appear deserved.",
-      "work": "Distinction: A Social Critique of the Judgement of Taste",
-      "citation": "Translated by Richard Nice (1984), p. 68; discussion of familiarity on p. 66. French original, La Distinction (1979).",
-      "url": "https://www.hup.harvard.edu/books/9780674212770",
-      "note": "The point concerns how competence is acquired and recognized. Bourdieu does not imply that the competence itself is imaginary. The French original was not available for this card, so the quotation is shown in Richard Nice’s English.",
-      "short_background": "France",
-      "collection": "passages",
-      "tags": {
-        "era": [
-          "late-twentieth"
-        ],
-        "domain": [
-          "society"
-        ],
-        "geography": [
-          "europe"
-        ],
-        "gender": [
-          "men"
-        ]
-      },
-      "background_sources": [
-        "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
-      ],
-      "linkLabel": "About the book",
-      "country": "France",
-      "background_url": "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu"
+      "background_url": "https://www.college-de-france.fr/en/news/tribute-to-pierre-bourdieu",
+      "portrait": {
+        "src": "assets/portraits/pierre-bourdieu.png",
+        "alt": "Pierre Bourdieu, cut out from the credited photograph.",
+        "credit": "Bernard Lambert",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pierre_Bourdieu_(1).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modified": true
+      }
     },
     {
       "id": "lugones",
@@ -2163,7 +2222,7 @@
       "quote": "I take this maximal way of being at ease to be somewhat dangerous",
       "context": "Lugones distinguishes ease through fluency, shared norms, loving bonds, and common history. Having all these comforts in one social world can discourage the movement across worlds that loving perception requires.",
       "work": "Playfulness, ‘World’-Travelling, and Loving Perception",
-      "citation": "Hypatia 2(2), pp. 3–19; excerpt p. 12.",
+      "citation": "Hypatia 2(2) (1987), pp. 3–19, at p. 12.",
       "url": "https://doi.org/10.1111/j.1527-2001.1987.tb01062.x",
       "note": "From “Being at ease in a ‘world’.” Lugones’s account also attends to the difficult travel demanded of people treated as outsiders. DOI 10.1111/j.1527-2001.1987.tb01062.x.",
       "short_background": "Argentina",
@@ -2233,7 +2292,7 @@
       "quote": "This is how we weaken the patterns that keep us hooked into discomfort that we mistake as comfort.",
       "context": "A criticism can set off a familiar response before we notice what happened. Chödrön describes how the relief associated with that response can keep us repeating it. Her instruction is to practice staying with the initial unease, with kindness toward ourselves, before following the urge to act.",
       "work": "How We Get Hooked and How We Get Unhooked",
-      "citation": "Shambhala Sun, March 2003; republished by Lion’s Roar, January 13, 2023. Paragraph beginning “We train in sitting still with our desire to scratch.”",
+      "citation": "Shambhala Sun, March 2003; republished by Lion’s Roar, January 13, 2023.",
       "url": "https://www.lionsroar.com/how-we-get-hooked-shenpa-and-how-we-get-unhooked/",
       "note": "Chödrön develops this teaching through meditation and communal practice at Gampo Abbey. Her account includes becoming attached to a supposedly successful meditation session.",
       "short_background": "United States; Tibetan Buddhist monastic teaching in Canada",
@@ -2256,7 +2315,16 @@
         "https://pemachodronfoundation.org/about/"
       ],
       "country": "United States / Canada",
-      "background_url": "https://pemachodronfoundation.org/about/"
+      "background_url": "https://pemachodronfoundation.org/about/",
+      "portrait": {
+        "src": "assets/portraits/pema-chodron.png",
+        "alt": "Pema Chödrön, cut out from the credited photograph.",
+        "credit": "cello8",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pema_chodron_2007_cropped.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "modified": true
+      }
     },
     {
       "id": "douglas",
@@ -2299,7 +2367,7 @@
       "quote": "the ritual consists of inserting a small bundle of hog hairs into the mouth, along with certain magical powders",
       "context": "Miner describes the body rituals of a people he calls the Nacirema in the voice of an ethnographer among strangers. The ritual here is toothbrushing, and Nacirema is American spelled backward. His parody turns the anthropologist’s distance on his own readers’ bathrooms. Daily hygiene looks exotic once someone writes it up that way.",
       "work": "Body Ritual among the Nacirema",
-      "citation": "American Anthropologist 58(3), 1956, pp. 503–507. Excerpt from p. 504.",
+      "citation": "American Anthropologist 58(3) (1956), pp. 503–507, at p. 504.",
       "url": "https://doi.org/10.1525/aa.1956.58.3.02a00080",
       "note": "The excerpt begins within a sentence. The satire also targets the way anthropologists of the time wrote about other peoples.",
       "short_background": "United States",
@@ -2332,7 +2400,7 @@
       "quote": "Clichés, stock phrases, adherence to conventional, standardized codes of expression and conduct have the socially recognized function of protecting us against reality",
       "context": "Arendt had watched Adolf Eichmann answer every question at his trial in ready-made phrases. She concluded that such phrases do a job for everyone. Each event and fact asks for a person’s thinking attention, and familiar formulas turn the request away. She adds that no one could answer every such claim, and that Eichmann seemed to know of none.",
       "work": "Thinking and Moral Considerations",
-      "citation": "Introduction to The Life of the Mind, volume 1, Thinking (Harcourt, 1978), commonly cited as p. 4; first delivered as the lecture “Thinking and Moral Considerations,” Social Research 38(3), 1971. Checked against an unpaginated ebook of The Life of the Mind.",
+      "citation": "Social Research 38(3) (1971); introduction to The Life of the Mind, vol. 1, Thinking (Harcourt, 1978).",
       "url": "https://archive.org/details/lifeofmind00aren",
       "note": "The excerpt is the first half of a sentence. Arendt wrote in English here. The page number comes from the standard citation and was not confirmed in a paginated copy.",
       "short_background": "Germany · United States",
@@ -2366,7 +2434,7 @@
       "quote": "show a people as one thing, as only one thing, over and over again, and that is what they become.",
       "context": "Adichie describes how repeated stories can narrow what people expect to encounter. She includes her own assumptions about poorer Nigerians and Mexicans alongside other people’s expectations of Africa. The power to make one account definitive matters as much as its repetition.",
       "work": "The Danger of a Single Story",
-      "citation": "TEDGlobal 2009. Recorded July 23, 2009; published October 7. Excerpt at 09:20–09:28.",
+      "citation": "TEDGlobal, July 23, 2009, 09:20–09:28; published October 7, 2009.",
       "url": "https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story?view=transcript",
       "note": "Adichie also values the British and American books that nourished her imagination. Her criticism concerns the power of an exclusive account.",
       "short_background": "Nigeria",
@@ -2389,7 +2457,16 @@
         "https://www.chimamanda.com/about/"
       ],
       "country": "Nigeria",
-      "background_url": "https://www.chimamanda.com/about/"
+      "background_url": "https://www.chimamanda.com/about/",
+      "portrait": {
+        "src": "assets/portraits/chimamanda-adichie.png",
+        "alt": "Chimamanda Ngozi Adichie, cut out from the credited photograph.",
+        "credit": "Sizzlipedia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chimamanda_Ngozi_Adichie_1110812.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modified": true
+      }
     },
     {
       "id": "lewis",
@@ -2398,7 +2475,7 @@
       "quote": "it ‘works’ best—when, through long familiarity, we don’t have to think about it.",
       "context": "Lewis is describing a church service. Familiar words and actions can free worshipers’ attention for worship itself. Through practice, the form of an activity can recede from conscious attention.",
       "work": "Letters to Malcolm: Chiefly on Prayer",
-      "citation": "p. 4. Wording as quoted in Justin Taylor’s 2015 discussion of Lewis on worship; not checked against the book.",
+      "citation": "First published 1964, p. 4; quoted in Justin Taylor’s 2015 discussion of Lewis on worship.",
       "url": "https://openlibrary.org/works/OL71126W",
       "linkLabel": "About the book",
       "note": "The excerpt concerns the conduct of worship, not mistaken belief.",
@@ -2432,7 +2509,7 @@
       "quote": "Can we unlearn the language of objectification and throw off colonized thought? Can we make a new world with new words?",
       "context": "Kimmerer asks students to revisit a familiar place while changing the words they use for its living inhabitants. Her experience learning Potawatomi leads her to examine the English habit of calling a tree “it.” She considers how everyday grammar can support—or interrupt—relationships with the living world.",
       "work": "Speaking of Nature",
-      "citation": "Orion, March/April 2017 issue; web publication June 12, 2017. Excerpt from the concluding discussion.",
+      "citation": "Orion, March/April 2017; web publication June 12, 2017.",
       "url": "https://orionmagazine.org/article/speaking-of-nature/",
       "note": "Kimmerer questions any simple claim that grammar determines behavior. She includes students’ objections and an elder’s caution that Potawatomi speakers are not obliged to repair the society that suppressed their language.",
       "short_background": "Citizen Potawatomi Nation",
@@ -2465,7 +2542,7 @@
       "quote": "he realized how deceptive the moonlight was; exposed root tips and dark rocks waited in deep shadows cast by the moon.",
       "context": "Tayo has just cut a rancher’s fence to recover his uncle’s stolen cattle, and he has been thinking about the lie that let him doubt a white man could be the thief. The moon is bright, and the hills give off a silvery illusion that everything is as visible as in daylight. Then his mare stumbles. A scene that looks fully lit still hides the ground.",
       "work": "Ceremony",
-      "citation": "Viking, 1977. The night ride after Tayo cuts the fence, about three-quarters through the novel. Read in an unpaginated ebook; no print page verified.",
+      "citation": "Viking, 1977.",
       "url": "https://openlibrary.org/works/OL2004614W",
       "note": "The excerpt begins within a sentence. The next sentence in the novel reads “Their lies would destroy this world.”",
       "short_background": "Laguna Pueblo",
@@ -2494,11 +2571,11 @@
     {
       "id": "simpson-fairly-normalized",
       "author": "Leanne Betasamosake Simpson",
-      "date": "2017",
+      "date": "2014",
       "quote": "To be honest, most of this is fairly normalized, and unless there is a particular aggression or violence involved in the incident, I often don’t even notice.",
       "context": "Simpson describes time on the land with the elder Doug Williams. They run into police, game wardens, and settlers who keep their own watch. She admits that the surveillance has become ordinary enough that she often misses it. Williams’s stories of the 1923 Williams Treaty bring back the history that her habituation had let slip from view.",
       "work": "As We Have Always Done: Indigenous Freedom through Radical Resistance",
-      "citation": "University of Minnesota Press, 2017. Chapter 9, “Land as Pedagogy.” Read in an unpaginated ebook; no print page verified.",
+      "citation": "Earlier passage in “Land as pedagogy,” Decolonization 3(3) (2014), pp. 19–20. Quoted wording from As We Have Always Done (2017), chapter 9.",
       "url": "https://doi.org/10.5749/j.ctt1pwt77c",
       "note": "A line about colonialism “making the settler feel at home” circulates under Simpson’s name. It does not appear in this book and is not used here.",
       "short_background": "Michi Saagiig Nishnaabeg",
@@ -2528,12 +2605,12 @@
     {
       "id": "diaz-first-water",
       "author": "Natalie Diaz",
-      "date": "2020",
+      "date": "2017",
       "quote": "Inyech ‘Aha Makavch ithuum",
       "translation": "“The river runs through the middle of my body.” — Diaz’s own rendering in the poem",
       "context": "Diaz gives her people’s name in Mojave, then in English, and calls the English a poor translation, like all translations. She expects American readers to file the image under surrealism or magical realism. She insists that it is no metaphor. A reader’s familiar literary categories can turn a statement about a dammed river and a people into decoration.",
       "work": "The First Water Is the Body",
-      "citation": "In Postcolonial Love Poem (Graywolf Press, 2020). Read in full at Emergence Magazine.",
+      "citation": "First published in Orion, 35th-anniversary issue (2017), pp. 64–66; collected in Postcolonial Love Poem (2020), reprinted by Emergence (2023).",
       "url": "https://emergencemagazine.org/poem/the-first-water-is-the-body/",
       "note": "The Mojave sentence and its English both come from the poem. Diaz writes that the true name of her people is ‘Aha Makav.",
       "short_background": "Mojave; Gila River Indian Community",
@@ -2702,7 +2779,7 @@
       "translation": "“anybody, once accustomed to hear it, cannot conceive of another song taking its place at the same hour and in the same place” — translated by Jane Minot Sedgwick and Ellery Sedgwick (1894)",
       "context": "Sand describes the chant that ox-drivers in Berry sing to their teams. It breaks the rules of musical art, and she calls it impossible to write down. A listener who has grown used to it can imagine no other sound for that place and hour. Habit here has made an odd music belong.",
       "work": "La Mare au diable · The Devil’s Pool",
-      "citation": "Chapter II, “Le labour.” French read at French Wikisource. English from The Devil’s Pool (1894), pp. 22–23.",
+      "citation": "Chapter II, “Le labour.” English translation in The Devil’s Pool (1894), pp. 22–23.",
       "url": "https://fr.wikisource.org/wiki/La_Mare_au_diable/02",
       "note": "The excerpt begins within a sentence. A line about admiration and familiarity often attributed to Sand could not be traced to a French source and is not used here.",
       "short_background": "France",
@@ -2727,7 +2804,16 @@
       ],
       "linkLabel": "Read the French",
       "country": "France",
-      "background_url": "https://fr.wikisource.org/wiki/Auteur:George_Sand"
+      "background_url": "https://fr.wikisource.org/wiki/Auteur:George_Sand",
+      "portrait": {
+        "src": "assets/portraits/george-sand.png",
+        "alt": "George Sand, cut out from the credited photograph.",
+        "credit": "Nadar, 1864 · Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:George_Sand_by_Nadar,_1864.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true
+      }
     },
     {
       "id": "rizal-demon-of-comparisons",
@@ -2737,7 +2823,7 @@
       "translation": "“the demon of comparison brought before his mind the Botanical Gardens of Europe” — translated by Charles Derbyshire (1912)",
       "context": "Ibarra returns to Manila after seven years in Europe and rides through streets he knew as a boy. The botanical garden chases away his happy memories, because he now sees the gardens of Europe laid over it. A second familiarity has settled on top of the first, and he cannot look at home without it.",
       "work": "Noli me tángere",
-      "citation": "Chapter VIII, “Recuerdos.” Spanish read at Spanish Wikisource (1903 printing). English from The Social Cancer (1912).",
+      "citation": "Chapter VIII, “Recuerdos.” Spanish, 1903 printing; English translation in The Social Cancer (1912).",
       "url": "https://es.wikisource.org/wiki/Noli_me_tángere_(1903)/Recuerdos",
       "note": "The excerpt begins within a sentence. The page number in Derbyshire’s translation was not verified.",
       "short_background": "Philippines",
@@ -2771,7 +2857,7 @@
       "translation": "“They are already so used to it that they see nothing in it any more, but that does not change the fact that those women suffer terribly under it.” — translation for this collection",
       "context": "Kartini, writing from Java to a Dutch friend, describes polygamy in the households of the Javanese nobility. People around her have stopped seeing anything in it. She insists that the women’s suffering has not stopped with the noticing.",
       "work": "Door duisternis tot licht",
-      "citation": "Letter to Stella Zeehandelaar, August 23, 1900. Dutch read in the 1912 printing at the Internet Archive.",
+      "citation": "Letter to Stella Zeehandelaar, August 23, 1900. Dutch edition, 1912.",
       "url": "https://archive.org/details/doorduisternisto35220gut",
       "note": "The referent of “Ze” is ambiguous in the letter. No page number was recorded.",
       "short_background": "Java",
@@ -2801,7 +2887,7 @@
     {
       "id": "dangarembga-happy-surface",
       "author": "Tsitsi Dangarembga",
-      "date": "2013",
+      "date": "2012",
       "quote": "Because if someone smiles at you it does not mean they’re happy.",
       "context": "Dangarembga explains why she wanted to question the image of the “happy African.” In the life of her character Tambudzai, apparent compliance can coexist with rage, fear, and injury. Her literary task is to make readers consider the person and the system behind a reassuring appearance.",
       "work": "An Interview with Tsitsi Dangarembga",
@@ -2833,13 +2919,13 @@
     {
       "id": "castellanos-another-way",
       "author": "Rosario Castellanos",
-      "date": "1985 collection",
+      "date": "1972",
       "quote": "Otro modo de ser humano y libre.",
       "context": "Castellanos invokes well-known fictional women, writers, and religious figures, then refuses their lives as an exhaustive set of possibilities. The poem’s closing demand leaves the alternative open. Familiar examples can furnish a language for thinking about a life while also narrowing what one imagines possible.",
       "work": "Meditación en el umbral",
-      "citation": "Poem collected in the 1985 Fondo de Cultura Económica anthology of the same name. Original publication date not independently verified; the displayed date is the anthology’s.",
+      "citation": "“Meditación en el umbral” (1972), collected in Meditación en el umbral: antología poética (Fondo de Cultura Económica, 1985).",
       "url": "https://ideasfem.wordpress.com/textos/l/l04/",
-      "note": "Spanish poem in Ideas feministas de Nuestra América’s transcription. Translation for this collection. The displayed collection date does not establish the poem’s first publication.",
+      "note": "Spanish poem in Ideas feministas de Nuestra América’s transcription. Translation for this collection.",
       "translation": "“Another way to be human and free.” — translation for this collection",
       "short_background": "Mexico",
       "collection": "passages",
@@ -2867,12 +2953,12 @@
     {
       "id": "lispector-amor",
       "author": "Clarice Lispector",
-      "date": "1960",
+      "date": "1952",
       "quote": "Mesmo as coisas que existiam antes do acontecimento estavam agora de sobreaviso, tinham um ar mais hostil, perecível...",
       "translation": "“Even the things that existed before this event were now wary, had a more hostile, perishable aspect …” — translated by Katrina Dodson",
       "context": "From a tram, Ana sees a blind man chewing gum. Nothing else happens. Her groceries, her street, and her well-ordered household come loose from the meanings she had given them. Lispector shows how much work a familiar domestic world had been doing to keep her steady.",
       "work": "Amor · Love",
-      "citation": "In Laços de família (1960). Portuguese as quoted in two journal articles from Todos os contos (Rocco, 2016), pp. 148–149. English from The Complete Stories (New Directions, 2015), reprinted by The Offing.",
+      "citation": "First published in Alguns contos (1952); collected in Laços de família (1960). Portuguese as quoted in two journal articles from Todos os contos (Rocco, 2016), pp. 148–149. English from The Complete Stories (New Directions, 2015), reprinted by The Offing.",
       "url": "https://theoffingmag.com/fiction/love-amor/",
       "note": "The Portuguese was not read in the book itself, and one further article quotes the line without “mais.”",
       "short_background": "Brazil; born in Ukraine",
@@ -2974,7 +3060,7 @@
       "quote": "the Jesuits appear as representatives of Buddhism who inherit a Buddhist temple in order to promote the Buddhist religion.",
       "context": "App calls this two-way misrecognition the Arlecchino mechanism. A 1551 Japanese deed authorized the Jesuits to occupy a Buddhist temple and teach Buddhist law; their Portuguese version recast its Buddhist vocabulary in terms suited to their Christian mission.",
       "work": "The Cult of Emptiness",
-      "citation": "First published 2012. Chapter 1, “Translation Hazards,” p. 16, Table 1 and the paragraph beneath it.",
+      "citation": "First published 2012. Chapter 1, “Translation Hazards,” p. 16.",
       "url": "https://universitymedia.org/the-cult-of-emptiness/",
       "linkLabel": "About the book",
       "note": "App applies the mechanism to the Yamaguchi temple deed and its Portuguese rendering. The excerpt reports his historical interpretation.",
@@ -3003,7 +3089,7 @@
     {
       "id": "serres",
       "author": "Michel Serres",
-      "date": "1991 / 1997",
+      "date": "1991",
       "quote": "Thus reason never discovers, beneath its feet, anything but its own rule.",
       "context": "Harlequin reports that the Moon resembles Earth. Yet his successive costumes—and finally his tattooed body—display the multiplicity his account reduces to sameness.",
       "work": "The Troubadour of Knowledge",
@@ -3103,7 +3189,7 @@
       "research_kind": "related",
       "setting": "Research review; no participants of its own",
       "country": "United States",
-      "background_url": "https://www.brandeis.edu/psychology/zebrowitz/index.html"
+      "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/"
     },
     {
       "id": "reber",
@@ -3283,11 +3369,11 @@
     {
       "id": "moulin-jamais-vu",
       "author": "Chris J. A. Moulin and colleagues",
-      "date": "2021",
+      "date": "2020",
       "quote": "we conclude that jamais vu can be provoked by word alienation tasks",
       "context": "Students and volunteers in Leeds, United Kingdom, copied a common English word over and over until it felt strange. Most reported that feeling after about thirty repetitions or one minute, and “the” was among the words that came apart. Repetition can produce unfamiliarity as well as ease. The study received the 2023 Ig Nobel Prize for Literature.",
       "work": "The the the the Induction of Jamais Vu in the Laboratory: Word Alienation and Semantic Satiation",
-      "citation": "Memory 29(7), pp. 933–942.",
+      "citation": "Memory 29(7) (2021), 933–942. First published online February 20, 2020.",
       "url": "https://doi.org/10.1080/09658211.2020.1727519",
       "note": "The reports are self-reports from UK samples writing English words. The authors note that the feeling is far easier to produce in the laboratory than it is common in daily life.",
       "short_background": "Université Grenoble Alpes, France",
@@ -3386,12 +3472,12 @@
       "research_kind": "ai",
       "setting": "Online survey in the United States, China, Singapore, Indonesia, Malaysia, the Philippines, Thailand, and Vietnam",
       "country": "Singapore",
-      "background_url": "https://www.tandfonline.com/doi/full/10.1080/08838151.2024.2410783"
+      "background_url": "https://doi.org/10.1080/08838151.2024.2410783"
     },
     {
       "id": "grinfeld-ai-images",
       "author": "Guy Grinfeld and colleagues",
-      "date": "2025 / 2026",
+      "date": "2025",
       "quote": "participants judged previously encountered images as more credible compared with images they saw for the first time.",
       "context": "In online experiments conducted in English in the United Kingdom and United States, participants saw real and AI-generated images twice, then more often judged the pictured content to exist or have happened. Repetition increased credibility across both kinds of images. This offers a direct test of how repeated generated content can affect human judgment.",
       "work": "Registered Report: Does Repetition Increase the Credibility of AI-Generated Images?",
@@ -3460,7 +3546,7 @@
       "research_kind": "ai",
       "setting": "Online participants; countries not reported",
       "country": "United Kingdom",
-      "background_url": "https://staff.lincoln.ac.uk/eab2a47a-d61d-4aa8-be23-ef91235815af"
+      "background_url": "https://onlinelibrary.wiley.com/doi/10.1002/acp.70229"
     },
     {
       "id": "dash-ai-paraphrases",
@@ -3496,7 +3582,7 @@
       "research_kind": "ai",
       "setting": "Online participants in the United States, in English",
       "country": "United States",
-      "background_url": "https://doi.org/10.1093/pnasnexus/pgaf207"
+      "background_url": "https://academic.oup.com/pnasnexus/article/4/7/pgaf207/8209914"
     },
     {
       "id": "nandi",
@@ -3537,7 +3623,7 @@
     {
       "id": "fang",
       "author": "Junbing Fang and colleagues",
-      "date": "2025 / 2026",
+      "date": "2025",
       "quote": "they may also risk manipulating users’ perceptions in ways that reduce legitimate critical responses to poor system performance.",
       "context": "Across three scenario studies conducted in Chinese, infant-like features in AI agents increased forgiveness after service failures. Fang and colleagues examine perceived warmth and competence, as well as presenting an agent as a novice. In their practical discussion, they also flag a risk: a design that softens frustration may discourage warranted criticism of poor performance.",
       "work": "More Warmth and Less Competence? Navigating the Positive Outcomes of Kindchenschema Cuteness in AI Agents’ Service Failure",
@@ -3571,11 +3657,11 @@
     {
       "id": "otis",
       "author": "Nicholas G. Otis and colleagues",
-      "date": "2026",
+      "date": "2024",
       "quote": "Low-performing entrepreneurs appear highly responsive to AI advice, even when it harms performance",
       "context": "A field experiment gave 640 entrepreneurs across Kenya access to a GPT-4 business adviser on WhatsApp. Businesses that started out behind did worse with access, and their owners more often implemented generic strategies such as price cuts or advertising, despite receiving advice similar to that given to stronger performers.",
       "work": "The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya",
-      "citation": "Management Science, published July 10, 2026.",
+      "citation": "Working-paper finding, July 2024 revision. Management Science, published July 10, 2026.",
       "url": "https://doi.org/10.1287/mnsc.2024.06909",
       "note": "The study found no statistically detectable average effect; outcomes differed by baseline performance. Randomized access supports the outcome comparison. The advice-selection analysis does not rule out alternative explanations, and familiarity was not manipulated. © 2026 The Author(s), Management Science; used under CC BY 4.0.",
       "authorship": "lead",
@@ -3788,8 +3874,8 @@
       "quote": "We have thus made a problem for ourselves by confusing the intelligible with the fixed.",
       "context": "Words and categories help us handle a changing world. Watts argues that trouble begins when their apparent stability becomes a requirement we impose on experience itself. In this chapter, the desire for certainty makes movement seem unintelligible, even though living requires us to participate in it.",
       "work": "The Wisdom of Insecurity",
-      "citation": "Chapter III, “The Great Stream.” Later Vintage edition consulted.",
-      "url": "https://openlibrary.org/works/OL266158W",
+      "citation": "First published 1951. Chapter III, “The Great Stream”; Vintage edition.",
+      "url": "https://www.penguinrandomhouse.com/books/205321/the-wisdom-of-insecurity-by-alan-watts/9780307809865/",
       "note": "The page link refers to the later Vintage edition consulted, not first-edition pagination.",
       "short_background": "England · United States",
       "collection": "passages",
@@ -3812,9 +3898,52 @@
       "background_sources": [
         "https://cdn.alanwatts.org/biography"
       ],
-      "linkLabel": "About the book",
       "country": "United Kingdom / United States",
-      "background_url": "https://cdn.alanwatts.org/biography"
+      "background_url": "https://www.penguinrandomhouse.com/books/205321/the-wisdom-of-insecurity-by-alan-watts/9780307809865/"
+    },
+    {
+      "id": "vivekananda-well-frog",
+      "author": "Swami Vivekananda",
+      "date": "1893",
+      "country": "India",
+      "quote": "I am sitting in my own little well and thinking that the whole world is my little well.",
+      "context": "At Chicago’s 1893 Parliament of Religions, Vivekananda tells of a frog that measures the sea by hopping across its well. Unable to imagine anything larger, it calls the visiting sea-frog a liar and orders it out. In “Why We Disagree,” he turns the story toward Hindu, Christian, and Muslim insularity, including himself among those who mistake their own religious world for the whole.",
+      "work": "Why We Disagree",
+      "citation": "Address to the World’s Parliament of Religions, Chicago, September 15, 1893. Text published by Belur Math.",
+      "url": "https://belurmath.org/swami-vivekananda-speeches-at-the-parliament-of-religions-chicago-1893/",
+      "background_url": "https://belurmath.org/swami-vivekananda-speeches-at-the-parliament-of-religions-chicago-1893/",
+      "short_background": "India",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "nineteenth"
+        ],
+        "domain": [
+          "religion",
+          "philosophy"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://belurmath.org/swami-vivekananda/"
+      ],
+      "note": "The header dates this telling. The older well-frog motif is not assigned an ancient composition date. No transmission relationship with the Zhuangzi is claimed."
     }
+  ],
+  "featured": [
+    "zhuangzi-well-frog",
+    "mitchell-both-sides",
+    "sor-juana-everyone",
+    "emezi-nigerian-english",
+    "maathai-changing-perspectives",
+    "mori-uncanny-valley",
+    "smith-insider-research",
+    "leibniz",
+    "vivekananda-well-frog"
   ]
 }

@@ -61,7 +61,8 @@ html{scroll-padding-top:calc(var(--header-height) + 20px)}
 @media(max-width:850px){.music-toggle{left:16px;bottom:16px}.listening{left:16px;bottom:74px;width:360px;max-width:calc(100vw - 32px);max-height:calc(100dvh - var(--header-height) - 96px)}.hero h1{max-width:17ch}}
 @media print{.music-toggle,.listening{display:none!important}}
 .curator-credit{font-size:.75rem;line-height:1.75;color:var(--slate);margin:0 0 18px;max-width:65ch}.curator-credit a{text-decoration:none}.curator-credit a:hover{text-decoration:underline}
-.footer .tag-method{flex-basis:100%;margin-top:0;max-width:100%}.footer .tag-method p{max-width:90ch}.footer .tag-method summary{display:inline-block}
+.footer .tag-method,.footer .media-credits{flex:1 1 320px;margin-top:0;max-width:100%}.footer .source-note p{max-width:90ch}.footer .source-note summary{display:inline-block}.media-credits h3{font-size:inherit;font-weight:700;margin:18px 0 0}.media-credits p{overflow-wrap:anywhere}
+@media(max-width:450px){.footer .source-note{flex:none;width:100%}}
 .topbar{flex-direction:row;align-items:center;min-height:64px}.topbar .topnote{font-size:.8125rem;text-align:right}.collection>.collection-nav{position:sticky;top:var(--header-height);z-index:15;background:#fff;margin:0 0 18px;padding:8px 0 0;min-height:60px}.passage,#reading-top{scroll-margin-top:80px}
 .listening{max-width:calc(100% - 48px)}
 @media(max-width:850px){.topbar{gap:16px}.topbar .brand{font-size:.8125rem}.topbar .topnote{max-width:18ch;font-size:.75rem;line-height:1.55}.collection>.collection-nav{gap:12px}.collection>.collection-nav a{padding:10px 0;font-size:.8125rem;gap:6px}.listening{max-width:calc(100% - 32px)}}
@@ -82,5 +83,24 @@ html{scroll-padding-top:calc(var(--header-height) + 20px)}
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.topbar{background:rgba(34,34,59,.86);backdrop-filter:blur(16px) saturate(115%);-webkit-backdrop-filter:blur(16px) saturate(115%);border-bottom-color:rgba(255,255,255,.17)}.collection>.collection-nav{background:rgba(243,241,245,.80);backdrop-filter:blur(14px) saturate(110%);-webkit-backdrop-filter:blur(14px) saturate(110%);border-color:rgba(160,150,175,.32)}}
 @media(prefers-reduced-transparency:reduce){.topbar{background:var(--ink);backdrop-filter:none;-webkit-backdrop-filter:none}.collection>.collection-nav{background:#f3f1f5;backdrop-filter:none;-webkit-backdrop-filter:none}}
 
-/* Decorative visitors, staggered between entries without covering the reading. */
-.arlequin-interlude{height:calc(var(--figure-height) - 24px);position:relative;pointer-events:none;user-select:none;isolation:isolate;margin:8px 0 0}.arlequin-sprinkle{position:absolute;height:var(--figure-height);width:auto;max-width:160px;object-fit:contain;bottom:0;transform:rotate(var(--figure-turn));transform-origin:50% 90%;filter:drop-shadow(0 3px 2px #22223b12)}.arlequin-interlude.from-right .arlequin-sprinkle{right:var(--figure-inset)}.arlequin-interlude.from-left .arlequin-sprinkle{left:var(--figure-inset)}.arlequin-interlude.arrived .arlequin-sprinkle{animation:arlequin-arrives .7s ease-out both}@keyframes arlequin-arrives{from{opacity:0;transform:translateY(12px) rotate(0)}to{opacity:1;transform:translateY(0) rotate(var(--figure-turn))}}@media(prefers-reduced-motion:reduce){.arlequin-interlude.arrived .arlequin-sprinkle{animation:none}}@media print{.arlequin-interlude{display:none!important}}
+/* A full-width stage gives the Arlequins room without crossing the reading. */
+.arlequin-parade{--parade-height:min(520px,60svh);--parade-gap:clamp(42px,5vw,88px);--parade-duration:90s;border-bottom:1px solid var(--line);background:linear-gradient(#fff 55%,#f6f3f8);padding-top:6px;isolation:isolate}
+.parade-controls{max-width:1500px;margin:auto;padding:0 4vw;display:flex;justify-content:flex-end}.parade-controls button{border:0;background:transparent;min-height:44px;padding:8px 0;color:var(--slate);font-size:.75rem;text-decoration:underline;text-underline-offset:4px}
+.parade-viewport{width:100%;overflow:hidden;overscroll-behavior-x:contain}.parade-viewport:focus-visible{outline:2px solid var(--slate);outline-offset:-3px}
+.parade-track{display:flex;width:max-content;animation:arlequin-parade var(--parade-duration) linear infinite;will-change:transform;pointer-events:none;user-select:none}
+.parade-group{display:flex;flex:none;align-items:flex-end;gap:var(--parade-gap);min-height:calc(var(--parade-height) + 40px);padding:16px var(--parade-gap) 24px 0}
+.parade-figure{display:block;flex:none;width:auto;height:min(var(--figure-desktop),var(--parade-height),var(--resolution-cap));max-width:none;transform:rotate(var(--figure-turn));transform-origin:50% 95%;filter:drop-shadow(0 4px 3px #22223b15)}
+.arlequin-parade.is-paused .parade-track{animation-play-state:paused}.arlequin-parade.is-still .parade-viewport{overflow-x:auto;scrollbar-width:thin}.arlequin-parade.is-still .parade-track{animation:none;transform:none;will-change:auto}.arlequin-parade.is-still .parade-copy{display:none}
+@keyframes arlequin-parade{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:850px){.arlequin-parade{--parade-height:min(300px,48svh);--parade-gap:36px}.parade-controls{padding:0 6vw}.parade-figure{height:min(var(--figure-mobile),var(--parade-height),var(--resolution-cap))}}
+@media print{.arlequin-parade{display:none!important}}
+
+/* Author cutouts sit with their own entry; credits live in the footer. */
+.author-portrait{float:right;width:clamp(120px,29%,190px);height:215px;object-fit:contain;object-position:center bottom;margin:0 0 18px 26px;transform:rotate(var(--portrait-turn));transform-origin:50% 85%;filter:drop-shadow(3px 5px 2px #22223b18)}
+.passage:has(.author-portrait) .context{clear:both}
+.passage::after{content:'';display:block;clear:both}
+.collection>.collection-nav a[hidden]{display:none}
+body[data-collection=featured] .collection-intro{max-width:60ch}
+@media(max-width:850px){.author-portrait{width:26%;min-width:110px;max-width:165px;height:190px;margin-left:20px}}
+@media(max-width:450px){.author-portrait{width:92px;min-width:0;height:140px;margin:0 0 14px 14px}.passage:has(.author-portrait) .card-head{min-height:140px}.passage:has(.author-portrait) .quote{clear:both;margin-top:18px}.collection>.collection-nav a{padding-left:7px;padding-right:7px;gap:5px}}
+@media print{.author-portrait{width:110px;height:140px;filter:none;transform:none}}
