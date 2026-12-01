@@ -1,7 +1,4 @@
 'use strict';
-const kind = document.body.dataset.collection;
-const itemName = kind === 'research' ? 'study' : 'passage';
-const plural = kind === 'research' ? 'studies' : 'passages';
 const byId = id => document.getElementById(id);
 const node = (tag, text, className) => {
   const element = document.createElement(tag);
@@ -29,10 +26,12 @@ async function readJSON(path) {
   if (!response.ok) throw new Error(`Could not load ${path}`);
   return response.json();
 }
+const musicData = readJSON('music.json');
 async function start() {
-  const {facets, cards: allCards} = await readJSON('content.json');
+  const [{facets, cards: allCards}, recordings] = await Promise.all([readJSON('content.json'), musicData.catch(() => [])]);
+  let kind, itemName, plural;
+  let cards = [];
   const indexed = new Map(allCards.map(card => [card.id, card]));
-  const cards = allCards.filter(card => card.collection === kind);
   const selected = Object.fromEntries(facets.map(f => [f.id, new Set()]));
   const rendered = new Map();
   const inputs = [];
@@ -128,6 +127,7 @@ async function start() {
     byId('all').setAttribute('aria-pressed', String(Object.values(selected).every(v => !v.size)));
     for (const {heading, members} of groups) heading.hidden = !members.some(c => visible.has(c.id));
   }
+  function renderFacets() {
   for (const f of facets) {
     const detail = node('details', undefined, 'facet');
     detail.append(node('summary', f.label));
@@ -142,6 +142,7 @@ async function start() {
       inputs.push({input, number, label, facet:f.id, term});
     }
     detail.append(options); byId('facets').append(detail);
+  }
   }
   function render(c, featured) {
     const article = node('article', undefined, `passage${featured ? ' featured' : ''}`);
@@ -172,9 +173,28 @@ async function start() {
     if (c.background_url) {
       const background = node('p'); background.append(link('Explore further', c.background_url)); source.append(background);
     }
+    const recording = recordings.find(t => t.id === c.track);
+    if (recording) {
+      const credit = node('p', `${recording.credit} `);
+      credit.append(link('Recording', recording.url));
+      if (recording.license) credit.append(document.createTextNode(' · '), link(recording.license, recording.license_url));
+      source.append(credit);
+    }
     article.append(source);
     rendered.set(c.id, article); return article;
   }
+  function renderCollection(nextKind) {
+    kind = nextKind;
+    itemName = kind === 'research' ? 'study' : 'passage';
+    plural = kind === 'research' ? 'studies' : 'passages';
+    cards = allCards.filter(card => card.collection === kind);
+    rendered.clear(); inputs.length = 0; groups.length = 0;
+    byId('cards').replaceChildren(); byId('facets').replaceChildren();
+    renderFacets();
+    document.body.dataset.collection = kind;
+    document.title = `${kind === 'research' ? 'AI & related studies · ' : ''}The Familiarity Paradox · Lindsey DeWitt Prat`;
+    document.querySelector('#collection > h2').textContent = kind === 'research' ? 'AI & related studies' : 'The passages';
+    document.querySelector('.skip').textContent = kind === 'research' ? 'Skip to studies' : 'Skip to passages';
   if (kind === 'research') cards.sort((a,b) => Number(b.research_kind === 'ai') - Number(a.research_kind === 'ai'));
   const subsets = kind === 'research' ? [['AI studies', cards.filter(c => c.research_kind === 'ai')], ['Related research', cards.filter(c => c.research_kind !== 'ai')]] : [[null,cards]];
   for (const [title,members] of subsets) {
@@ -184,6 +204,7 @@ async function start() {
   for (const a of document.querySelectorAll('[data-collection-link]')) {
     a.querySelector('span').textContent = allCards.filter(c => c.collection === a.dataset.collectionLink).length;
     if (a.dataset.collectionLink === kind) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
   }
   byId('all').firstChild.textContent = kind === 'research' ? 'All studies ' : 'All passages ';
   byId('all-count').textContent = cards.length;
@@ -191,6 +212,10 @@ async function start() {
   if (kind === 'research') {
     byId('collection-intro').textContent = 'AI studies and related research on repetition, recognition, and judgment.';
     byId('collection').setAttribute('aria-label','AI and related studies');
+  } else {
+    byId('collection-intro').textContent = 'Browse by curiosity, follow a connection, or let a song take you somewhere.';
+    byId('collection').setAttribute('aria-label','Passages');
+  }
   }
   byId('all').addEventListener('click', clear);
   byId('reset').addEventListener('click', clear);
@@ -202,11 +227,19 @@ async function start() {
     const anchor = event.target.closest('a');
     if (!anchor || anchor.target === '_blank') return;
     const url = new URL(anchor.href, location.href);
+    const base = new URL('./', location.href).pathname;
+    const collectionPath = [base, `${base}index.html`, `${base}research.html`].includes(url.pathname);
+    if (url.origin !== location.origin || !collectionPath) return;
     const c = indexed.get(url.hash.slice(1));
-    if (url.origin === location.origin && c?.collection === kind) {
+    if (c) {
       event.preventDefault();
-      if (anchor.closest('#listening') && matchMedia('(max-width:850px)').matches) toggleMusic(false);
-      showEntry(c);
+      if (c.collection === kind) showEntry(c);
+      else { history.pushState(null, '', passageURL(c)); followHash(); }
+    } else if (anchor.matches('[data-collection-link], .topnote')) {
+      event.preventDefault();
+      history.pushState(null, '', url); followHash();
+      if (anchor.matches('.topnote')) window.scrollTo({top:0, behavior:motion()});
+      else readingTop();
     }
   });
   function surprise() {
@@ -219,6 +252,9 @@ async function start() {
   byId('surprise').addEventListener('click', surprise);
   byId('arlequin-egg').addEventListener('click', surprise);
   function followHash() {
+    const target = indexed.get(location.hash.slice(1));
+    const nextKind = target?.collection || (location.pathname.endsWith('/research.html') ? 'research' : 'passages');
+    if (nextKind !== kind) renderCollection(nextKind);
     const params = new URL(location.href).searchParams;
     for (const f of facets) selected[f.id] = new Set((params.get(f.id) || '').split(',').filter(term => term in f.terms));
     const page = Number(params.get('page'));
@@ -226,7 +262,6 @@ async function start() {
     apply();
     const c = indexed.get(location.hash.slice(1));
     if (!c) return;
-    if (c.collection !== kind) { location.replace(passageURL(c)); return; }
     requestAnimationFrame(() => showEntry(c, false));
   }
   window.addEventListener('hashchange', followHash);
@@ -237,57 +272,64 @@ let tracks = [];
 let loadedTrack = null;
 function stopPlayer() {
   byId('player').querySelector('audio')?.pause();
-  byId('player').replaceChildren(); loadedTrack = null; byId('load-player').hidden = false;
-  byId('stop-music').hidden = true;
+  byId('player').replaceChildren(); loadedTrack = null;
+  byId('player').hidden = true; byId('play-track').hidden = false;
 }
 function describeTrack() {
   const t = tracks.find(t => t.id === byId('track').value); if (!t) return;
-  stopPlayer(); byId('track-credit').textContent = t.credit;
   byId('track-context').textContent = t.context;
-  byId('track-entry').textContent = t.id === 'terrapin' ? 'Read the Terrapin Station entry →' : 'Read the connected entry →';
+  byId('track-image').src = `https://i.ytimg.com/vi/${encodeURIComponent(t.video)}/hqdefault.jpg`;
+  byId('play-track').setAttribute('aria-label', `Play ${t.title}`);
   byId('track-entry').href = `./#${t.passage}`;
-  const links = byId('track-links'); links.replaceChildren();
-  links.append(link(t.type === 'youtube' ? 'Listen on YouTube' : 'Recording & credit', t.type === 'youtube' ? `https://www.youtube.com/watch?v=${t.video}` : t.url));
-  if (t.license) links.append(link(t.license, t.license_url));
+  byId('track-entry').textContent = 'Read the entry';
+  byId('track-entry').setAttribute('aria-label', `Read the entry for ${t.title}`);
+  const video = byId('track-video');
+  video.hidden = t.type !== 'youtube';
+  video.href = t.type === 'youtube' ? `https://www.youtube.com/watch?v=${t.video}` : t.url;
 }
-function loadPlayer() {
+function loadPlayer(autoplay = false) {
   const t = tracks.find(t => t.id === byId('track').value); if (!t || loadedTrack === t.id) return;
   stopPlayer();
   if (t.type === 'audio') {
-    const audio = node('audio'); audio.controls = true; audio.preload = 'none'; audio.src = t.src;
+    const audio = node('audio'); audio.controls = true; audio.preload = 'metadata'; audio.src = t.src;
     audio.setAttribute('aria-label', `${t.title} — ${t.artist}`); byId('player').append(audio);
+    if (autoplay) audio.play().catch(() => {});
   } else {
     const iframe = node('iframe'); iframe.title = `${t.title} — ${t.artist}`;
-    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(t.video)}?rel=0`;
-    iframe.allow = 'encrypted-media; picture-in-picture; fullscreen'; iframe.referrerPolicy = 'strict-origin-when-cross-origin'; iframe.allowFullscreen = true;
+    iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(t.video)}?rel=0${autoplay ? '&autoplay=1' : ''}`;
+    iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; iframe.referrerPolicy = 'strict-origin-when-cross-origin'; iframe.allowFullscreen = true;
     byId('player').append(iframe);
   }
-  loadedTrack = t.id; byId('load-player').hidden = true; byId('stop-music').hidden = false;
+  loadedTrack = t.id;
+  byId('play-track').hidden = true; byId('player').hidden = false;
 }
 function openTrack(id) {
   if (!tracks.some(t => t.id === id)) return;
-  toggleMusic(true); byId('track').value = id; describeTrack(); loadPlayer();
-  byId('track').focus({preventScroll:true});
+  byId('track').value = id; describeTrack();
+  loadPlayer(true); toggleMusic(true);
 }
 function toggleMusic(open) {
   byId('listening').hidden = !open;
   byId('music-toggle').setAttribute('aria-expanded', String(open));
-  byId('music-toggle').textContent = open ? '♫ Minimize' : (loadedTrack ? '♫ Player' : '♫ Listen');
+  byId('music-toggle').textContent = open ? '♫ Minimize' : (loadedTrack ? '♫ Music' : '♫ Listen');
   if (!open) byId('music-toggle').focus({preventScroll:true});
 }
 async function startMusic() {
-  tracks = await readJSON('music.json'); byId('track').replaceChildren();
-  for (const t of tracks) { const option = node('option', `${t.artist} · ${t.title}`); option.value = t.id; byId('track').append(option); }
+  tracks = await musicData; byId('track').replaceChildren();
+  for (const t of tracks) { const option = node('option', `${t.title} · ${t.artist}`); option.value = t.id; byId('track').append(option); }
   describeTrack();
-  byId('track').addEventListener('change', describeTrack);
-  byId('load-player').addEventListener('click', loadPlayer);
+  byId('track').addEventListener('change', () => {
+    const hadPlayer = loadedTrack !== null;
+    stopPlayer(); describeTrack();
+    if (hadPlayer) loadPlayer(true);
+  });
+  byId('play-track').addEventListener('click', () => loadPlayer(true));
 }
 byId('music-toggle').addEventListener('click', () => toggleMusic(byId('listening').hidden));
-byId('close-music').addEventListener('click', () => toggleMusic(false));
 byId('stop-music').addEventListener('click', () => { stopPlayer(); toggleMusic(false); });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && !byId('listening').hidden) toggleMusic(false); });
 start().catch(error => { console.error(error); byId('count').textContent = 'The collection could not load. Please refresh the page.'; });
-startMusic().catch(error => { console.error(error); byId('track-credit').textContent = 'Recordings could not load. Please refresh the page.'; byId('load-player').hidden = true; });
+startMusic().catch(error => { console.error(error); byId('track-context').textContent = 'Recordings could not load. Please refresh the page.'; });
 const topbar = document.querySelector('.topbar');
 new ResizeObserver(() => document.documentElement.style.setProperty('--header-height', `${topbar.getBoundingClientRect().height}px`)).observe(topbar);
 function updateBackToTop() { byId('back-to-top').hidden = window.scrollY < 400; }

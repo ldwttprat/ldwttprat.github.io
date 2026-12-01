@@ -7,8 +7,8 @@
   <meta name="description" content="A curated collection by Lindsey DeWitt Prat. Writers, artists, and thinkers on what the familiar helps us see—and what it can hide.">
   <meta name="theme-color" content="#22223b">
   <link rel="preload" href="assets/ibm-plex-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261130-final8">
-  <script src="app.js?v=20261130-final8" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261201-music4">
+  <script src="app.js?v=20261201-music4" defer></script>
 </head>
 <body id="page-top" data-collection="passages">
   <a class="skip" href="#collection">Skip to passages</a>
@@ -75,17 +75,13 @@
         </details>
   </footer>
       <section class="listening" id="listening" aria-labelledby="music-heading" hidden>
-        <div class="music-heading"><h2 id="music-heading">Listen while you wander</h2><button id="close-music" class="close-music" type="button" aria-label="Minimize music player">−</button></div>
-        <p class="small listening-intro">Songs about recognition, surprise, and seeing things anew.</p>
+        <div class="music-heading"><h2 id="music-heading">Listen while you wander</h2><div class="music-window-controls"><button id="stop-music" class="close-music" type="button" aria-label="Stop and close music" title="Stop and close">×</button></div></div>
         <label class="screen-reader" for="track">Choose a recording</label>
         <select id="track"><option>Loading recordings…</option></select>
+        <button id="play-track" class="music-cover" type="button" aria-label="Play recording"><img id="track-image" alt="" width="480" height="360"><span aria-hidden="true">▶</span></button>
+        <div id="player" hidden></div>
         <p id="track-context" class="small"></p>
-        <a id="track-entry" class="track-entry" href="#hunter-terrapin-storytelling">Read the Terrapin Station entry →</a>
-        <p id="track-credit" class="small"></p>
-        <button id="load-player" class="player-button" type="button">Open player</button>
-        <div id="player"></div>
-        <button id="stop-music" class="quiet-button" type="button" hidden>Stop &amp; close</button>
-        <div id="track-links" class="small"></div>
+        <div class="music-links"><a id="track-entry" href="#hunter-terrapin-storytelling">Read the entry</a><a id="track-video" href="https://www.youtube.com/watch?v=9SDpSpntZHY" target="_blank" rel="noopener noreferrer">Video</a></div>
       </section>
   <button id="music-toggle" class="music-toggle" type="button" aria-expanded="false" aria-controls="listening">♫ Listen</button>
   <a id="back-to-top" class="back-to-top" href="#page-top" hidden>↑ Back to top</a>
