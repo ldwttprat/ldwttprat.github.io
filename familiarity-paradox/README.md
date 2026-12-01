@@ -14,7 +14,7 @@ Open [content.json in the GitHub editor](https://github.com/ldwttprat/ldwttprat.
 - `quote` is the exact short excerpt; `context` is the curator’s commentary. Keep bibliographical qualifications in `citation` and `note`.
 - `tags` holds `era`, `domain`, `geography`, and `gender`. Use the vocabulary at the top of the file. Empty arrays are allowed for collective authorship or unconfirmed identities; no unknown category appears on the page.
 - `background_sources` supplies the evidence for author metadata. Geography records a documented connection, not a claim to represent a region. Study cards identify the lead author.
-- `background_url` selects one reputable author or background link for further exploration. The Sources disclosure shows only the citation and this link; `note` and the complete `background_sources` list are retained as reference data. Comparative cross-links are removed.
+- `background_url` selects one reputable author or background link for further exploration. The Sources disclosure shows only the citation and this link. Study citations contain publication details, without excerpt locations, extraction notes, or verification logs; `note` and the complete `background_sources` list are retained as reference data. Comparative cross-links are removed.
 - `track` links a card to a recording ID in `music.json`.
 
 Keep a research record for new selections and read the relevant source body before composing commentary. Lyrics use very short excerpts, with links to the complete work. The displayed collection is separate from the private candidate pool and reading notes.
