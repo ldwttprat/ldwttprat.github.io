@@ -294,12 +294,41 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
   .passage .study-source-link .author-portrait { width:100%; max-width:100%; margin:0 }
 }
 
-/* Give the broad musician cutouts the same visual weight as tall portraits. */
+/* Individual corrections for wide cutouts; the standard portrait layout is unchanged. */
+#byrne-familiar-surprise .author-portrait { aspect-ratio:1537 / 1023 }
+#garcia-improvisation .author-portrait { aspect-ratio:1337 / 1176 }
+#sangare-familiar-rhythm .author-portrait { aspect-ratio:1537 / 1023 }
+#tagore-known-stranger .author-portrait { aspect-ratio:1536 / 1024 }
+#wallace-mediated-familiarity .author-portrait { aspect-ratio:1404 / 1120 }
+#serres .author-portrait { aspect-ratio:1448 / 1086 }
+#diaz-first-water .author-portrait { aspect-ratio:1426 / 1103 }
+#mernissi-size-six .author-portrait { aspect-ratio:1355 / 1160 }
+#silko-deceptive-moonlight .author-portrait { aspect-ratio:1357 / 1159 }
+#chomei-same-city .author-portrait { aspect-ratio:1400 / 1123 }
+#glissant-opacity .author-portrait { aspect-ratio:1668 / 943 }
+
 #byrne-familiar-surprise .author-portrait,
-#garcia-improvisation .author-portrait { float:none; display:block; width:min(100%,560px,var(--portrait-max-width,560px)); max-width:100%; height:min(400px,var(--portrait-max-height,400px)); margin:0 auto 28px }
+#garcia-improvisation .author-portrait { float:right; width:min(54%,440px,var(--portrait-max-width,440px)); max-width:100%; height:auto; max-height:min(400px,var(--portrait-max-height,400px)); object-position:center top; margin:0 0 24px 24px }
+#sangare-familiar-rhythm .author-portrait,
+#tagore-known-stranger .author-portrait,
+#wallace-mediated-familiarity .author-portrait,
+#serres .author-portrait,
+#diaz-first-water .author-portrait,
+#mernissi-size-six .author-portrait,
+#silko-deceptive-moonlight .author-portrait,
+#chomei-same-city .author-portrait { width:min(48%,380px,var(--portrait-max-width,380px)); height:auto; max-height:min(400px,var(--portrait-max-height,400px)); object-position:center top }
+#glissant-opacity .author-portrait { height:auto; object-position:center top }
 .intro { padding-left:18px; padding-right:18px }
 @media (max-width:520px) {
   #byrne-familiar-surprise .author-portrait,
-  #garcia-improvisation .author-portrait { height:auto; max-height:min(300px,var(--portrait-max-height,300px)); margin-bottom:24px }
+  #garcia-improvisation .author-portrait,
+  #sangare-familiar-rhythm .author-portrait,
+  #tagore-known-stranger .author-portrait,
+  #wallace-mediated-familiarity .author-portrait,
+  #serres .author-portrait,
+  #diaz-first-water .author-portrait,
+  #mernissi-size-six .author-portrait,
+  #silko-deceptive-moonlight .author-portrait,
+  #chomei-same-city .author-portrait { float:none; width:min(100%,var(--portrait-max-width,560px)); max-width:100%; height:auto; max-height:min(300px,var(--portrait-max-height,300px)); margin:0 auto 24px }
   .intro { padding-left:16px; padding-right:16px }
 }
