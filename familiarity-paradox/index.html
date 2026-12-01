@@ -7,11 +7,14 @@
   <meta name="description" content="A curated collection by Lindsey DeWitt Prat. Writers, artists, and thinkers on what the familiar helps us see—and what it can hide.">
   <meta name="theme-color" content="#22223b">
   <link rel="preload" href="assets/ibm-plex-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261201-parade1">
-  <script src="app.js?v=20261201-parade1" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261201-all-images1">
+  <script src="app.js?v=20261201-all-images1" defer></script>
 </head>
 <body id="page-top" data-collection="passages">
   <a class="skip" href="#collection">Skip to passages</a>
+  <div class="arlequin-parade" id="arlequin-parade" aria-hidden="true" hidden>
+    <div class="parade-viewport" id="parade-viewport"><div class="parade-track" id="parade-track"></div></div>
+  </div>
   <header class="topbar">
     <div class="site-identity">
       <a class="brand" href="/">Lindsey DeWitt Prat</a>
@@ -31,10 +34,6 @@
         <a href="./#fatouville" aria-label="Read the Arlequin entry"><img src="assets/arlequin-huquier-gillot.jpg" width="2864" height="2467" alt="An engraving of masked Arlequin on a donkey cart, dressed as an ambassador from the Moon, with other characters gathered around him." fetchpriority="high"></a>
         <figcaption><a href="./#fatouville">Arlequin’s Moon. “It’s just like here.”</a><span>Gabriel Huquier after Claude Gillot · BnF · Public domain</span></figcaption>
       </figure>
-    </section>
-    <section class="arlequin-parade" id="arlequin-parade" aria-label="Arlequin parade" hidden>
-      <div class="parade-controls"><button id="parade-toggle" type="button" aria-controls="parade-viewport">Pause parade</button></div>
-      <div class="parade-viewport" id="parade-viewport"><div class="parade-track" id="parade-track" aria-hidden="true"></div></div>
     </section>
     <div class="layout">
     <aside id="browse" class="intro" aria-labelledby="browse-title">
@@ -90,6 +89,7 @@
         <div class="music-links"><a id="track-entry" href="#hunter-terrapin-storytelling">Read the entry</a></div>
       </section>
   <button id="music-toggle" class="music-toggle" type="button" aria-expanded="false" aria-controls="listening">♫ Listen</button>
+  <button id="parade-toggle" class="parade-toggle" type="button" aria-controls="arlequin-parade" hidden>Pause Arlequins</button>
   <a id="back-to-top" class="back-to-top" href="#page-top" hidden>↑ Back to top</a>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>

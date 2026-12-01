@@ -83,7 +83,19 @@
       ],
       "track": "arlequins",
       "country": "France",
-      "background_url": "https://www.larousse.fr/encyclopedie/litterature/Anne_Mauduit_de_Fatouville/173252"
+      "background_url": "https://www.larousse.fr/encyclopedie/litterature/Anne_Mauduit_de_Fatouville/173252",
+      "portrait": {
+        "src": "assets/entry-art/arlequin-play-figures.png",
+        "alt": "Figures from an engraving of Arlequin, empereur dans la lune.",
+        "credit": "Gabriel Huquier after Claude Gillot · Bibliothèque nationale de France",
+        "source_url": "https://lindseydewittprat.com/familiarity-paradox/assets/arlequin-huquier-gillot.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true,
+        "kind": "artwork",
+        "source_width": 1584,
+        "source_height": 993
+      }
     },
     {
       "id": "behn-just-as-tis-here",
@@ -200,7 +212,18 @@
       ],
       "linkLabel": "About the book",
       "country": "Ghana",
-      "background_url": "https://www.amaataaidoocentre.com/about.html"
+      "background_url": "https://www.amaataaidoocentre.com/about.html",
+      "portrait": {
+        "credit": "RUTV Journalism Rhodes University",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "src": "assets/portraits/ama-ata-aidoo.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ama_Ata_Aidoo_(2016).png",
+        "modified": true,
+        "alt": "Ama Ata Aidoo in a cutout from the credited photograph.",
+        "source_width": 273,
+        "source_height": 365
+      }
     },
     {
       "id": "kinney-reset-board",
@@ -232,7 +255,18 @@
         "https://wimpykid.com/about-the-author/"
       ],
       "country": "United States",
-      "background_url": "https://wimpykid.com/about-the-author/"
+      "background_url": "https://wimpykid.com/about-the-author/",
+      "portrait": {
+        "credit": "Politics and Prose Bookstore",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "src": "assets/portraits/jeff-kinney.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeff_Kinney_Book_Signing,_November_2011_(1)_(cropped).jpg",
+        "modified": true,
+        "alt": "Jeff Kinney in a cutout from the credited photograph.",
+        "source_width": 1440,
+        "source_height": 1844
+      }
     },
     {
       "id": "mitchell-both-sides",
@@ -393,7 +427,18 @@
         "https://www.amherst.edu/alumni/learn/amherstreads/pastfeatures/2011-features/thepaleking/bio"
       ],
       "country": "United States",
-      "background_url": "https://www.amherst.edu/alumni/learn/amherstreads/pastfeatures/2011-features/thepaleking/bio"
+      "background_url": "https://www.amherst.edu/alumni/learn/amherstreads/pastfeatures/2011-features/thepaleking/bio",
+      "portrait": {
+        "credit": "Steve Rhodes",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "src": "assets/portraits/david-foster-wallace.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Foster_Wallace_in_2006.jpg",
+        "modified": true,
+        "alt": "David Foster Wallace in a cutout from the credited photograph.",
+        "source_width": 1113,
+        "source_height": 888
+      }
     },
     {
       "id": "sarashina-life-from-stories",
@@ -427,7 +472,17 @@
       "translation": "“I would be just like the Shining Genji’s Yūgao or the Uji captain’s Ukifune” — translated by Sonja Arntzen and Itō Moriyuki",
       "linkLabel": "About the translation",
       "country": "Japan",
-      "background_url": "https://www.imuseum.jp/siryo_chosa_kenkyu/kenkyu/satoshi_narumi/3/465.html"
+      "background_url": "https://www.imuseum.jp/siryo_chosa_kenkyu/kenkyu/satoshi_narumi/3/465.html",
+      "portrait": {
+        "alt": "Opening material and genealogy in an 1830 manuscript of the Sarashina Diary, held by the University of Tokyo.",
+        "credit": "General Library, The University of Tokyo, JAPAN; さらしな日記, 1830 manuscript",
+        "source_url": "https://da.dl.itc.u-tokyo.ac.jp/portal/en/assets/7987b5c3-540d-5516-83e2-45028fb62896",
+        "license": "Public domain; University of Tokyo free reuse terms",
+        "license_url": "https://www.lib.u-tokyo.ac.jp/ja/library/general/reuse",
+        "src": "assets/entry-art/sarashina-life-from-stories.jpg",
+        "modified": false,
+        "kind": "artwork"
+      }
     },
     {
       "id": "sor-juana-everyone",
@@ -504,7 +559,18 @@
         "https://poets.org/poet/gertrude-stein"
       ],
       "country": "United States / France",
-      "background_url": "https://poets.org/poet/gertrude-stein"
+      "background_url": "https://poets.org/poet/gertrude-stein",
+      "portrait": {
+        "alt": "Gertrude Stein in a cutout from the credited photograph",
+        "credit": "Carl Van Vechten",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/gertrude-stein.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gertrude_Stein_1935-01-04.jpg",
+        "modified": true,
+        "source_width": 1500,
+        "source_height": 1875
+      }
     },
     {
       "id": "taketori-jeweled-branch",
@@ -536,7 +602,17 @@
       "translation": "“’Tis just such as you described, failing in no particular” — translated by F. Victor Dickins (1906)",
       "linkLabel": "Read the Japanese",
       "country": "Japan",
-      "background_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00010893/explanation/taketori"
+      "background_url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00010893/explanation/taketori",
+      "portrait": {
+        "alt": "Painted page from a late-17th-century Japanese edition of The Tale of the Bamboo Cutter, with figures in and around a house beneath gold clouds.",
+        "credit": "The Metropolitan Museum of Art, Rogers Fund, 1921; 21.174.1a–c",
+        "source_url": "https://www.metmuseum.org/art/collection/search/45361",
+        "license": "CC0 / Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "src": "assets/entry-art/taketori-jeweled-branch.jpg",
+        "modified": false,
+        "kind": "artwork"
+      }
     },
     {
       "id": "chomei-same-city",
@@ -571,7 +647,18 @@
       ],
       "linkLabel": "Read the Japanese",
       "country": "Japan",
-      "background_url": "https://www.aozora.gr.jp/index_pages/person196.html"
+      "background_url": "https://www.aozora.gr.jp/index_pages/person196.html",
+      "portrait": {
+        "alt": "Kamo no Chōmei depicted seated beside a stringed instrument in an ink drawing by Kikuchi Yōsai.",
+        "credit": "Kikuchi Yōsai",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kamo_no_Chomei.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/kamo-no-chomei.png",
+        "modified": true,
+        "source_width": 1335,
+        "source_height": 1071
+      }
     },
     {
       "id": "zeami-yesterdays-flower",
@@ -605,7 +692,19 @@
       ],
       "linkLabel": "Read the Japanese",
       "country": "Japan",
-      "background_url": "https://kyoten-nohken.ws.hosei.ac.jp/words-of-noh/zeami-densho/"
+      "background_url": "https://kyoten-nohken.ws.hosei.ac.jp/words-of-noh/zeami-densho/",
+      "portrait": {
+        "src": "assets/entry-art/ko-omote-noh-mask.png",
+        "alt": "An eighteenth-century Ko-omote Noh mask.",
+        "credit": "The Metropolitan Museum of Art, 1993.341.1",
+        "source_url": "https://www.metmuseum.org/art/collection/search/45501",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modified": true,
+        "kind": "artwork",
+        "source_width": 1121,
+        "source_height": 1403
+      }
     },
     {
       "id": "analects-warm-old-know-new",
@@ -636,7 +735,18 @@
       ],
       "translation": "“A person who can bring new warmth to the old while understanding the new is worthy to take as a teacher.” — translated by Robert Eno",
       "country": "China",
-      "background_url": "https://hdl.handle.net/2022/23420"
+      "background_url": "https://hdl.handle.net/2022/23420",
+      "portrait": {
+        "alt": "Confucius depicted in an ancient Western Han tomb fresco from Shandong.",
+        "credit": "Anonymous Chinese painter of the Western Han period",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/confucius.png",
+        "modified": true,
+        "source_width": 345,
+        "source_height": 322
+      }
     },
     {
       "id": "jiayu-orchid-room",
@@ -668,7 +778,17 @@
       ],
       "linkLabel": "Read the Chinese",
       "country": "China",
-      "background_url": "https://zh.wikisource.org/wiki/孔子家語"
+      "background_url": "https://zh.wikisource.org/wiki/孔子家語",
+      "portrait": {
+        "alt": "Orchid and rock, an ink scroll dated 1572 and attributed to Ma Shouzhen, with calligraphy above the plant.",
+        "credit": "Attributed to Ma Shouzhen, Orchid and rock, 1572. The Metropolitan Museum of Art, Edward Elliott Family Collection, Purchase, The Dillon Fund Gift, 1982; 1982.1.7",
+        "source_url": "https://www.metmuseum.org/art/collection/search/48932",
+        "license": "CC0 / Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "src": "assets/entry-art/jiayu-orchid-room.jpg",
+        "modified": false,
+        "kind": "artwork"
+      }
     },
     {
       "id": "zhuangzi-well-frog",
@@ -701,7 +821,19 @@
       ],
       "linkLabel": "Read the Chinese",
       "country": "China",
-      "background_url": "https://plato.stanford.edu/entries/zhuangzi/"
+      "background_url": "https://plato.stanford.edu/entries/zhuangzi/",
+      "portrait": {
+        "alt": "A posthumous depiction of Zhuangzi from the album 聖君賢臣全身像冊.",
+        "credit": "Unknown artist, 聖君賢臣全身像冊",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/zhuangzi.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zhuangzi.png",
+        "modified": true,
+        "kind": "posthumous-depiction",
+        "source_width": 960,
+        "source_height": 1290
+      }
     },
     {
       "id": "udana-elephant",
@@ -733,7 +865,17 @@
       ],
       "linkLabel": "Read the Pali and English",
       "country": "India",
-      "background_url": "https://suttacentral.net/ud"
+      "background_url": "https://suttacentral.net/ud",
+      "portrait": {
+        "alt": "A 19th-century Japanese ivory carving of blind men touching and climbing an elephant.",
+        "credit": "Blind Men and the Elephant, Japan, 19th century. The Metropolitan Museum of Art, Gift of Mrs. Russell Sage, 1910; 10.211.900",
+        "source_url": "https://www.metmuseum.org/art/collection/search/60194",
+        "license": "CC0 / Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "src": "assets/entry-art/udana-elephant.png",
+        "modified": true,
+        "kind": "artwork"
+      }
     },
     {
       "id": "sangare-familiar-rhythm",
@@ -767,7 +909,18 @@
       "translation": "“I base it on the rhythm because I don’t want to create something that people’s ears aren’t used to.” — translation for this collection",
       "track": "fadjamou",
       "country": "Mali",
-      "background_url": "https://www.worldcircuit.co.uk/artists/oumou-sangare/"
+      "background_url": "https://www.worldcircuit.co.uk/artists/oumou-sangare/",
+      "portrait": {
+        "credit": "Bryan Ledgard",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "src": "assets/portraits/oumou-sangare.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oumou_Sangar%C3%A9_(3785248191).jpg",
+        "modified": true,
+        "alt": "Oumou Sangaré in a cutout from the credited photograph.",
+        "source_width": 1920,
+        "source_height": 1277
+      }
     },
     {
       "id": "dylan-learning-vernacular",
@@ -801,7 +954,18 @@
         "https://www.pulitzer.org/winners/bob-dylan"
       ],
       "country": "United States",
-      "background_url": "https://www.nobelprize.org/uploads/2018/06/bio-bibl-40.pdf"
+      "background_url": "https://www.nobelprize.org/uploads/2018/06/bio-bibl-40.pdf",
+      "portrait": {
+        "credit": "Raph_PH",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "src": "assets/portraits/bob-dylan.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped).jpg",
+        "modified": true,
+        "alt": "Bob Dylan in a cutout from the credited photograph.",
+        "source_width": 1620,
+        "source_height": 2165
+      }
     },
     {
       "id": "fagunwa-wrong-tree",
@@ -834,7 +998,17 @@
       ],
       "linkLabel": "About the book",
       "country": "Nigeria",
-      "background_url": "https://www.psh.ibi.uw.edu.pl/myth-survey/item/777"
+      "background_url": "https://www.psh.ibi.uw.edu.pl/myth-survey/item/777",
+      "portrait": {
+        "alt": "The City Lights cover of D. O. Fagunwa's Forest of a Thousand Daemons, translated by Wole Soyinka, with an illustration by Bruce Onobrakpeya.",
+        "credit": "Forest of a Thousand Daemons, City Lights Books; illustrated by Bruce Onobrakpeya. Publisher cover",
+        "source_url": "https://citylights.com/city-lights-published/forest-of-a-thousand-daemons-tr-soyinka/",
+        "license": "Copyrighted publisher cover; no open license located",
+        "license_url": "https://citylights.com/city-lights-published/forest-of-a-thousand-daemons-tr-soyinka/",
+        "src": "assets/entry-art/fagunwa-wrong-tree.jpg",
+        "modified": false,
+        "kind": "book-cover"
+      }
     },
     {
       "id": "mistral-perpetual-newcomer",
@@ -910,7 +1084,18 @@
         "https://www.neh.gov/about/awards/jefferson-lecture/tom-wolfe-biography"
       ],
       "country": "United States",
-      "background_url": "https://www.neh.gov/about/awards/jefferson-lecture/tom-wolfe-biography"
+      "background_url": "https://www.neh.gov/about/awards/jefferson-lecture/tom-wolfe-biography",
+      "portrait": {
+        "credit": "MoSchle",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "src": "assets/portraits/tom-wolfe.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TomWolfe02_(cropped).jpg",
+        "modified": true,
+        "alt": "Tom Wolfe in a cutout from the credited photograph.",
+        "source_width": 1198,
+        "source_height": 1414
+      }
     },
     {
       "id": "hunter-terrapin-storytelling",
@@ -944,7 +1129,18 @@
       ],
       "track": "terrapin",
       "country": "United States",
-      "background_url": "https://www.dead.net/band/robert-hunter"
+      "background_url": "https://www.dead.net/band/robert-hunter",
+      "portrait": {
+        "credit": "briangatens",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "src": "assets/portraits/robert-hunter-lyricist.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robert_Hunter_Town_Hall_2013-10-10.jpg",
+        "modified": true,
+        "alt": "Robert Hunter (lyricist) in a cutout from the credited photograph.",
+        "source_width": 1704,
+        "source_height": 2272
+      }
     },
     {
       "id": "garcia-improvisation",
@@ -1020,7 +1216,18 @@
       ],
       "track": "parra",
       "country": "Chile",
-      "background_url": "https://www.cclm.cl/exposicion/violeta-canto-al-alma/"
+      "background_url": "https://www.cclm.cl/exposicion/violeta-canto-al-alma/",
+      "portrait": {
+        "credit": "Revista Argentina \"Panorama\"",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/violeta-parra.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Parra01f.PNG",
+        "modified": true,
+        "alt": "Violeta Parra in a cutout from the credited photograph.",
+        "source_width": 290,
+        "source_height": 374
+      }
     },
     {
       "id": "rumi-elephant-dark",
@@ -1054,7 +1261,17 @@
       ],
       "translation": "He said, “This being is like a drain pipe.” — translated by Ibrahim Gamard",
       "country": "Türkiye",
-      "background_url": "https://www.loc.gov/exhibits/thousand-years-of-the-persian-book/classical-persian-poetry.html"
+      "background_url": "https://www.loc.gov/exhibits/thousand-years-of-the-persian-book/classical-persian-poetry.html",
+      "portrait": {
+        "alt": "A 1663 manuscript illustration of townspeople touching an elephant under a dark, starry sky, above lines of Rumi's Mathnawi.",
+        "credit": "Townspeople Examine an Elephant in the Dark, 1663. Walters Art Museum, manuscript W.626, fol. 117b",
+        "source_url": "https://art.thewalters.org/detail/83750",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/rumi-elephant-dark.jpg",
+        "modified": false,
+        "kind": "artwork"
+      }
     },
     {
       "id": "yanshou-wonhyo-water",
@@ -1088,7 +1305,19 @@
       ],
       "linkLabel": "Read the Chinese",
       "country": "China",
-      "background_url": "https://plato.stanford.edu/entries/korean-buddhism/"
+      "background_url": "https://plato.stanford.edu/entries/korean-buddhism/",
+      "portrait": {
+        "src": "assets/entry-art/yanshou-zongjing-lu.jpg",
+        "alt": "An open printed volume of Zongjing lu, fascicle 11, from the National Archives of Japan; a related page, not the quoted Wŏnhyo passage.",
+        "credit": "National Archives of Japan, NAJDA-310-0055 · Zongjing lu, fascicles 11–15, scan page 3",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NAJDA-310-0055_宗鏡録_巻11-15.pdf",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 1920,
+        "source_height": 1373
+      }
     },
     {
       "id": "tuwhare-hotere",
@@ -1121,7 +1350,19 @@
       ],
       "translation": "“Inā rā, me tino wānanga e tōhoa, e mara” — Māori translation by Patu Hohepa",
       "country": "New Zealand",
-      "background_url": "https://teara.govt.nz/en/biographies/6t1/tuwhare-hone"
+      "background_url": "https://teara.govt.nz/en/biographies/6t1/tuwhare-hone",
+      "portrait": {
+        "src": "assets/entry-art/tuwhare-small-holes.jpg",
+        "alt": "Cover of Hone Tuwhare’s Small Holes in the Silence: Collected Works, with a photograph of the poet in profile.",
+        "credit": "Hone Tuwhare, Small Holes in the Silence · Penguin Random House New Zealand",
+        "source_url": "https://www.penguin.com.au/books/small-holes-in-the-silence-9780143770237",
+        "license": "Book-cover preview; copyright retained by the rights holders",
+        "license_url": "https://www.penguin.com.au/books/small-holes-in-the-silence-9780143770237",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 400,
+        "source_height": 612
+      }
     },
     {
       "id": "emezi-nigerian-english",
@@ -1196,7 +1437,18 @@
         "https://www.kidjo.com/biography"
       ],
       "country": "Benin / France / United States",
-      "background_url": "https://www.kidjo.com/biography"
+      "background_url": "https://www.kidjo.com/biography",
+      "portrait": {
+        "credit": "Shawn Miller / Library of Congress",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "src": "assets/portraits/angelique-kidjo.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_Kidjo_Gershwin_2023.jpg",
+        "modified": true,
+        "alt": "Angélique Kidjo in a cutout from the credited photograph.",
+        "source_width": 1920,
+        "source_height": 2655
+      }
     },
     {
       "id": "parton-glam-expectations",
@@ -1229,7 +1481,18 @@
       ],
       "linkLabel": "Read the transcript",
       "country": "United States",
-      "background_url": "https://www.paramountpressexpress.com/cbs-news-and-stations/releases/?view=21440"
+      "background_url": "https://www.paramountpressexpress.com/cbs-news-and-stations/releases/?view=21440",
+      "portrait": {
+        "credit": "David Gahr",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/dolly-parton.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton_(higher_quality_scan)_(cropped).jpg",
+        "modified": false,
+        "alt": "Dolly Parton in a cutout from the credited photograph.",
+        "source_width": 1920,
+        "source_height": 2467
+      }
     },
     {
       "id": "byrne-familiar-surprise",
@@ -1262,7 +1525,18 @@
         "https://www.pacegallery.com/artists/david-byrne/?locale=en"
       ],
       "country": "United Kingdom / United States",
-      "background_url": "https://www.pacegallery.com/artists/david-byrne/?locale=en"
+      "background_url": "https://www.pacegallery.com/artists/david-byrne/?locale=en",
+      "portrait": {
+        "alt": "David Byrne in a white suit, playing a red acoustic guitar at a microphone.",
+        "credit": "David Byrne performing, 24 April 2009. Photograph: livepict.com",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "modified": true,
+        "src": "assets/portraits/david-byrne.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:David_Byrne_2009.04.24_016.jpg",
+        "source_width": 1537,
+        "source_height": 1023
+      }
     },
     {
       "id": "tagore-known-stranger",
@@ -1338,7 +1612,18 @@
         "https://www.elbphilharmonie.de/en/mediatheque/elbphilharmonie-talk-with-max-richter/621"
       ],
       "country": "Germany / United Kingdom",
-      "background_url": "https://www.elbphilharmonie.de/en/mediatheque/elbphilharmonie-talk-with-max-richter/621"
+      "background_url": "https://www.elbphilharmonie.de/en/mediatheque/elbphilharmonie-talk-with-max-richter/621",
+      "portrait": {
+        "credit": "Harald Krichel",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "src": "assets/portraits/max-richter.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Max_Richter_at_the_2026_Berlin_International_Film_Festival-68476.jpg",
+        "modified": true,
+        "alt": "Max Richter in a cutout from the credited photograph.",
+        "source_width": 1920,
+        "source_height": 2560
+      }
     },
     {
       "id": "riaz-unwelcome-resemblance",
@@ -1371,7 +1656,18 @@
       ],
       "translation": "“Turned out you were just like us.” — translated by Shabana Mir",
       "country": "Pakistan / India",
-      "background_url": "https://www.rekhta.org/poets/fahmida-riaz/profile"
+      "background_url": "https://www.rekhta.org/poets/fahmida-riaz/profile",
+      "portrait": {
+        "credit": "Sabinmuze",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "src": "assets/portraits/fahmida-riaz.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fehmida_Riaz.jpg",
+        "modified": true,
+        "alt": "Fahmida Riaz in a cutout from the credited photograph.",
+        "source_width": 565,
+        "source_height": 1018
+      }
     },
     {
       "id": "dharker-right-word",
@@ -1406,7 +1702,18 @@
       ],
       "linkLabel": "Read the poem",
       "country": "Pakistan / United Kingdom / India",
-      "background_url": "https://www.bloodaxebooks.com/ecs/category/imtiaz-dharker"
+      "background_url": "https://www.bloodaxebooks.com/ecs/category/imtiaz-dharker",
+      "portrait": {
+        "credit": "Nigel Bewley",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "src": "assets/portraits/imtiaz-dharker.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Imtiaz_Dharker_at_the_British_Library_12_April_2011.jpg",
+        "modified": true,
+        "alt": "Imtiaz Dharker in a cutout from the credited photograph.",
+        "source_width": 1920,
+        "source_height": 2880
+      }
     },
     {
       "id": "lopatin-thriller",
@@ -1440,7 +1747,18 @@
         "https://www.umusicpub.com/uk/artists/oneohtrix-point-never"
       ],
       "country": "United States",
-      "background_url": "https://www.umusicpub.com/uk/artists/oneohtrix-point-never"
+      "background_url": "https://www.umusicpub.com/uk/artists/oneohtrix-point-never",
+      "portrait": {
+        "credit": "Timothy Saccenti / Warp Records",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "src": "assets/portraits/oneohtrix-point-never.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ONEOHTRIX_POINT_NEVER_(cropped).jpg",
+        "modified": true,
+        "alt": "Oneohtrix Point Never in a cutout from the credited photograph.",
+        "source_width": 1920,
+        "source_height": 2501
+      }
     },
     {
       "id": "wainaina-reader-familiarity",
@@ -1473,7 +1791,18 @@
         "https://literaturfestival.com/en/authors/binyavanga-wainaina/"
       ],
       "country": "Kenya",
-      "background_url": "https://literaturfestival.com/en/authors/binyavanga-wainaina/"
+      "background_url": "https://literaturfestival.com/en/authors/binyavanga-wainaina/",
+      "portrait": {
+        "credit": "Luigi Novi (Commons user Nightscream)",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "src": "assets/portraits/binyavanga-wainaina.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:9.13.09BinyavangaWainainaByLuigiNovi1.jpg",
+        "modified": true,
+        "alt": "Binyavanga Wainaina in a cutout from the credited photograph.",
+        "source_width": 1700,
+        "source_height": 1470
+      }
     },
     {
       "id": "longfellow-nearby-romance",
@@ -1505,7 +1834,18 @@
         "https://poets.org/poet/henry-wadsworth-longfellow"
       ],
       "country": "United States",
-      "background_url": "https://poets.org/poet/henry-wadsworth-longfellow"
+      "background_url": "https://poets.org/poet/henry-wadsworth-longfellow",
+      "portrait": {
+        "alt": "Henry Wadsworth Longfellow in a cutout from the credited photograph",
+        "credit": "Julia Margaret Cameron",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/henry-wadsworth-longfellow.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Henry_Wadsworth_Longfellow,_photographed_by_Julia_Margaret_Cameron_in_1868.jpg",
+        "modified": true,
+        "source_width": 1920,
+        "source_height": 2652
+      }
     },
     {
       "id": "suzuki-beginners-mind",
@@ -1539,7 +1879,18 @@
         "https://www.cuke.com/ZIRH/anecdotes/0-introduction.htm"
       ],
       "country": "Japan",
-      "background_url": "https://www.shunryusuzuki.com/detail1?ID=301"
+      "background_url": "https://www.shunryusuzuki.com/detail1?ID=301",
+      "portrait": {
+        "alt": "Shunryū Suzuki at Zen Mountain Center in 1969.",
+        "credit": "Tim Buckley, Lynn Good, or Robert Boni",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shunryu_Suzuki_at_Zen_Mountain_Center_(cropped).png",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/shunryu-suzuki.png",
+        "modified": true,
+        "source_width": 1562,
+        "source_height": 2082
+      }
     },
     {
       "id": "dewitt-prat-perception-of-purity",
@@ -1574,7 +1925,18 @@
       ],
       "linkLabel": "Read the article",
       "country": "United States / France",
-      "background_url": "https://lindseydewittprat.com/"
+      "background_url": "https://lindseydewittprat.com/",
+      "portrait": {
+        "src": "assets/portraits/lindsey-dewitt-prat-jan.png",
+        "alt": "Lindsey DeWitt Prat in an olive turtleneck and striped jacket, photographed in amber light.",
+        "credit": "Jan Opdekamp · Omote Sound",
+        "source_url": "https://www.janopdekamp.com/omote-sound",
+        "license": "Courtesy of Lindsey DeWitt Prat",
+        "license_url": "https://lindseydewittprat.com/media-kit/",
+        "modified": true,
+        "source_width": 1600,
+        "source_height": 2000
+      }
     },
     {
       "id": "james",
@@ -1607,7 +1969,18 @@
         "https://plato.stanford.edu/entries/james/"
       ],
       "country": "United States",
-      "background_url": "https://plato.stanford.edu/entries/james/"
+      "background_url": "https://plato.stanford.edu/entries/james/",
+      "portrait": {
+        "alt": "William James in a cutout from a 1903 portrait by Notman Studios.",
+        "credit": "Notman Studios (photographer)",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/william-james.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:William_James_b1842c.jpg",
+        "modified": true,
+        "source_width": 1410,
+        "source_height": 1880
+      }
     },
     {
       "id": "mahmood",
@@ -1644,7 +2017,19 @@
         "https://anthropology.berkeley.edu/news/obituary-dr-saba-mahmood-1962-2018"
       ],
       "country": "Pakistan / United States",
-      "background_url": "https://anthropology.berkeley.edu/news/obituary-dr-saba-mahmood-1962-2018"
+      "background_url": "https://anthropology.berkeley.edu/news/obituary-dr-saba-mahmood-1962-2018",
+      "portrait": {
+        "src": "assets/entry-art/mahmood-rehearsed-spontaneity.png",
+        "alt": "First page of Saba Mahmood’s Rehearsed Spontaneity and the Conventionality of Ritual: Disciplines of Ṣalāt.",
+        "credit": "Saba Mahmood · American Ethnologist 28(4), 2001, p. 827 · American Anthropological Association",
+        "source_url": "https://doi.org/10.1525/ae.2001.28.4.827",
+        "license": "First-page preview; © American Anthropological Association",
+        "license_url": "https://anthrosource.onlinelibrary.wiley.com/doi/10.1525/ae.2001.28.4.827",
+        "modified": false,
+        "kind": "work-preview",
+        "source_width": 981,
+        "source_height": 1600
+      }
     },
     {
       "id": "maathai-changing-perspectives",
@@ -1722,7 +2107,18 @@
       ],
       "translation": "“Seeing a likeness is pleasurable, because in contemplating it, people come to understand (manthanein) through inference, what each of its details are…” — translation quoted in Pierre Destrée, “Aristotle’s Aesthetics”",
       "country": "Greece",
-      "background_url": "https://plato.stanford.edu/entries/aristotle/"
+      "background_url": "https://plato.stanford.edu/entries/aristotle/",
+      "portrait": {
+        "alt": "A Roman marble bust of Aristotle after Lysippos, with an alabaster mantle.",
+        "credit": "Jastrow, 2006; Roman bust after Lysippos",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/aristotle.png",
+        "modified": true,
+        "source_width": 1700,
+        "source_height": 2275
+      }
     },
     {
       "id": "aesop-fox-lion",
@@ -1754,7 +2150,17 @@
       ],
       "linkLabel": "Read the Greek",
       "country": "Greece",
-      "background_url": "https://web.archive.org/web/2023/http://mythfolklore.net/aesopica/perry/10.htm"
+      "background_url": "https://web.archive.org/web/2023/http://mythfolklore.net/aesopica/perry/10.htm",
+      "portrait": {
+        "alt": "Harrison Weir's engraving of a fox standing calmly beside a lion, from The Fox and the Lion, circa 1867.",
+        "credit": "Harrison Weir, The Fox and the Lion, in Three Hundred Æsop's Fables, c. 1867, p. 135",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Page_135_illustration_to_Three_hundred_Aesop%27s_fables_(Townshend).png",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/aesop-fox-lion.png",
+        "modified": false,
+        "kind": "artwork"
+      }
     },
     {
       "id": "anzaldua-homecoming-alienation",
@@ -1788,7 +2194,18 @@
       ],
       "linkLabel": "About the book",
       "country": "United States",
-      "background_url": "https://gloriaeanzaldua.com/about/"
+      "background_url": "https://gloriaeanzaldua.com/about/",
+      "portrait": {
+        "credit": "K. Kendall",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "src": "assets/portraits/gloria-anzaldua.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gloria_Anzaldua.jpg",
+        "modified": true,
+        "alt": "Gloria Anzaldúa in a cutout from the credited photograph.",
+        "source_width": 960,
+        "source_height": 1280
+      }
     },
     {
       "id": "lorde-litany",
@@ -1863,7 +2280,18 @@
       ],
       "linkLabel": "About the book",
       "country": "United States",
-      "background_url": "https://jwa.org/blog/adriennerich"
+      "background_url": "https://jwa.org/blog/adriennerich",
+      "portrait": {
+        "credit": "K. Kendall",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "src": "assets/portraits/adrienne-rich.png",
+        "source_url": "https://www.flickr.com/photos/kkendall/820298895/",
+        "modified": true,
+        "alt": "Adrienne Rich in a cutout from the credited photograph.",
+        "source_width": 1024,
+        "source_height": 768
+      }
     },
     {
       "id": "ramdass-family-religion",
@@ -1896,7 +2324,18 @@
         "https://www.ramdass.org/on-playing-your-part-in-family-and-religion-part-one/"
       ],
       "country": "United States / India",
-      "background_url": "https://www.ramdass.org/obituary-ram-dass/"
+      "background_url": "https://www.ramdass.org/obituary-ram-dass/",
+      "portrait": {
+        "alt": "Ram Dass smiling in a photograph by Joan Halifax, 2008.",
+        "credit": "Joan Halifax (Santa Fe, New Mexico)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ram_Dass.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "src": "assets/portraits/ram-dass.png",
+        "modified": true,
+        "source_width": 479,
+        "source_height": 643
+      }
     },
     {
       "id": "eco",
@@ -1928,7 +2367,18 @@
         "https://www.unibo.it/en/university/who-we-are/our-history/famous-people-and-students/umberto-eco-1"
       ],
       "country": "Italy",
-      "background_url": "https://www.unibo.it/en/university/who-we-are/our-history/famous-people-and-students/umberto-eco-1"
+      "background_url": "https://www.unibo.it/en/university/who-we-are/our-history/famous-people-and-students/umberto-eco-1",
+      "portrait": {
+        "credit": "Rob Bogaerts for Anefo",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "src": "assets/portraits/umberto-eco.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Italiaanse_schrijver_Umberto_Eco,_portret.jpg",
+        "modified": true,
+        "alt": "Umberto Eco in a cutout from the credited photograph.",
+        "source_width": 1920,
+        "source_height": 2886
+      }
     },
     {
       "id": "tawada",
@@ -1960,7 +2410,18 @@
         "https://ilcs.sas.ac.uk/research-centres/centre-study-contemporary-womens-writing-ccww/ccww-author-pages/german/yoko-tawada"
       ],
       "country": "Japan",
-      "background_url": "https://ilcs.sas.ac.uk/research-centres/centre-study-contemporary-womens-writing-ccww/ccww-author-pages/german/yoko-tawada"
+      "background_url": "https://ilcs.sas.ac.uk/research-centres/centre-study-contemporary-womens-writing-ccww/ccww-author-pages/german/yoko-tawada",
+      "portrait": {
+        "alt": "Yoko Tawada speaking at a microphone in July 2025.",
+        "credit": "Agency for Cultural Affairs, Japan (文化庁ホームページ)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yoko_Tawada_on_July_25,_2025_(cropped).jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "src": "assets/portraits/yoko-tawada.png",
+        "modified": true,
+        "source_width": 614,
+        "source_height": 799
+      }
     },
     {
       "id": "novalis-romanticizing",
@@ -2037,7 +2498,18 @@
       ],
       "translation": "“The goal of art is to create the sensation of seeing, and not merely recognizing, things;” — translated by Alexandra Berlina",
       "country": "Russia",
-      "background_url": "https://api.pageplace.de/preview/DT0400.9781501310409_A29974059/preview-9781501310409_A29974059.pdf"
+      "background_url": "https://api.pageplace.de/preview/DT0400.9781501310409_A29974059/preview-9781501310409_A29974059.pdf",
+      "portrait": {
+        "alt": "Viktor Shklovsky in a portrait from the 1920s.",
+        "credit": "Unknown artist",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Viktor_Shklovsky.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/viktor-shklovsky.png",
+        "modified": true,
+        "source_width": 260,
+        "source_height": 348
+      }
     },
     {
       "id": "oyewumi-invention-women",
@@ -2069,7 +2541,18 @@
         "https://www.journals.codesria.org/index.php/codesriabulletin/en/article/view/1973"
       ],
       "country": "Nigeria",
-      "background_url": "https://www.journals.codesria.org/index.php/codesriabulletin/en/article/view/1973"
+      "background_url": "https://www.journals.codesria.org/index.php/codesriabulletin/en/article/view/1973",
+      "portrait": {
+        "src": "assets/portraits/oyeronke-oyewumi.png",
+        "alt": "Oyèrónkẹ́ Oyěwùmí in a patterned dress.",
+        "credit": "Oyeronke Oyewumi",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oyèrónkẹ́_Oyěwùmí.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modified": true,
+        "source_width": 720,
+        "source_height": 960
+      }
     },
     {
       "id": "tagawa",
@@ -2103,7 +2586,19 @@
         "https://www.sekigaku.net/sg/lecturer/535"
       ],
       "country": "Japan",
-      "background_url": "https://wisdomexperience.org/product/living-yogacara/"
+      "background_url": "https://wisdomexperience.org/product/living-yogacara/",
+      "portrait": {
+        "alt": "Cover of Living Yogācāra by Tagawa Shun’ei, with an orange title band against a blurred green and gold background.",
+        "credit": "Tagawa Shun’ei, Living Yogācāra: An Introduction to Consciousness-Only Buddhism, translated by Charles Muller. Wisdom Publications; cover supplied through distributor Simon & Schuster’s High Resolution Images download",
+        "source_url": "https://wisdomexperience.org/product/living-yogacara/",
+        "license": "Book-cover preview; copyright retained by the rights holders",
+        "license_url": "https://www.simonandschuster.com/books/Living-Yogacara/Tagawa-Shunei/9780861718955",
+        "src": "assets/entry-art/tagawa.jpg",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 1400,
+        "source_height": 2100
+      }
     },
     {
       "id": "mori-uncanny-valley",
@@ -2137,7 +2632,19 @@
       ],
       "linkLabel": "Read the English translation",
       "country": "Japan",
-      "background_url": "https://spectrum.ieee.org/the-uncanny-valley"
+      "background_url": "https://spectrum.ieee.org/the-uncanny-valley",
+      "portrait": {
+        "alt": "Diagram of Mori’s uncanny valley: affinity falls as an almost-human figure approaches full human likeness.",
+        "credit": "Smurrayinchester, after Mori and MacDorman",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "src": "assets/portraits/mori-masahiro.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mori_Uncanny_Valley.svg",
+        "modified": true,
+        "kind": "diagram",
+        "source_width": 960,
+        "source_height": 750
+      }
     },
     {
       "id": "smith-insider-research",
@@ -2170,7 +2677,19 @@
       ],
       "linkLabel": "About the book",
       "country": "New Zealand",
-      "background_url": "https://waitangitribunal.govt.nz/en/about/about-the-waitangi-tribunal/tribunal/professor-linda-tuhiwai-smith-cnzm"
+      "background_url": "https://waitangitribunal.govt.nz/en/about/about-the-waitangi-tribunal/tribunal/professor-linda-tuhiwai-smith-cnzm",
+      "portrait": {
+        "alt": "Linda Tuhiwai Smith holding her award at the 2023 Royal Society Te Apārangi awards.",
+        "credit": "Royal Society Te Apārangi, 2023",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "src": "assets/portraits/linda-tuhiwai-smith.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Linda_Tuhiwai_Smith_Royal_Society_Wellington_2023.jpg",
+        "modified": true,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1440
+      }
     },
     {
       "id": "bourdieu-practice",
@@ -2247,7 +2766,18 @@
       ],
       "linkLabel": "Read the article",
       "country": "Argentina",
-      "background_url": "https://www.binghamton.edu/news/story/2580/thought-and-practice-maria-lugones-leaves-a-global-legacy/"
+      "background_url": "https://www.binghamton.edu/news/story/2580/thought-and-practice-maria-lugones-leaves-a-global-legacy/",
+      "portrait": {
+        "src": "assets/portraits/maria-lugones.jpg",
+        "alt": "María Lugones smiling, wearing glasses and a light cardigan.",
+        "credit": "Revista Lavaca",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Retrato_de_María_Lugones.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modified": false,
+        "source_width": 800,
+        "source_height": 1200
+      }
     },
     {
       "id": "mingyur-familiar-freedom",
@@ -2283,7 +2813,18 @@
         "https://www.penguinrandomhouseretail.com/author/?authorid=73401"
       ],
       "country": "Nepal / United States",
-      "background_url": "https://www.tergarsangha.org/en/our-teacher/yongey-mingyur-rinpoche/detailed-biography"
+      "background_url": "https://www.tergarsangha.org/en/our-teacher/yongey-mingyur-rinpoche/detailed-biography",
+      "portrait": {
+        "alt": "Yongey Mingyur Rinpoche in 2016, wearing monastic robes.",
+        "credit": "Gazebo",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Yongey-Mingyur-Rinpoche-in-2016.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "src": "assets/portraits/yongey-mingyur-rinpoche.png",
+        "modified": true,
+        "source_width": 1920,
+        "source_height": 2607
+      }
     },
     {
       "id": "pema-chodron-hooked",
@@ -2358,7 +2899,19 @@
         "https://www.ucl.ac.uk/population-health-sciences/sites/population_health_sciences/files/ucl_female_firsts_brochure.pdf"
       ],
       "country": "United Kingdom",
-      "background_url": "https://www.ucl.ac.uk/population-health-sciences/sites/population_health_sciences/files/ucl_female_firsts_brochure.pdf"
+      "background_url": "https://www.ucl.ac.uk/population-health-sciences/sites/population_health_sciences/files/ucl_female_firsts_brochure.pdf",
+      "portrait": {
+        "alt": "Routledge Classics cover of Mary Douglas’s Purity and Danger, showing a sink drain and a bar of soap.",
+        "credit": "Mary Douglas, Purity and Danger. Routledge Classics, ISBN 9780415289955. Cover supplied by Routledge",
+        "source_url": "https://www.routledge.com/Purity-and-Danger-An-Analysis-of-Concepts-of-Pollution-and-Taboo/Douglas/p/book/9780415289955",
+        "license": "Book-cover preview; copyright retained by the rights holders",
+        "license_url": "https://www.routledge.com/Purity-and-Danger-An-Analysis-of-Concepts-of-Pollution-and-Taboo/Douglas/p/book/9780415289955",
+        "src": "assets/entry-art/douglas.jpg",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 180,
+        "source_height": 276
+      }
     },
     {
       "id": "miner-nacirema",
@@ -2391,7 +2944,19 @@
       ],
       "linkLabel": "Read the article",
       "country": "United States",
-      "background_url": "https://doi.org/10.1525/aa.1956.58.3.02a00080"
+      "background_url": "https://doi.org/10.1525/aa.1956.58.3.02a00080",
+      "portrait": {
+        "alt": "Original opening page of Horace Miner’s “Body Ritual among the Nacirema” (1956).",
+        "credit": "Horace Miner, “Body Ritual among the Nacirema,” American Anthropologist 58(3), 1956, pp. 503–507. Opening article page, p. 503; scan hosted by University of Arkansas Grantham",
+        "source_url": "https://doi.org/10.1525/aa.1956.58.3.02a00080",
+        "license": "First-page preview; copyright retained by the rights holders",
+        "license_url": "https://doi.org/10.1525/aa.1956.58.3.02a00080",
+        "src": "assets/entry-art/miner-nacirema.png",
+        "modified": false,
+        "kind": "work-preview",
+        "source_width": 1001,
+        "source_height": 1600
+      }
     },
     {
       "id": "arendt-cliches",
@@ -2425,7 +2990,18 @@
       ],
       "linkLabel": "About the book",
       "country": "Germany / United States",
-      "background_url": "https://plato.stanford.edu/entries/arendt/"
+      "background_url": "https://plato.stanford.edu/entries/arendt/",
+      "portrait": {
+        "alt": "Hannah Arendt at the first Cultural Critics Congress in 1958.",
+        "credit": "Barbara Niggl Radloff / Münchner Stadtmuseum",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "src": "assets/portraits/hannah-arendt.png",
+        "modified": true,
+        "source_width": 1323,
+        "source_height": 1740
+      }
     },
     {
       "id": "adichie-single-story",
@@ -2500,7 +3076,18 @@
         "https://www.cslewis.org/resource/cslewis/"
       ],
       "country": "Ireland / United Kingdom",
-      "background_url": "https://www.cslewis.org/resource/cslewis/"
+      "background_url": "https://www.cslewis.org/resource/cslewis/",
+      "portrait": {
+        "alt": "C. S. Lewis in a cutout from the credited photograph",
+        "credit": "John S. Murray",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/c-s-lewis.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:CS_Lewis_photo_on_dust_jacket.jpg",
+        "modified": true,
+        "source_width": 900,
+        "source_height": 1104
+      }
     },
     {
       "id": "kimmerer-speaking-nature",
@@ -2533,7 +3120,18 @@
         "https://www.esf.edu/bemighty/discover/kimmerer-cnpe/index.php"
       ],
       "country": "United States",
-      "background_url": "https://www.esf.edu/bemighty/discover/kimmerer-cnpe/index.php"
+      "background_url": "https://www.esf.edu/bemighty/discover/kimmerer-cnpe/index.php",
+      "portrait": {
+        "alt": "Robin Wall Kimmerer speaking with a handheld microphone in 2023.",
+        "credit": "Indiana Humanities",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Robin_Wall_Kimmerer-1.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "src": "assets/portraits/robin-wall-kimmerer.png",
+        "modified": true,
+        "source_width": 913,
+        "source_height": 1036
+      }
     },
     {
       "id": "silko-deceptive-moonlight",
@@ -2566,7 +3164,18 @@
       ],
       "linkLabel": "About the book",
       "country": "United States",
-      "background_url": "https://openlibrary.org/works/OL2004614W"
+      "background_url": "https://openlibrary.org/works/OL2004614W",
+      "portrait": {
+        "alt": "Leslie Marmon Silko reading from an open book in 2011.",
+        "credit": "Uche Ogbuji from Superior, Colorado, USA",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Headliner_Leslie_Marmon_Silko_at_the_banquet_reading_(6233509362)_(cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "src": "assets/portraits/leslie-marmon-silko.png",
+        "modified": true,
+        "source_width": 267,
+        "source_height": 228
+      }
     },
     {
       "id": "simpson-fairly-normalized",
@@ -2600,7 +3209,19 @@
       ],
       "linkLabel": "About the book",
       "country": "Canada",
-      "background_url": "https://doi.org/10.5749/j.ctt1pwt77c"
+      "background_url": "https://doi.org/10.5749/j.ctt1pwt77c",
+      "portrait": {
+        "alt": "Cover of As We Have Always Done by Leanne Betasamosake Simpson, with blue river lines over a dark landscape.",
+        "credit": "Leanne Betasamosake Simpson, As We Have Always Done: Indigenous Freedom through Radical Resistance. University of Minnesota Press, 2017. Cover supplied through the publisher’s Download Cover Image link",
+        "source_url": "https://www.upress.umn.edu/9781452956015/as-we-have-always-done/",
+        "license": "Book-cover preview; copyright retained by the rights holders",
+        "license_url": "https://www.upress.umn.edu/9781452956015/as-we-have-always-done/",
+        "src": "assets/entry-art/simpson-fairly-normalized.jpg",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 1618,
+        "source_height": 2500
+      }
     },
     {
       "id": "diaz-first-water",
@@ -2634,7 +3255,18 @@
       ],
       "linkLabel": "Read the poem",
       "country": "United States",
-      "background_url": "https://emergencemagazine.org/poem/the-first-water-is-the-body/"
+      "background_url": "https://emergencemagazine.org/poem/the-first-water-is-the-body/",
+      "portrait": {
+        "alt": "Natalie Diaz speaking at a lectern in 2016.",
+        "credit": "Jamestroud",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Natalie_Diaz.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "src": "assets/portraits/natalie-diaz.png",
+        "modified": true,
+        "source_width": 885,
+        "source_height": 685
+      }
     },
     {
       "id": "huxley-middle-distance",
@@ -2668,7 +3300,18 @@
         "https://poets.org/poet/aldous-huxley"
       ],
       "country": "United Kingdom / United States",
-      "background_url": "https://poets.org/poet/aldous-huxley"
+      "background_url": "https://poets.org/poet/aldous-huxley",
+      "portrait": {
+        "alt": "Aldous Huxley resting his face on his hand in an archival portrait.",
+        "credit": "Unknown photographer / Archivo Histórico de Sinaloa",
+        "source_url": "https://commons.wikimedia.org/wiki/File:ALDOUS_LEONARD_HUXLEY_1894_-_1963_NOVELISTA_ENSAYISTA_Y_POETA_INGLES_(13451350533).jpg",
+        "license": "No known copyright restrictions",
+        "license_url": "https://www.flickr.com/commons/usage/",
+        "src": "assets/portraits/aldous-huxley.png",
+        "modified": true,
+        "source_width": 1245,
+        "source_height": 1700
+      }
     },
     {
       "id": "mernissi-size-six",
@@ -2701,7 +3344,18 @@
         "https://fatemamernissi.com/about-us"
       ],
       "country": "Morocco",
-      "background_url": "https://fatemamernissi.com/about-us"
+      "background_url": "https://fatemamernissi.com/about-us",
+      "portrait": {
+        "alt": "Fatema Mernissi speaking at a lectern at the 2004 Erasmus Prize ceremony.",
+        "credit": "Praemium Erasmianum Foundation",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fatima_Mernissi_2004_Al_Azm_Mernissi_Soroush_Mernissi_cropped.tiff",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "src": "assets/portraits/fatema-mernissi.png",
+        "modified": true,
+        "source_width": 1646,
+        "source_height": 1410
+      }
     },
     {
       "id": "saadawi-tropical-forest",
@@ -2735,7 +3389,18 @@
       ],
       "linkLabel": "About the book",
       "country": "Egypt",
-      "background_url": "https://openlibrary.org/works/OL1602162W"
+      "background_url": "https://openlibrary.org/works/OL1602162W",
+      "portrait": {
+        "src": "assets/portraits/nawal-el-saadawi.png",
+        "alt": "Nawal El Saadawi speaking at a microphone, her hand raised.",
+        "credit": "Bengt Oberger, Göteborg Book Fair, 2010",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nawal_el_Saadawi_01.JPG",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "modified": true,
+        "source_width": 960,
+        "source_height": 987
+      }
     },
     {
       "id": "nietzsche",
@@ -2769,7 +3434,18 @@
       ],
       "translation": "“while it is nearly contradictory and absurd even to want to take the non-strange as one’s object…” — as quoted in Werner Stegmaier, “Fearless Findings”",
       "country": "Germany",
-      "background_url": "https://plato.stanford.edu/entries/nietzsche/"
+      "background_url": "https://plato.stanford.edu/entries/nietzsche/",
+      "portrait": {
+        "alt": "Friedrich Nietzsche, photographed by Friedrich Hermann Hartmann around 1875.",
+        "credit": "Friedrich Hermann Hartmann",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/friedrich-nietzsche.png",
+        "modified": true,
+        "source_width": 1464,
+        "source_height": 1986
+      }
     },
     {
       "id": "sand-ploughmans-chant",
@@ -2847,7 +3523,18 @@
       ],
       "linkLabel": "Read the Spanish",
       "country": "Philippines",
-      "background_url": "https://es.wikisource.org/wiki/Autor:José_Rizal"
+      "background_url": "https://es.wikisource.org/wiki/Autor:José_Rizal",
+      "portrait": {
+        "alt": "José Rizal in a photograph from the 1890s.",
+        "credit": "unknown author",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jose_Rizal_full.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/jose-rizal.png",
+        "modified": true,
+        "source_width": 955,
+        "source_height": 1358
+      }
     },
     {
       "id": "kartini-used-to-it",
@@ -2882,7 +3569,18 @@
       ],
       "linkLabel": "Read the Dutch",
       "country": "Indonesia",
-      "background_url": "https://archive.org/details/doorduisternisto35220gut"
+      "background_url": "https://archive.org/details/doorduisternisto35220gut",
+      "portrait": {
+        "alt": "An archival portrait of Raden Ajeng Kartini, with flowers in her hair.",
+        "credit": "Unknown photographer / Collectie Wereldmuseum (formerly Tropenmuseum), National Museum of World Cultures",
+        "source_url": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Portret_van_Raden_Ajeng_Kartini_TMnr_10018776.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "src": "assets/portraits/kartini.png",
+        "modified": true,
+        "source_width": 534,
+        "source_height": 700
+      }
     },
     {
       "id": "dangarembga-happy-surface",
@@ -2914,7 +3612,18 @@
         "https://brickmag.com/an-interview-with-tsitsi-dangarembga/"
       ],
       "country": "Zimbabwe",
-      "background_url": "https://brickmag.com/an-interview-with-tsitsi-dangarembga/"
+      "background_url": "https://brickmag.com/an-interview-with-tsitsi-dangarembga/",
+      "portrait": {
+        "alt": "Tsitsi Dangarembga during a 2006 UK book tour.",
+        "credit": "David Clarke, Ayebia Clarke Publishing Ltd",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tsitsi_Dangarembga_2006-11.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "src": "assets/portraits/tsitsi-dangarembga.png",
+        "modified": true,
+        "source_width": 1280,
+        "source_height": 1376
+      }
     },
     {
       "id": "castellanos-another-way",
@@ -2948,7 +3657,18 @@
         "https://coordinaciongenero.unam.mx/2021/05/rosario-castellanos-otro-modo-de-ser/"
       ],
       "country": "Mexico",
-      "background_url": "https://coordinaciongenero.unam.mx/2021/05/rosario-castellanos-otro-modo-de-ser/"
+      "background_url": "https://coordinaciongenero.unam.mx/2021/05/rosario-castellanos-otro-modo-de-ser/",
+      "portrait": {
+        "alt": "Rosario Castellanos speaking from behind a typewriter, around 1965.",
+        "credit": "Casasola / Instituto Nacional de Antropología e Historia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rosario_Castellanos_conversa_sentada_tras_un_escritorio,_retrato.png",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "src": "assets/portraits/rosario-castellanos.png",
+        "modified": true,
+        "source_width": 283,
+        "source_height": 400
+      }
     },
     {
       "id": "lispector-amor",
@@ -2982,7 +3702,18 @@
       ],
       "linkLabel": "Read the story in English",
       "country": "Brazil",
-      "background_url": "https://site.claricelispector.ims.com.br/livro/lacos-de-familia/"
+      "background_url": "https://site.claricelispector.ims.com.br/livro/lacos-de-familia/",
+      "portrait": {
+        "alt": "Clarice Lispector with flowers, photographed by Maureen Bisilliat in 1969.",
+        "credit": "Maureen Bisilliat / Instituto Moreira Salles",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Clarice_Lispector_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "src": "assets/portraits/clarice-lispector.png",
+        "modified": true,
+        "source_width": 276,
+        "source_height": 392
+      }
     },
     {
       "id": "glissant-opacity",
@@ -3017,7 +3748,18 @@
       ],
       "linkLabel": "About the book",
       "country": "France",
-      "background_url": "https://doi.org/10.3998/mpub.10257"
+      "background_url": "https://doi.org/10.3998/mpub.10257",
+      "portrait": {
+        "alt": "Édouard Glissant in profile, in a still from Au pays de Glissant.",
+        "credit": "YEHKRI.COM A.C.C",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EdouardGlissant.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "src": "assets/portraits/edouard-glissant.png",
+        "modified": true,
+        "source_width": 1641,
+        "source_height": 927
+      }
     },
     {
       "id": "leibniz",
@@ -3051,7 +3793,19 @@
       "translation": "“it is always and everywhere in all things just as it is here.” — translated by Lloyd Strickland",
       "linkLabel": "Read the letter in French",
       "country": "Germany",
-      "background_url": "https://plato.stanford.edu/entries/leibniz/"
+      "background_url": "https://plato.stanford.edu/entries/leibniz/",
+      "portrait": {
+        "alt": "Gottfried Wilhelm Leibniz in a portrait painted by Christoph Bernhard Francke around 1695.",
+        "credit": "Christoph Bernhard Francke, c.1695; Herzog Anton Ulrich-Museum",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/leibniz.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg",
+        "modified": true,
+        "kind": "portrait-painting",
+        "source_width": 960,
+        "source_height": 1185
+      }
     },
     {
       "id": "app",
@@ -3084,7 +3838,18 @@
         "https://universitymedia.org/our-team/urs-app/"
       ],
       "country": "Switzerland",
-      "background_url": "https://universitymedia.org/our-team/urs-app/"
+      "background_url": "https://universitymedia.org/our-team/urs-app/",
+      "portrait": {
+        "alt": "Urs App in a head-and-shoulders portrait.",
+        "credit": "Ursapp",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Urs_App.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "src": "assets/portraits/urs-app.png",
+        "modified": true,
+        "source_width": 200,
+        "source_height": 299
+      }
     },
     {
       "id": "serres",
@@ -3118,7 +3883,18 @@
         "https://www.academie-francaise.fr/les-immortels/michel-serres"
       ],
       "country": "France",
-      "background_url": "https://www.academie-francaise.fr/les-immortels/michel-serres"
+      "background_url": "https://www.academie-francaise.fr/les-immortels/michel-serres",
+      "portrait": {
+        "alt": "Michel Serres speaking in 2011, wearing a red sweater.",
+        "credit": "Espace des sciences",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michel_Serres_-_Espace_des_sciences_-_15-02-2011.JPG",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "src": "assets/portraits/michel-serres.png",
+        "modified": true,
+        "source_width": 1920,
+        "source_height": 1440
+      }
     },
     {
       "id": "kringelbach",
@@ -3154,7 +3930,17 @@
       "research_kind": "related",
       "setting": "Research review; no participants of its own",
       "country": "United Kingdom / Denmark",
-      "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/"
+      "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/",
+      "portrait": {
+        "alt": "Opening page of “On Cuteness: Unlocking the Parental Brain and Beyond.”",
+        "credit": "Morten L. Kringelbach and colleagues. On Cuteness: Unlocking the Parental Brain and Beyond. Trends in Cognitive Sciences 20(7), pp. 545–558",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/",
+        "src": "assets/studies/kringelbach.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "zebrowitz",
@@ -3189,7 +3975,17 @@
       "research_kind": "related",
       "setting": "Research review; no participants of its own",
       "country": "United States",
-      "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/"
+      "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/",
+      "portrait": {
+        "src": "assets/studies/zebrowitz.jpg",
+        "alt": "Opening of Social Psychological Face Perception: Why Appearance Matters on the publisher’s HTML article page.",
+        "credit": "Leslie A. Zebrowitz and Joann M. Montepare · NIH author manuscript",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/",
+        "license": "Article-opening preview; copyright retained by the authors or publisher",
+        "license_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "reber",
@@ -3225,7 +4021,17 @@
       "research_kind": "related",
       "setting": "University of Michigan undergraduates, United States",
       "country": "France / Switzerland",
-      "background_url": "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf"
+      "background_url": "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf",
+      "portrait": {
+        "alt": "Opening page of “Effects of Perceptual Fluency on Affective Judgments.”",
+        "credit": "Rolf Reber, Piotr Winkielman & Norbert Schwarz. Effects of Perceptual Fluency on Affective Judgments. Psychological Science 9(1), pp. 45–48",
+        "source_url": "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf",
+        "src": "assets/studies/reber.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "hasher-referential-validity",
@@ -3261,7 +4067,17 @@
       "research_kind": "related",
       "setting": "40 college students in the United States",
       "country": "United States",
-      "background_url": "https://doi.org/10.1016/S0022-5371(77)80012-1"
+      "background_url": "https://doi.org/10.1016/S0022-5371(77)80012-1",
+      "portrait": {
+        "alt": "Opening page of “Frequency and the Conference of Referential Validity.”",
+        "credit": "Lynn Hasher, David Goldstein & Thomas Toppino. Frequency and the Conference of Referential Validity. Journal of Verbal Learning and Verbal Behavior 16, pp. 107–112",
+        "source_url": "https://doi.org/10.1016/S0022-5371(77)80012-1",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1016/S0022-5371(77)80012-1",
+        "src": "assets/studies/hasher-referential-validity.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "fazio-knowledge",
@@ -3295,7 +4111,17 @@
       "research_kind": "related",
       "setting": "Duke University undergraduates, United States",
       "country": "United States",
-      "background_url": "https://doi.org/10.1037/xge0000098"
+      "background_url": "https://doi.org/10.1037/xge0000098",
+      "portrait": {
+        "alt": "Opening page of “Knowledge Does Not Protect Against Illusory Truth.”",
+        "credit": "Lisa K. Fazio and colleagues. Knowledge Does Not Protect Against Illusory Truth. Journal of Experimental Psychology: General 144(5), pp. 993–1002",
+        "source_url": "https://doi.org/10.1037/xge0000098",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1037/xge0000098",
+        "src": "assets/studies/fazio-knowledge.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "zajonc-mere-exposure",
@@ -3329,7 +4155,17 @@
       "research_kind": "related",
       "setting": "University students in the United States",
       "country": "United States",
-      "background_url": "https://doi.org/10.1037/h0025848"
+      "background_url": "https://doi.org/10.1037/h0025848",
+      "portrait": {
+        "alt": "Opening page of “Attitudinal Effects of Mere Exposure.”",
+        "credit": "Robert B. Zajonc. Attitudinal Effects of Mere Exposure. Journal of Personality and Social Psychology Monograph Supplement 9(2, Pt. 2), pp. 1–27",
+        "source_url": "https://doi.org/10.1037/h0025848",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1037/h0025848",
+        "src": "assets/studies/zajonc-mere-exposure.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "mourey-cultural-fluency",
@@ -3364,7 +4200,17 @@
       "research_kind": "related",
       "setting": "Participants in the United States and Hong Kong",
       "country": "United States",
-      "background_url": "https://doi.org/10.1521/soco.2015.33.4.308"
+      "background_url": "https://doi.org/10.1521/soco.2015.33.4.308",
+      "portrait": {
+        "alt": "Opening page of “Consequences of Cultural Fluency.”",
+        "credit": "James A. Mourey, Ben C. P. Lam & Daphna Oyserman. Consequences of Cultural Fluency. Social Cognition 33(4), pp. 308–344",
+        "source_url": "https://doi.org/10.1521/soco.2015.33.4.308",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1521/soco.2015.33.4.308",
+        "src": "assets/studies/mourey-cultural-fluency.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "moulin-jamais-vu",
@@ -3398,7 +4244,17 @@
       "research_kind": "related",
       "setting": "Students and volunteers in Leeds, United Kingdom, writing English words",
       "country": "France",
-      "background_url": "https://doi.org/10.1080/09658211.2020.1727519"
+      "background_url": "https://doi.org/10.1080/09658211.2020.1727519",
+      "portrait": {
+        "alt": "Opening page of “The the the the Induction of Jamais Vu in the Laboratory: Word Alienation and Semantic Satiation.”",
+        "credit": "Chris J. A. Moulin and colleagues. The the the the Induction of Jamais Vu in the Laboratory: Word Alienation and Semantic Satiation. Memory 29(7) (2021), 933–942. First published online February 20, 2020",
+        "source_url": "https://doi.org/10.1080/09658211.2020.1727519",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1080/09658211.2020.1727519",
+        "src": "assets/studies/moulin-jamais-vu.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "lin",
@@ -3435,7 +4291,17 @@
       "research_kind": "related",
       "setting": "Content moderators mostly in India and the Philippines, with public samples in both countries",
       "country": "United States",
-      "background_url": "https://doi.org/10.1093/pnasnexus/pgae481"
+      "background_url": "https://doi.org/10.1093/pnasnexus/pgae481",
+      "portrait": {
+        "alt": "Opening page of “Accuracy Prompts Protect Professional Content Moderators from the Illusory Truth Effect.”",
+        "credit": "Hause Lin and colleagues. Accuracy Prompts Protect Professional Content Moderators from the Illusory Truth Effect. PNAS Nexus 3(11), pgae481",
+        "source_url": "https://doi.org/10.1093/pnasnexus/pgae481",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "src": "assets/studies/lin.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "ahmed-2024-deepfakes",
@@ -3472,7 +4338,17 @@
       "research_kind": "ai",
       "setting": "Online survey in the United States, China, Singapore, Indonesia, Malaysia, the Philippines, Thailand, and Vietnam",
       "country": "Singapore",
-      "background_url": "https://doi.org/10.1080/08838151.2024.2410783"
+      "background_url": "https://doi.org/10.1080/08838151.2024.2410783",
+      "portrait": {
+        "src": "assets/studies/ahmed-2024-deepfakes.jpg",
+        "alt": "First page of Social Media News Use Amplifies the Illusory Truth Effects of Viral Deepfakes.",
+        "credit": "Saifuddin Ahmed and colleagues · Journal of Broadcasting & Electronic Media, 2024",
+        "source_url": "https://www.tandfonline.com/doi/epdf/10.1080/08838151.2024.2410783?needAccess=true",
+        "license": "CC BY-NC-ND 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "grinfeld-ai-images",
@@ -3510,7 +4386,17 @@
       "research_kind": "ai",
       "setting": "Online participants in the United Kingdom and United States, in English",
       "country": "Israel",
-      "background_url": "https://doi.org/10.1037/xlm0001505"
+      "background_url": "https://doi.org/10.1037/xlm0001505",
+      "portrait": {
+        "alt": "Opening page of “Registered Report: Does Repetition Increase the Credibility of AI-Generated Images?.”",
+        "credit": "Guy Grinfeld and colleagues. Registered Report: Does Repetition Increase the Credibility of AI-Generated Images?. Journal of Experimental Psychology: Learning, Memory, and Cognition 52(4), 656–669. Online 2025; issue 2026",
+        "source_url": "https://doi.org/10.1037/xlm0001505",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1037/xlm0001505",
+        "src": "assets/studies/grinfeld-ai-images.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "kramer-ai-faces",
@@ -3546,7 +4432,17 @@
       "research_kind": "ai",
       "setting": "Online participants; countries not reported",
       "country": "United Kingdom",
-      "background_url": "https://onlinelibrary.wiley.com/doi/10.1002/acp.70229"
+      "background_url": "https://onlinelibrary.wiley.com/doi/10.1002/acp.70229",
+      "portrait": {
+        "alt": "Opening page of “No Evidence of Repeated Exposure Increasing the Perceived Realism of Real and AI-Generated Faces.”",
+        "credit": "Robin S. S. Kramer. No Evidence of Repeated Exposure Increasing the Perceived Realism of Real and AI-Generated Faces. Applied Cognitive Psychology 40(3), e70229, May 31, 2026",
+        "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/acp.70229",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "src": "assets/studies/kramer-ai-faces.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "dash-ai-paraphrases",
@@ -3582,7 +4478,17 @@
       "research_kind": "ai",
       "setting": "Online participants in the United States, in English",
       "country": "United States",
-      "background_url": "https://academic.oup.com/pnasnexus/article/4/7/pgaf207/8209914"
+      "background_url": "https://academic.oup.com/pnasnexus/article/4/7/pgaf207/8209914",
+      "portrait": {
+        "alt": "Opening page of “The Persuasive Potential of AI-Paraphrased Information at Scale.”",
+        "credit": "Saloni Dash and colleagues. The Persuasive Potential of AI-Paraphrased Information at Scale. PNAS Nexus 4(7), pgaf207",
+        "source_url": "https://academic.oup.com/pnasnexus/article/4/7/pgaf207/8209914",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "src": "assets/studies/dash-ai-paraphrases.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "nandi",
@@ -3618,7 +4524,17 @@
       "research_kind": "related",
       "setting": "Free-ranging dogs in West Bengal, India",
       "country": "India",
-      "background_url": "https://doi.org/10.1007/s10071-026-02046-4"
+      "background_url": "https://doi.org/10.1007/s10071-026-02046-4",
+      "portrait": {
+        "alt": "Opening page of “Treats or Affection? Understanding Reward Preferences in Indian Free-Ranging Dogs.”",
+        "credit": "Srijaya Nandi and colleagues. Treats or Affection? Understanding Reward Preferences in Indian Free-Ranging Dogs. Animal Cognition 29, article 31",
+        "source_url": "https://doi.org/10.1007/s10071-026-02046-4",
+        "license": "CC BY-NC-ND 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "src": "assets/studies/nandi.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "fang",
@@ -3652,7 +4568,17 @@
       "research_kind": "ai",
       "setting": "Scenario experiments in Chinese",
       "country": "China",
-      "background_url": "https://doi.org/10.1080/10447318.2025.2598868"
+      "background_url": "https://doi.org/10.1080/10447318.2025.2598868",
+      "portrait": {
+        "alt": "Opening page of “More Warmth and Less Competence? Navigating the Positive Outcomes of Kindchenschema Cuteness in AI Agents’ Service Failure.”",
+        "credit": "Junbing Fang and colleagues. More Warmth and Less Competence? Navigating the Positive Outcomes of Kindchenschema Cuteness in AI Agents’ Service Failure. International Journal of Human–Computer Interaction 42(16), pp. 13056–13078. Published online December 17, 2025; 2026 issue",
+        "source_url": "https://doi.org/10.1080/10447318.2025.2598868",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1080/10447318.2025.2598868",
+        "src": "assets/studies/fang.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "otis",
@@ -3689,7 +4615,17 @@
       "research_kind": "ai",
       "setting": "640 entrepreneurs across Kenya, advised over WhatsApp",
       "country": "United States",
-      "background_url": "https://doi.org/10.1287/mnsc.2024.06909"
+      "background_url": "https://doi.org/10.1287/mnsc.2024.06909",
+      "portrait": {
+        "alt": "Opening page of “The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya.”",
+        "credit": "Nicholas G. Otis and colleagues. The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya. Working-paper finding, July 2024 revision. Management Science, published July 10, 2026",
+        "source_url": "https://doi.org/10.1287/mnsc.2024.06909",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1287/mnsc.2024.06909",
+        "src": "assets/studies/otis.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "agarwal-western-styles",
@@ -3724,7 +4660,17 @@
       "research_kind": "ai",
       "setting": "118 online participants in India and the United States, writing in English",
       "country": "United States",
-      "background_url": "https://doi.org/10.1145/3706598.3713564"
+      "background_url": "https://doi.org/10.1145/3706598.3713564",
+      "portrait": {
+        "alt": "Opening page of “AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances.”",
+        "credit": "Dhruv Agarwal, Mor Naaman & Aditya Vashistha. AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances. CHI ’25, Yokohama",
+        "source_url": "https://doi.org/10.1145/3706598.3713564",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1145/3706598.3713564",
+        "src": "assets/studies/agarwal-western-styles.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "kidd-birhane-beliefs",
@@ -3760,7 +4706,17 @@
       "research_kind": "ai",
       "setting": "Commentary; no participants of its own",
       "country": "United States",
-      "background_url": "https://doi.org/10.1126/science.adi0248"
+      "background_url": "https://doi.org/10.1126/science.adi0248",
+      "portrait": {
+        "alt": "Opening page of “How AI Can Distort Human Beliefs.”",
+        "credit": "Celeste Kidd & Abeba Birhane. How AI Can Distort Human Beliefs. Science 380(6651), pp. 1222–1223",
+        "source_url": "https://doi.org/10.1126/science.adi0248",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1126/science.adi0248",
+        "src": "assets/studies/kidd-birhane-beliefs.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "basoah-not-like-us",
@@ -3797,7 +4753,17 @@
       "research_kind": "ai",
       "setting": "498 African American English speakers and 487 queer slang speakers in the United States",
       "country": "United States",
-      "background_url": "https://doi.org/10.1145/3715275.3732045"
+      "background_url": "https://doi.org/10.1145/3715275.3732045",
+      "portrait": {
+        "alt": "Opening page of “Not Like Us, Hunty: Measuring Perceptions and Behavioral Effects of Minoritized Anthropomorphic Cues in LLMs.”",
+        "credit": "Jeffrey Basoah and colleagues. Not Like Us, Hunty: Measuring Perceptions and Behavioral Effects of Minoritized Anthropomorphic Cues in LLMs. FAccT ’25",
+        "source_url": "https://doi.org/10.1145/3715275.3732045",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "src": "assets/studies/basoah-not-like-us.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "whelan-carlon-verisimilitude",
@@ -3833,7 +4799,17 @@
       "research_kind": "ai",
       "setting": "An English-language Reddit community",
       "country": "Australia",
-      "background_url": "https://doi.org/10.1177/20539517261506960"
+      "background_url": "https://doi.org/10.1177/20539517261506960",
+      "portrait": {
+        "src": "assets/studies/whelan-carlon-verisimilitude.jpg",
+        "alt": "Opening of Verisimilitude and the politics of similarity: Language models and the mimicry of communication on the publisher’s HTML article page.",
+        "credit": "Daniel Whelan-Shamy and Dominique Carlon · Big Data & Society, 2026",
+        "source_url": "https://journals.sagepub.com/doi/10.1177/20539517261506960",
+        "license": "CC BY-NC 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "modified": false,
+        "kind": "study-preview"
+      }
     },
     {
       "id": "yijing-xici-changing-rule",
@@ -3865,7 +4841,17 @@
       ],
       "translation": "“an invariable and compendious rule cannot be derived from them;—it must vary as their changes indicate.” — translated by James Legge (1899)",
       "country": "China",
-      "background_url": "https://plato.stanford.edu/entries/chinese-change/"
+      "background_url": "https://plato.stanford.edu/entries/chinese-change/",
+      "portrait": {
+        "alt": "A Song-dynasty printed page of the Yijing with Chinese text, the Qian hexagram, and red collector seals.",
+        "credit": "Song-dynasty printed Yijing, National Central Library, Taipei; via Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:I_Ching_Song_Dynasty_print.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/yijing-xici-changing-rule.jpg",
+        "modified": false,
+        "kind": "artwork"
+      }
     },
     {
       "id": "watts-fixed-intelligible",
@@ -3899,7 +4885,18 @@
         "https://cdn.alanwatts.org/biography"
       ],
       "country": "United Kingdom / United States",
-      "background_url": "https://www.penguinrandomhouse.com/books/205321/the-wisdom-of-insecurity-by-alan-watts/9780307809865/"
+      "background_url": "https://www.penguinrandomhouse.com/books/205321/the-wisdom-of-insecurity-by-alan-watts/9780307809865/",
+      "portrait": {
+        "src": "assets/portraits/alan-watts.png",
+        "alt": "Alan Watts speaking at a lectern in an academic gown, 1958.",
+        "credit": "University of Vermont Alumni Magazine, 1958; photographer unknown",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alan_Watts_UVM_15_June_1958.jpg",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/File:Alan_Watts_UVM_15_June_1958.jpg",
+        "modified": true,
+        "source_width": 842,
+        "source_height": 1459
+      }
     },
     {
       "id": "vivekananda-well-frog",
@@ -3932,7 +4929,63 @@
       "background_sources": [
         "https://belurmath.org/swami-vivekananda/"
       ],
-      "note": "The header dates this telling. The older well-frog motif is not assigned an ancient composition date. No transmission relationship with the Zhuangzi is claimed."
+      "note": "The header dates this telling. The older well-frog motif is not assigned an ancient composition date. No transmission relationship with the Zhuangzi is claimed.",
+      "portrait": {
+        "alt": "Historical color reproduction of Swami Vivekananda after Thomas Harrison’s 1893 Chicago portrait.",
+        "credit": "After Thomas Harrison’s 1893 photograph, via Wikimedia Commons",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/portraits/swami-vivekananda.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Swami_Vivekananda_1893_Scanned_Image.jpg",
+        "modified": true,
+        "kind": "historical-portrait-reproduction",
+        "source_width": 960,
+        "source_height": 1398
+      }
+    },
+    {
+      "id": "arora-dishonourable-work",
+      "author": "Payal Arora",
+      "date": "2020",
+      "country": "India",
+      "quote": "What now strikes me as odd was how quickly I slipped into this social arrangement.",
+      "context": "Arora recalls working at an Indian restaurant in San Francisco in the early 1990s, after growing up in a privileged family in Bengaluru. After closing, the owners ate at the front desk, waitresses and cooks on the kitchen floor, and the dishwasher in a storage room. She accepted the arrangement without asking why they could not eat together at a table. In “The future of ‘dishonourable’ work,” she uses that memory to examine how occupations become measures of people’s worth.",
+      "work": "The future of ‘dishonourable’ work",
+      "citation": "FEMLAB, October 31, 2020. Expanded in Feminist Futures of Work (Amsterdam University Press, 2023), pp. 277–286.",
+      "url": "https://femlab.co/2020/10/31/the-future-of-dishonourable-work/",
+      "background_url": "https://femlab.co/2020/10/31/the-future-of-dishonourable-work/",
+      "short_background": "Bengaluru, India",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "society"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://femlab.co/2020/10/31/the-future-of-dishonourable-work/"
+      ],
+      "note": "Quote follows the 2020 FEMLAB essay. The 2023 chapter revises the opening to “Looking back, what strikes me as odd…”; the Zotero attachment is a 2025 Routledge republication. The restaurant scene is autobiographical, not an experiment on familiarity.",
+      "portrait": {
+        "alt": "Payal Arora speaking at NEXT Conference in 2024.",
+        "credit": "Adam Tinworth / NEXT Conference, 2024",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0/",
+        "src": "assets/portraits/payal-arora.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:NEXT_Conference_2024_(54023067556).jpg",
+        "modified": true,
+        "kind": "portrait",
+        "source_width": 3322,
+        "source_height": 3624
+      }
     }
   ],
   "featured": [
@@ -3944,6 +4997,7 @@
     "mori-uncanny-valley",
     "smith-insider-research",
     "leibniz",
-    "vivekananda-well-frog"
+    "vivekananda-well-frog",
+    "arora-dishonourable-work"
   ]
 }

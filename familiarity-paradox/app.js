@@ -28,69 +28,99 @@ async function readJSON(path) {
 }
 function startParade() {
   const stage = byId('arlequin-parade');
-  const viewport = byId('parade-viewport');
   const track = byId('parade-track');
   const control = byId('parade-toggle');
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
-  const mobile = matchMedia('(max-width: 850px)');
   // Original PNG dimensions keep every cutout below its available pixel resolution.
   const figures = [
-    ['sand', 939, 1676, 480, 280], ['fokine', 1061, 1482, 440, 260],
-    ['early', 1133, 1388, 400, 240], ['front', 1280, 1610, 520, 300],
-    ['meissen', 909, 1731, 500, 290], ['martinelli', 1009, 1559, 460, 270],
-    ['profile', 1280, 1610, 520, 300], ['puppet', 754, 2084, 520, 300],
-    ['caylus', 1233, 1275, 360, 220]
+    ['sand', 939, 1676, 155, -8], ['fokine', 1061, 1482, 175, 8],
+    ['early', 1133, 1388, 145, -12], ['front', 1280, 1610, 185, 6],
+    ['meissen', 909, 1731, 165, -3], ['martinelli', 1009, 1559, 155, 12],
+    ['profile', 1280, 1610, 185, -6], ['puppet', 754, 2084, 190, 10],
+    ['caylus', 1233, 1275, 135, 4]
   ];
-  const group = node('div', undefined, 'parade-group');
-  figures.forEach(([name, width, height, desktopHeight, mobileHeight], index) => {
+  let enabled = !preference.matches;
+  let active = false;
+  let nextAllowedAt = 0;
+  let nextFigure = 0;
+  let visitToken = 0;
+  let scrollDistance = 0;
+  let lastScrollY = window.scrollY;
+  let viewportWidth = window.innerWidth;
+  let pixelRatio = window.devicePixelRatio;
+  function clearVisit(cooldown = true) {
+    visitToken += 1;
+    track.replaceChildren(); active = false; stage.hidden = true;
+    if (cooldown) nextAllowedAt = performance.now() + 12000;
+  }
+  function updateControl() {
+    control.textContent = enabled ? 'Pause Arlequins' : 'Show Arlequins';
+    control.title = enabled ? 'Pause the occasional moving figures' : 'Enable occasional moving figures';
+  }
+  function requestVisit() {
+    if (!enabled || document.hidden || active || performance.now() < nextAllowedAt) return false;
+    active = true; scrollDistance = 0; stage.hidden = false;
+    const token = ++visitToken;
+    const index = nextFigure++ % figures.length;
+    const [name, width, height, viewportHeight, lift] = figures[index];
+    const visitor = node('div', undefined, 'parade-visitor');
     const image = node('img', undefined, 'parade-figure');
     image.src = `assets/arlequin-${name}.png`; image.alt = ''; image.draggable = false;
     image.width = width; image.height = height; image.decoding = 'async';
-    image.dataset.sourceHeight = height;
-    image.style.setProperty('--figure-desktop', `${desktopHeight}px`);
-    image.style.setProperty('--figure-mobile', `${mobileHeight}px`);
-    image.style.setProperty('--figure-turn', `${[-2, 2, -1, 3, 1, -2, 2, -1, 1][index]}deg`);
-    group.append(image);
-  });
-  const copy = group.cloneNode(true); copy.classList.add('parade-copy');
-  track.append(group, copy);
-  let paused = preference.matches;
-  let still = preference.matches;
-  let visible = true;
-  function updatePlayback() {
-    stage.classList.toggle('is-paused', paused || !visible || document.hidden);
-    stage.classList.toggle('is-still', still);
-    control.textContent = paused ? 'Play parade' : 'Pause parade';
-    viewport.tabIndex = still ? 0 : -1;
-    if (still) viewport.setAttribute('aria-label', 'Arlequin figures; scroll horizontally to see them');
-    else viewport.removeAttribute('aria-label');
-  }
-  function sizeParade() {
+    image.style.setProperty('--figure-height', `${viewportHeight}svh`);
+    image.style.setProperty('--figure-lift', `${lift}svh`);
+    image.style.setProperty('--figure-turn', `${[-6, 4, -3, 5, 2, -5, 4, -3, 3][index]}deg`);
     const density = Math.max(1, window.devicePixelRatio || 1);
-    for (const image of track.querySelectorAll('img')) {
-      image.style.setProperty('--resolution-cap', `${Number(image.dataset.sourceHeight) / density}px`);
-    }
-    // Keep a steady, unhurried pace as the figures change size across screens.
-    stage.style.setProperty('--parade-duration', `${group.getBoundingClientRect().width / (mobile.matches ? 28 : 38)}s`);
+    image.style.setProperty('--resolution-cap', `${height / density}px`);
+    visitor.append(image); track.replaceChildren(visitor);
+    image.decode().then(() => {
+      if (token !== visitToken) return;
+      const clearance = Math.ceil(image.clientHeight * .15 + 30);
+      const left = -image.clientWidth - clearance;
+      const right = window.innerWidth + clearance;
+      visitor.style.setProperty('--visit-from', `${index % 2 ? left : right}px`);
+      visitor.style.setProperty('--visit-to', `${index % 2 ? right : left}px`);
+      visitor.style.setProperty('--visit-duration', `${Math.max(9, Math.min(20, (right - left) / 140))}s`);
+      visitor.classList.add('is-crossing');
+    }).catch(() => { if (token === visitToken) clearVisit(); });
+    visitor.addEventListener('animationend', () => { if (token === visitToken) clearVisit(); }, {once:true});
+    return true;
   }
   control.addEventListener('click', () => {
-    paused = !paused;
-    if (!paused) { still = false; viewport.scrollLeft = 0; }
-    updatePlayback();
+    enabled = !enabled; updateControl();
+    if (!enabled) clearVisit(false);
+    else { nextAllowedAt = 0; requestVisit(); }
   });
   preference.addEventListener('change', () => {
-    if (preference.matches) { paused = true; still = true; updatePlayback(); }
+    if (preference.matches) { enabled = false; clearVisit(false); updateControl(); }
   });
-  document.addEventListener('visibilitychange', updatePlayback);
-  new IntersectionObserver(items => {
-    visible = items[0].isIntersecting; updatePlayback();
-  }).observe(stage);
-  new ResizeObserver(sizeParade).observe(group);
-  window.addEventListener('resize', sizeParade, {passive:true});
-  stage.hidden = false;
-  updatePlayback(); sizeParade();
+  document.addEventListener('visibilitychange', () => stage.classList.toggle('is-paused', document.hidden));
+  window.addEventListener('resize', () => {
+    if (active && (window.innerWidth !== viewportWidth || window.devicePixelRatio !== pixelRatio)) clearVisit();
+    viewportWidth = window.innerWidth; pixelRatio = window.devicePixelRatio;
+  }, {passive:true});
+  window.addEventListener('scroll', () => {
+    const threshold = Math.max(360, Math.min(650, window.innerHeight * .75));
+    scrollDistance = Math.min(threshold, scrollDistance + Math.abs(window.scrollY - lastScrollY));
+    lastScrollY = window.scrollY;
+    if (scrollDistance >= threshold) requestVisit();
+  }, {passive:true});
+  control.hidden = false;
+  updateControl();
+  return {request:requestVisit};
 }
-startParade();
+const arlequinVisits = startParade();
+function sizePortrait(image) {
+  if (!image.naturalWidth || !image.naturalHeight) return;
+  const article = image.closest('.passage');
+  const density = Math.max(1, window.devicePixelRatio || 1);
+  const sourceScale = Math.min(1,
+    (Number(image.dataset.sourceWidth) || image.naturalWidth) / image.naturalWidth,
+    (Number(image.dataset.sourceHeight) || image.naturalHeight) / image.naturalHeight);
+  article.style.setProperty('--portrait-max-width', `${image.naturalWidth * sourceScale / density}px`);
+  article.style.setProperty('--portrait-max-height', `${image.naturalHeight * sourceScale / density}px`);
+}
+window.addEventListener('resize', () => document.querySelectorAll('.author-portrait').forEach(sizePortrait), {passive:true});
 const musicData = readJSON('music.json');
 async function start() {
   const [{facets, cards: allCards, featured = []}, recordings] = await Promise.all([readJSON('content.json'), musicData.catch(() => [])]);
@@ -102,7 +132,7 @@ async function start() {
   const rendered = new Map();
   const inputs = [];
   const groups = [];
-  const pageSize = 6;
+  const pageSize = () => kind === 'featured' ? Math.max(1, cards.length) : 6;
   let currentPage = 1;
   let lastSurprise;
   const passageURL = c => `${c.collection === 'research' ? 'research.html' : './'}#${c.id}`;
@@ -125,8 +155,9 @@ async function start() {
   function readingTop() {
     byId('reading-top').focus({preventScroll:true});
     byId('reading-top').scrollIntoView({behavior:motion(), block:'start'});
+    arlequinVisits.request();
   }
-  function changedFilters() { currentPage = 1; apply(); writeURL(); }
+  function changedFilters() { currentPage = 1; apply(); writeURL(); arlequinVisits.request(); }
   function clear() { Object.values(selected).forEach(values => values.clear()); changedFilters(); }
   function filter(facet, term) {
     selected[facet].add(term); changedFilters(); readingTop();
@@ -136,15 +167,16 @@ async function start() {
   }
   function showEntry(c, updateURL = true) {
     if (!matches(c)) Object.values(selected).forEach(values => values.clear());
-    currentPage = Math.floor(cards.filter(c => matches(c)).indexOf(c) / pageSize) + 1;
+    currentPage = Math.floor(cards.filter(c => matches(c)).indexOf(c) / pageSize()) + 1;
     apply();
     if (updateURL) writeURL(c.id);
     const element = rendered.get(c.id);
     element.focus({preventScroll:true});
     element.scrollIntoView({behavior:updateURL ? motion() : 'instant', block:'start'});
+    if (updateURL) arlequinVisits.request();
   }
   function pagination(total) {
-    const pages = Math.ceil(total / pageSize);
+    const pages = Math.ceil(total / pageSize());
     for (const id of ['pages-top', 'pages-bottom']) {
       const nav = byId(id); nav.replaceChildren(); nav.hidden = pages < 2;
       if (pages < 2) continue;
@@ -165,11 +197,12 @@ async function start() {
   function apply() {
     const active = cards.filter(c => matches(c));
     const total = active.length;
-    currentPage = Math.max(1, Math.min(currentPage, Math.ceil(total / pageSize) || 1));
-    const offset = (currentPage - 1) * pageSize;
-    const visible = new Set(active.slice(offset, offset + pageSize).map(c => c.id));
+    const size = pageSize();
+    currentPage = Math.max(1, Math.min(currentPage, Math.ceil(total / size) || 1));
+    const offset = (currentPage - 1) * size;
+    const visible = new Set(active.slice(offset, offset + size).map(c => c.id));
     for (const c of cards) rendered.get(c.id).hidden = !visible.has(c.id);
-    byId('count').textContent = total ? `${offset + 1}–${Math.min(offset + pageSize, total)} of ${total} ${total === 1 ? itemName : plural}` : `0 ${plural}`;
+    byId('count').textContent = kind === 'featured' ? `${total} ${total === 1 ? itemName : plural}` : total ? `${offset + 1}–${Math.min(offset + size, total)} of ${total} ${total === 1 ? itemName : plural}` : `0 ${plural}`;
     pagination(total);
     const index = byId('entry-index'); index.replaceChildren();
     const prompt = node('option', total ? 'Choose a writer or work…' : 'No matching entries'); prompt.value = ''; index.append(prompt);
@@ -213,6 +246,10 @@ async function start() {
     article.id = c.id; article.tabIndex = -1;
     if (c.portrait?.src) {
       const portrait = node('img', undefined, 'author-portrait');
+      if (c.portrait.source_width) portrait.dataset.sourceWidth = c.portrait.source_width;
+      if (c.portrait.source_height) portrait.dataset.sourceHeight = c.portrait.source_height;
+      if (c.portrait.kind && c.portrait.kind !== 'portrait') portrait.classList.add('entry-art', c.portrait.kind);
+      portrait.addEventListener('load', () => sizePortrait(portrait));
       portrait.src = c.portrait.src; portrait.alt = c.portrait.alt || `Portrait of ${c.author}`;
       portrait.loading = 'lazy'; portrait.decoding = 'async';
       portrait.style.setProperty('--portrait-turn', `${[-3, 2, -1, 4][allCards.indexOf(c) % 4]}deg`);
@@ -280,8 +317,8 @@ async function start() {
     }
     credits.append(node('p', 'Parade cutouts: backgrounds removed, some with AI assistance.'));
     if (portraits.size) {
-      credits.append(node('h3', 'Portraits'));
-      credits.append(node('p', 'Portrait cutouts use AI-assisted background removal. Original images and licenses are linked below.'));
+      credits.append(node('h3', 'Entry images'));
+      credits.append(node('p', 'Portrait cutouts use AI-assisted background removal. Book covers and article pages are reproduced as previews. Sources and image rights are linked below.'));
       for (const {portrait, names} of portraits.values()) {
         const credit = node('p');
         credit.append(node('strong', [...names].join(', ')), document.createTextNode(' · '));
@@ -375,6 +412,7 @@ async function start() {
     showEntry(c);
   }
   byId('surprise').addEventListener('click', surprise);
+  let followedHash = false;
   function followHash() {
     const target = indexed.get(location.hash.slice(1));
     const params = new URL(location.href).searchParams;
@@ -387,6 +425,8 @@ async function start() {
     const page = Number(params.get('page'));
     currentPage = Number.isSafeInteger(page) && page > 0 ? page : 1;
     apply();
+    if (followedHash) arlequinVisits.request();
+    followedHash = true;
     const c = indexed.get(location.hash.slice(1));
     if (!c) return;
     requestAnimationFrame(() => showEntry(c, false));

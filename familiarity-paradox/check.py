@@ -29,6 +29,7 @@ for card in cards:
         assert all(t in vocabulary[facet] for t in terms), f'{card["id"]}: unknown tag'
     assert all(card['tags'].get(f) for f in ('era', 'domain', 'geography')), f'{card["id"]}: unpopulated facet'
     if card.get('track'): assert card['track'] in track_ids, card['id']
+    assert card.get('portrait'), f'{card["id"]}: every entry needs an image'
     if portrait := card.get('portrait'):
         assert (ROOT / portrait['src']).is_file(), f'{card["id"]}: missing portrait file'
         assert all(portrait.get(key) for key in ('alt', 'credit', 'source_url', 'license', 'license_url')), f'{card["id"]}: incomplete portrait attribution'
