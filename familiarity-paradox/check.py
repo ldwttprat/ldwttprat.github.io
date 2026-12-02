@@ -17,6 +17,12 @@ assert isinstance(featured, list) and all(isinstance(ident, str) for ident in fe
 assert len(featured) == len(set(featured)), 'Duplicate featured IDs'
 assert all(ident in ids for ident in featured), 'Unknown featured entry'
 assert len(track_ids) == len(music), 'Duplicate recording IDs'
+# The Inclusive AI Lab blog post (published December 2026) links to these entries
+# by #id. Never rename or remove them, or the post's links land on the wrong page.
+BLOG_LINKED = {'lugones', 'nietzsche', 'eco', 'tawada', 'mahmood', 'lewis',
+               'behn-just-as-tis-here', 'chikamatsu-skin-thin', 'weizenbaum-eliza-secretary'}
+assert BLOG_LINKED <= ids, f'Blog-linked entries missing: {sorted(BLOG_LINKED - ids)}'
+assert all(c['collection'] == 'passages' for c in cards if c['id'] in BLOG_LINKED), 'Blog-linked entries must stay on the passages page'
 for card in cards:
     for key in ('id', 'author', 'quote', 'context', 'work', 'citation', 'url', 'date', 'country', 'short_background'):
         assert card.get(key), f'{card["id"]}: missing {key}'

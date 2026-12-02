@@ -38,7 +38,7 @@ Run `python3 familiarity-paradox/check.py` to catch invalid tags, broken interna
 
 ## Reader suggestions
 
-The “Suggest an entry” link opens the repository’s public GitHub issue form. Readers need a GitHub account. The form asks for work/author, a source, and the connection to familiarity. It does not automatically add an entry. Review suggestions in the repository’s Issues tab and vet the original before adding a card. The form is defined in `.github/ISSUE_TEMPLATE/suggest-familiarity-entry.yml`.
+The “Suggest an entry” link opens a Google Form, “Familiarity Paradox suggestions,” in Lindsey’s Drive (edit: https://docs.google.com/forms/d/1lVheAvwC2NsVV6lP_BlMoq2_Z0RVQzY93b8ZTnq99_I/edit). Readers need no account, and the form collects no email addresses. Only “Work and author” is required; source, why it belongs, and other context are optional. Suggestions arrive privately in the form’s Responses tab and are never added automatically. Vet the original before adding a card. The older GitHub issue form in `.github/ISSUE_TEMPLATE/suggest-familiarity-entry.yml` is no longer linked from the site.
 
 ## Presentation notes
 
