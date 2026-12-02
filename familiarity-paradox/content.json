@@ -3928,7 +3928,7 @@
       ],
       "research_kind": "related",
       "setting": "Research review; no participants of its own",
-      "country": "United Kingdom / Denmark",
+      "country": "Research review · United Kingdom (lead author’s institution at publication)",
       "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/",
       "portrait": {
         "alt": "Opening page of “On Cuteness: Unlocking the Parental Brain and Beyond.”",
@@ -3939,7 +3939,9 @@
         "src": "assets/studies/kringelbach.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United Kingdom / Denmark",
+      "lead_institution": "University of Oxford, UK · Aarhus University, Denmark"
     },
     {
       "id": "zebrowitz",
@@ -3973,7 +3975,7 @@
       ],
       "research_kind": "related",
       "setting": "Research review; no participants of its own",
-      "country": "United States",
+      "country": "Research review · United States (lead author’s institution at publication)",
       "background_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/",
       "portrait": {
         "src": "assets/studies/zebrowitz.jpg",
@@ -3984,7 +3986,9 @@
         "license_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "Brandeis University, US"
     },
     {
       "id": "reber",
@@ -4007,7 +4011,6 @@
           "mind-behavior"
         ],
         "geography": [
-          "europe",
           "north-america"
         ],
         "gender": [
@@ -4019,7 +4022,7 @@
       ],
       "research_kind": "related",
       "setting": "University of Michigan undergraduates, United States",
-      "country": "France / Switzerland",
+      "country": "United States",
       "background_url": "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf",
       "portrait": {
         "alt": "Opening page of “Effects of Perceptual Fluency on Affective Judgments.”",
@@ -4030,7 +4033,9 @@
         "src": "assets/studies/reber.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "France / Switzerland",
+      "lead_institution": "Dijon, France · Bern, Switzerland"
     },
     {
       "id": "hasher-referential-validity",
@@ -4076,7 +4081,9 @@
         "src": "assets/studies/hasher-referential-validity.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "Temple University, US"
     },
     {
       "id": "fazio-knowledge",
@@ -4120,7 +4127,9 @@
         "src": "assets/studies/fazio-knowledge.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "Duke University, US"
     },
     {
       "id": "zajonc-mere-exposure",
@@ -4164,7 +4173,9 @@
         "src": "assets/studies/zajonc-mere-exposure.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "University of Michigan, US"
     },
     {
       "id": "mourey-cultural-fluency",
@@ -4198,7 +4209,7 @@
       "authorship": "lead",
       "research_kind": "related",
       "setting": "Participants in the United States and Hong Kong",
-      "country": "United States",
+      "country": "United States · Hong Kong",
       "background_url": "https://doi.org/10.1521/soco.2015.33.4.308",
       "portrait": {
         "alt": "Opening page of “Consequences of Cultural Fluency.”",
@@ -4209,7 +4220,9 @@
         "src": "assets/studies/mourey-cultural-fluency.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "DePaul University, US"
     },
     {
       "id": "moulin-jamais-vu",
@@ -4242,7 +4255,7 @@
       "authorship": "lead",
       "research_kind": "related",
       "setting": "Students and volunteers in Leeds, United Kingdom, writing English words",
-      "country": "France",
+      "country": "United Kingdom",
       "background_url": "https://doi.org/10.1080/09658211.2020.1727519",
       "portrait": {
         "alt": "Opening page of “The the the the Induction of Jamais Vu in the Laboratory: Word Alienation and Semantic Satiation.”",
@@ -4253,7 +4266,9 @@
         "src": "assets/studies/moulin-jamais-vu.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "France",
+      "lead_institution": "Université Grenoble Alpes, France"
     },
     {
       "id": "lin",
@@ -4277,7 +4292,6 @@
           "mind-behavior"
         ],
         "geography": [
-          "north-america",
           "asia"
         ],
         "gender": [
@@ -4289,7 +4303,7 @@
       ],
       "research_kind": "related",
       "setting": "Content moderators mostly in India and the Philippines, with public samples in both countries",
-      "country": "United States",
+      "country": "India · Philippines",
       "background_url": "https://doi.org/10.1093/pnasnexus/pgae481",
       "portrait": {
         "alt": "Opening page of “Accuracy Prompts Protect Professional Content Moderators from the Illusory Truth Effect.”",
@@ -4300,7 +4314,9 @@
         "src": "assets/studies/lin.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "MIT & Cornell, US"
     },
     {
       "id": "ahmed-2024-deepfakes",
@@ -4324,8 +4340,8 @@
           "mind-behavior"
         ],
         "geography": [
-          "asia",
-          "north-america"
+          "north-america",
+          "asia"
         ],
         "gender": [
           "men"
@@ -4336,7 +4352,7 @@
       ],
       "research_kind": "ai",
       "setting": "Online survey in the United States, China, Singapore, Indonesia, Malaysia, the Philippines, Thailand, and Vietnam",
-      "country": "Singapore",
+      "country": "United States · China · Singapore · Indonesia · Malaysia · Philippines · Thailand · Vietnam",
       "background_url": "https://doi.org/10.1080/08838151.2024.2410783",
       "portrait": {
         "src": "assets/studies/ahmed-2024-deepfakes.jpg",
@@ -4347,7 +4363,9 @@
         "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "Singapore",
+      "lead_institution": "Nanyang Technological University, Singapore"
     },
     {
       "id": "grinfeld-ai-images",
@@ -4371,7 +4389,6 @@
           "mind-behavior"
         ],
         "geography": [
-          "asia",
           "europe",
           "north-america"
         ],
@@ -4384,7 +4401,7 @@
       ],
       "research_kind": "ai",
       "setting": "Online participants in the United Kingdom and United States, in English",
-      "country": "Israel",
+      "country": "United Kingdom · United States",
       "background_url": "https://doi.org/10.1037/xlm0001505",
       "portrait": {
         "alt": "Opening page of “Registered Report: Does Repetition Increase the Credibility of AI-Generated Images?.”",
@@ -4395,7 +4412,9 @@
         "src": "assets/studies/grinfeld-ai-images.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "Israel",
+      "lead_institution": "Tel Aviv University, Israel"
     },
     {
       "id": "kramer-ai-faces",
@@ -4430,7 +4449,7 @@
       ],
       "research_kind": "ai",
       "setting": "Online participants; countries not reported",
-      "country": "United Kingdom",
+      "country": "Participants’ countries not reported · United Kingdom (lead author’s institution at publication)",
       "background_url": "https://onlinelibrary.wiley.com/doi/10.1002/acp.70229",
       "portrait": {
         "alt": "Opening page of “No Evidence of Repeated Exposure Increasing the Perceived Realism of Real and AI-Generated Faces.”",
@@ -4441,7 +4460,9 @@
         "src": "assets/studies/kramer-ai-faces.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United Kingdom",
+      "lead_institution": "University of Lincoln, UK"
     },
     {
       "id": "dash-ai-paraphrases",
@@ -4487,7 +4508,9 @@
         "src": "assets/studies/dash-ai-paraphrases.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "University of Washington, US"
     },
     {
       "id": "nandi",
@@ -4533,7 +4556,9 @@
         "src": "assets/studies/nandi.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "India",
+      "lead_institution": "IISER Kolkata, India"
     },
     {
       "id": "fang",
@@ -4577,7 +4602,9 @@
         "src": "assets/studies/fang.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "China",
+      "lead_institution": "Shanghai International Studies University, China"
     },
     {
       "id": "otis",
@@ -4601,7 +4628,6 @@
           "mind-behavior"
         ],
         "geography": [
-          "north-america",
           "africa"
         ],
         "gender": [
@@ -4613,7 +4639,7 @@
       ],
       "research_kind": "ai",
       "setting": "640 entrepreneurs across Kenya, advised over WhatsApp",
-      "country": "United States",
+      "country": "Kenya",
       "background_url": "https://doi.org/10.1287/mnsc.2024.06909",
       "portrait": {
         "alt": "Opening page of “The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya.”",
@@ -4624,7 +4650,9 @@
         "src": "assets/studies/otis.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "UC Berkeley, US"
     },
     {
       "id": "agarwal-western-styles",
@@ -4646,8 +4674,8 @@
           "mind-behavior"
         ],
         "geography": [
-          "north-america",
-          "asia"
+          "asia",
+          "north-america"
         ],
         "gender": []
       },
@@ -4658,7 +4686,7 @@
       "authorship": "lead",
       "research_kind": "ai",
       "setting": "118 online participants in India and the United States, writing in English",
-      "country": "United States",
+      "country": "India · United States",
       "background_url": "https://doi.org/10.1145/3706598.3713564",
       "portrait": {
         "alt": "Opening page of “AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances.”",
@@ -4669,7 +4697,9 @@
         "src": "assets/studies/agarwal-western-styles.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "Cornell University, US"
     },
     {
       "id": "kidd-birhane-beliefs",
@@ -4704,7 +4734,7 @@
       "authorship": "lead",
       "research_kind": "ai",
       "setting": "Commentary; no participants of its own",
-      "country": "United States",
+      "country": "Commentary · United States (lead author’s institution at publication)",
       "background_url": "https://doi.org/10.1126/science.adi0248",
       "portrait": {
         "alt": "Opening page of “How AI Can Distort Human Beliefs.”",
@@ -4715,7 +4745,9 @@
         "src": "assets/studies/kidd-birhane-beliefs.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "UC Berkeley, US"
     },
     {
       "id": "basoah-not-like-us",
@@ -4762,7 +4794,9 @@
         "src": "assets/studies/basoah-not-like-us.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "University of Washington, US"
     },
     {
       "id": "whelan-carlon-verisimilitude",
@@ -4797,7 +4831,7 @@
       ],
       "research_kind": "ai",
       "setting": "An English-language Reddit community",
-      "country": "Australia",
+      "country": "English-language Reddit community · Australia (lead author’s institution at publication)",
       "background_url": "https://doi.org/10.1177/20539517261506960",
       "portrait": {
         "src": "assets/studies/whelan-carlon-verisimilitude.jpg",
@@ -4808,7 +4842,9 @@
         "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "Australia",
+      "lead_institution": "Queensland University of Technology, Australia"
     },
     {
       "id": "sand-ploughmans-chant",
@@ -5008,8 +5044,7 @@
           "society"
         ],
         "geography": [
-          "asia",
-          "north-america"
+          "asia"
         ],
         "gender": [
           "women"
@@ -5022,7 +5057,7 @@
       "authorship": "lead",
       "research_kind": "ai",
       "setting": "36 participants in Pakistan, India, and Bangladesh, in two-part focus groups",
-      "country": "United States",
+      "country": "Pakistan · India · Bangladesh",
       "background_url": "https://doi.org/10.1145/3593013.3594016",
       "portrait": {
         "alt": "Opening page of “AI’s Regimes of Representation: A Community-centered Study of Text-to-Image Models in South Asia.”",
@@ -5033,7 +5068,9 @@
         "src": "assets/studies/qadri-cultural-defaults.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "Google Research, US"
     },
     {
       "id": "johnson-cultural-artifacts",
@@ -5057,8 +5094,7 @@
         ],
         "geography": [
           "europe",
-          "asia",
-          "north-america"
+          "asia"
         ],
         "gender": [
           "women"
@@ -5071,7 +5107,7 @@
       "authorship": "lead",
       "research_kind": "ai",
       "setting": "Workshops with 10 blind and low-vision participants in the UK and 17 residents of Kerala and Tamil Nadu, India",
-      "country": "United Kingdom / United States",
+      "country": "United Kingdom · India",
       "background_url": "https://doi.org/10.1145/3805689.3812222",
       "portrait": {
         "alt": "Opening page of “Evaluating AI-Generated Images of Cultural Artifacts with Community-Informed Rubrics.”",
@@ -5082,7 +5118,9 @@
         "src": "assets/studies/johnson-cultural-artifacts.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United Kingdom / United States",
+      "lead_institution": "Microsoft Research, UK · Carnegie Mellon University, US"
     },
     {
       "id": "mack-disability-tropes",
@@ -5118,7 +5156,7 @@
       "authorship": "lead",
       "research_kind": "ai",
       "setting": "25 disabled participants in the United States and Canada, in eight focus groups",
-      "country": "United States",
+      "country": "United States · Canada",
       "background_url": "https://doi.org/10.1145/3613904.3642166",
       "portrait": {
         "alt": "Opening page of ““They only care to show us the wheelchair”: Disability Representation in Text-to-Image AI Models.”",
@@ -5129,7 +5167,9 @@
         "src": "assets/studies/mack-disability-tropes.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "United States",
+      "lead_institution": "University of Washington, US"
     },
     {
       "id": "weinberg-aac-voices",
@@ -5153,7 +5193,9 @@
         ],
         "geography": [
           "north-america",
-          "latin-america-caribbean"
+          "latin-america-caribbean",
+          "oceania",
+          "europe"
         ],
         "gender": [
           "men"
@@ -5166,7 +5208,7 @@
       "authorship": "lead",
       "research_kind": "ai",
       "setting": "A survey of 53 AAC users in eight countries and interviews with six; the passage concerns two Argentine interviewees",
-      "country": "Argentina / United States",
+      "country": "United States · Argentina · Australia · Brazil · United Kingdom · Spain · Canada · Mexico",
       "background_url": "https://arxiv.org/abs/2605.24337",
       "portrait": {
         "alt": "Opening page of “Me, Myself, and My Voice: Exploring Cultural and Linguistic Identity in AAC AI-generated Voices.”",
@@ -5177,7 +5219,9 @@
         "src": "assets/studies/weinberg-aac-voices.png",
         "modified": false,
         "kind": "study-preview"
-      }
+      },
+      "author_country": "Argentina / United States",
+      "lead_institution": "Cornell Tech, US"
     }
   ],
   "featured": [

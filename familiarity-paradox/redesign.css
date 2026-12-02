@@ -400,3 +400,8 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
 @media screen and (min-width:521px) and (max-height:820px) {
   .hero h1 { font-size:clamp(4rem,min(13.5vw,21vh),15rem) }
 }
+
+/* The writer/work chooser uses the title’s typeface (Lindsey, 2 December). Browsers may still draw the open list in the system font. */
+.collection-explore .entry-index { font-family:'Inter Tight',var(--sans); font-weight:700; font-size:1.125rem; letter-spacing:-.02em }
+.collection-explore .entry-index option,.collection-explore .entry-index optgroup { font-family:'Inter Tight',var(--sans) }
+@media (max-width:520px) { .collection-explore .entry-index { font-size:1rem } }

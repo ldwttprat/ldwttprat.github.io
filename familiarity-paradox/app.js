@@ -321,7 +321,8 @@ async function start() {
   function renderFacets() {
   for (const f of facets) {
     const detail = node('details', undefined, 'facet');
-    detail.append(node('summary', f.label));
+    // On the studies page, places are where each study was done (Lindsey, 2 December).
+    detail.append(node('summary', f.id === 'geography' && document.body.dataset.collection === 'research' ? 'Where studied' : f.label));
     const options = node('div', undefined, 'facet-options');
     for (const [term, label] of Object.entries(f.terms)) {
       if (!filterCards().some(c => tagsFor(c, f.id).includes(term))) continue;
@@ -375,6 +376,7 @@ async function start() {
     article.append(actions);
     const source = node('details', undefined, 'source-note'); source.append(node('summary', 'Sources'));
     const citation = node('p'); citation.append(node('cite', c.work), document.createTextNode(`. ${c.citation}`)); source.append(citation);
+    if (c.collection === 'research' && c.lead_institution) source.append(node('p', `Lead author’s institution at publication: ${c.lead_institution}`));
     const background = node('p'); background.append(link('Explore further', c.background_url || c.url)); source.append(background);
     article.append(source);
     rendered.set(c.id, article); return article;
