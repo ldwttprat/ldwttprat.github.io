@@ -14,7 +14,16 @@ function describeOutsideLink(anchor) {
   anchor.setAttribute('aria-describedby', 'new-tab-note');
   if (!anchor.title) anchor.title = 'Opens in a new tab';
   if (anchor.textContent.trim() && !anchor.textContent.includes('↗') && !anchor.querySelector('img,.external-link-mark')) {
-    const mark = node('span', ' ↗', 'external-link-mark'); mark.setAttribute('aria-hidden', 'true'); anchor.append(mark);
+    const mark = node('span', ' ↗', 'external-link-mark'); mark.setAttribute('aria-hidden', 'true');
+    // Keep the arrow with the link's last word so it never starts a line on its own.
+    const last = anchor.lastChild;
+    const words = last && last.nodeType === Node.TEXT_NODE ? last.textContent.match(/^(.*\s)?(\S+)(\s*)$/s) : null;
+    if (words) {
+      const tail = node('span', undefined, 'link-tail');
+      tail.append(words[2], mark);
+      last.textContent = words[1] || '';
+      anchor.append(tail);
+    } else anchor.append(mark);
   }
 }
 const link = (text, href) => {
@@ -72,6 +81,7 @@ function startParade() {
     ['profile', 1280, 1610, .98, 3], ['puppet', 754, 2084, 1, -2],
     ['caylus', 1233, 1275, .92, 2]
   ];
+  let paused = false;
   let enabled = !preference.matches;
   let active = false;
   let nextAllowedAt = 0;
@@ -147,7 +157,7 @@ function startParade() {
     return true;
   }
   preference.addEventListener('change', () => {
-    enabled = !preference.matches;
+    enabled = !preference.matches && !paused;
     if (!enabled) clearVisit(false);
   });
   document.addEventListener('visibilitychange', () => stage.classList.toggle('is-paused', document.hidden));
@@ -164,7 +174,11 @@ function startParade() {
     if (scrollDistance >= threshold) requestVisit();
   }, {passive:true});
   document.body.classList.toggle('at-hero', heroIsVisible());
-  return {request:requestVisit};
+  function setPaused(value) {
+    paused = value; enabled = !preference.matches && !paused;
+    if (!enabled) clearVisit(false);
+  }
+  return {request:requestVisit, setPaused};
 }
 const arlequinVisits = startParade();
 function sizePortrait(image) {
@@ -604,3 +618,47 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   }, {threshold:.5});
   numberObserver.observe(byId('collection-size'));
 }
+
+// Center the hero bust on “paradox” at desktop widths; the image otherwise hugs the window edge.
+function alignHeroFigure() {
+  const image = document.querySelector('.hero-animation');
+  const word = document.querySelector('.title-script');
+  if (!image || !word) return;
+  if (window.innerWidth <= 520) { image.style.removeProperty('left'); image.style.removeProperty('right'); return; }
+  const frame = image.closest('.hero-figure').getBoundingClientRect();
+  const range = document.createRange(); range.selectNodeContents(word);
+  const text = range.getBoundingClientRect();
+  const width = image.getBoundingClientRect().width;
+  // The porcelain sits slightly left of center within the animation frame.
+  image.style.left = `${(text.left + text.right) / 2 - frame.left - width * .48}px`;
+  image.style.right = 'auto';
+}
+alignHeroFigure();
+document.fonts.ready.then(alignHeroFigure);
+document.querySelector('.hero-animation')?.addEventListener('load', alignHeroFigure);
+window.addEventListener('resize', alignHeroFigure, {passive:true});
+
+// One quiet footer control stops every animation: the hero bust, the parade, and the name band.
+(function setupMotionToggle() {
+  const toggle = byId('motion-toggle');
+  if (!toggle) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const hero = document.querySelector('.hero-animation');
+  const moving = hero ? hero.getAttribute('src') : '';
+  let paused = false;
+  try { paused = localStorage.getItem('familiarity-motion') === 'paused'; } catch (error) { /* storage unavailable */ }
+  const apply = () => {
+    document.documentElement.classList.toggle('motion-paused', paused);
+    toggle.hidden = reduce.matches;
+    toggle.textContent = paused ? 'Play motion' : 'Pause motion';
+    if (hero) hero.src = paused ? 'assets/arlequin-hero-still.png' : moving;
+    arlequinVisits.setPaused(paused);
+  };
+  toggle.addEventListener('click', () => {
+    paused = !paused;
+    try { localStorage.setItem('familiarity-motion', paused ? 'paused' : 'playing'); } catch (error) { /* storage unavailable */ }
+    apply();
+  });
+  reduce.addEventListener('change', apply);
+  apply();
+})();

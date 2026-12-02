@@ -337,9 +337,13 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
 .hero-figure img.hero-animation { top:2%; right:0; height:145%; animation:none }
 @media (max-width:520px) { .hero-figure img.hero-animation { top:6%; right:-18vw; height:125% } }
 
-@media (prefers-reduced-motion:reduce) {
-  .hero-figure img.hero-animation { top:-9%; right:-3vw; height:126% }
-}
-@media (prefers-reduced-motion:reduce) and (max-width:520px) {
-  .hero-figure img.hero-animation { top:0; right:-40vw; height:110% }
-}
+/* The reduced-motion still is the animation's first frame, so it keeps the same framing. */
+
+/* Outside-link arrows stay with the last word. */
+.link-tail { white-space:nowrap }
+
+/* A quiet text control beside the footer disclosures, not another floating button. */
+.motion-toggle { flex:none; display:inline-flex; align-items:center; min-height:44px; margin:0; padding:10px 0; border:0; background:none; color:#000; font-family:var(--sans); font-size:.875rem; text-decoration:underline; text-decoration-color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; cursor:pointer; white-space:nowrap }
+.motion-toggle:hover { color:var(--accent) }
+.motion-toggle[hidden] { display:none }
+.motion-paused .name-track,.motion-paused .parade-track * { animation-play-state:paused }
