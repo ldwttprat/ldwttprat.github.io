@@ -357,3 +357,11 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
   .hero h1 { font-size:17vw }
   .hero h1 .title-script { font-size:1em }
 }
+
+/* Upright “paradox” and a centered title block, so the title and the bust sit together in the middle of the hero
+   instead of against the right edge (Lindsey, 2 December). app.js centers the bust on “paradox”. */
+.hero h1 .title-script { font-style:normal }
+@media screen and (min-width:521px) {
+  .hero h1 { width:fit-content; max-width:none; margin-left:auto; margin-right:auto; padding-left:0; padding-right:0 }
+  .hero h1 .title-script { text-align:right; padding-right:0 }
+}

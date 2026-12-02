@@ -620,6 +620,9 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
 }
 
 // Center the hero bust on “paradox” at desktop widths; the image otherwise hugs the window edge.
+const HERO_LEFT_EDGE = [.636, .2, .16, .138, .124, .124, .124, .129, .142, .116, .104, .104, .131, .173, .173, .198,
+  .096, .076, .069, .06, .051, .049, .051, .071, .1, .122, .147, .164, .176, .193, .207, .22, .227, .231, .238, .26,
+  .278, .291, .298, .304];
 function alignHeroFigure() {
   const image = document.querySelector('.hero-animation');
   const word = document.querySelector('.title-script');
@@ -630,7 +633,20 @@ function alignHeroFigure() {
   const text = range.getBoundingClientRect();
   const width = image.getBoundingClientRect().width;
   // The porcelain sits slightly left of center within the animation frame.
-  image.style.left = `${(text.left + text.right) / 2 - frame.left - width * .48}px`;
+  let left = (text.left + text.right) / 2 - frame.left - width * .48;
+  // On smaller screens, nudge right only as far as needed to keep the bust clear of the opening sentence.
+  // HERO_LEFT_EDGE is the bust's leftmost opaque point in 40 horizontal bands, taken across every animation frame.
+  const prelude = document.querySelector('.hero-prelude');
+  if (prelude) {
+    const imageBox = image.getBoundingClientRect();
+    const words = document.createRange(); words.selectNodeContents(prelude);
+    const sentence = words.getBoundingClientRect();
+    const band = y => Math.min(39, Math.max(0, Math.floor((y - imageBox.top) / imageBox.height * 40)));
+    let edge = 1;
+    for (let b = band(sentence.top); b <= band(sentence.bottom); b += 1) edge = Math.min(edge, HERO_LEFT_EDGE[b]);
+    left = Math.max(left, sentence.right - frame.left + 28 - width * edge);
+  }
+  image.style.left = `${left}px`;
   image.style.right = 'auto';
 }
 alignHeroFigure();
