@@ -371,3 +371,8 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
   .hero { align-items:start }
   .hero h1 { align-self:start; margin-top:clamp(20px,4.5vh,56px); font-size:clamp(4rem,min(18.5vw,30vh),18.5rem) }
 }
+
+/* A slightly smaller opening sentence, and a drawn dropdown arrow with room on the right (Lindsey, 2 December). */
+.hero-prelude { font-size:clamp(1.25rem,1.9vw,1.75rem) }
+.collection-explore .entry-index { appearance:none; -webkit-appearance:none; padding-right:56px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 22px center; background-size:14px 9px }
+@media (max-width:520px) { .collection-explore .entry-index { padding-right:44px; background-position:right 16px center } }

@@ -632,8 +632,12 @@ function alignHeroFigure() {
   const range = document.createRange(); range.selectNodeContents(word);
   const text = range.getBoundingClientRect();
   const width = image.getBoundingClientRect().width;
-  // The porcelain sits slightly left of center within the animation frame.
-  let left = (text.left + text.right) / 2 - frame.left - width * .48;
+  // Line the bust up with the red writer/work box below when that box sits in the right-hand column (Lindsey, 2 December);
+  // otherwise center it on “paradox”. The porcelain sits slightly left of center within the animation frame.
+  const explore = document.querySelector('.collection-explore')?.getBoundingClientRect();
+  const target = explore && explore.width && (explore.left + explore.right) / 2 > window.innerWidth * .55
+    ? (explore.left + explore.right) / 2 : (text.left + text.right) / 2;
+  let left = target - frame.left - width * .48;
   // On smaller screens, nudge right only as far as needed to keep the bust clear of the opening sentence.
   // HERO_LEFT_EDGE is the bust's leftmost opaque point in 40 horizontal bands, taken across every animation frame.
   const prelude = document.querySelector('.hero-prelude');
