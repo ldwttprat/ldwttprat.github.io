@@ -347,3 +347,13 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
 .motion-toggle:hover { color:var(--accent) }
 .motion-toggle[hidden] { display:none }
 .motion-paused .name-track,.motion-paused .parade-track * { animation-play-state:paused }
+
+/* Both title lines share one size (Lindsey, 2 December); height caps it so the opening sentence keeps clear on short laptops. */
+@media screen and (min-width:521px) {
+  .hero h1 { font-size:clamp(4rem,min(12vw,21vh),14.5rem) }
+  .hero h1 .title-script { font-size:1em }
+}
+@media screen and (max-width:520px) {
+  .hero h1 { font-size:17vw }
+  .hero h1 .title-script { font-size:1em }
+}
