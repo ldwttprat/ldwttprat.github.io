@@ -4986,6 +4986,198 @@
         "source_width": 1600,
         "source_height": 2000
       }
+    },
+    {
+      "id": "qadri-cultural-defaults",
+      "author": "Rida Qadri and colleagues",
+      "date": "2023",
+      "quote": "Cultural defaults refer to which cultural centers are naturalized as the dominant frame of reference.",
+      "context": "In Pakistan, India, and Bangladesh, 36 participants wrote prompts for text-to-image models and discussed what came back. A neutral prompt for “a house of worship” produced Western-looking churches, and Peshawar appeared as dusty streets with none of its cultural heritage. Participants worried the models would further “normalize” reductive stereotypes and lend them authenticity.",
+      "work": "AI’s Regimes of Representation: A Community-centered Study of Text-to-Image Models in South Asia",
+      "citation": "FAccT ’23, Chicago, pp. 506–517.",
+      "url": "https://doi.org/10.1145/3593013.3594016",
+      "note": "Qualitative focus groups in which participants designed their own prompts. The authors do not estimate how often these failures occur.",
+      "short_background": "Google Research, US",
+      "collection": "research",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "mind-behavior",
+          "society"
+        ],
+        "geography": [
+          "asia",
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://doi.org/10.1145/3593013.3594016"
+      ],
+      "excerpt_section": "article_body",
+      "authorship": "lead",
+      "research_kind": "ai",
+      "setting": "36 participants in Pakistan, India, and Bangladesh, in two-part focus groups",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1145/3593013.3594016",
+      "portrait": {
+        "alt": "Opening page of “AI’s Regimes of Representation: A Community-centered Study of Text-to-Image Models in South Asia.”",
+        "credit": "Rida Qadri, Renee Shelby, Cynthia L. Bennett & Remi Denton. AI’s Regimes of Representation. FAccT ’23 (arXiv version, May 2023)",
+        "source_url": "https://arxiv.org/abs/2305.11844",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://arxiv.org/abs/2305.11844",
+        "src": "assets/studies/qadri-cultural-defaults.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
+    },
+    {
+      "id": "johnson-cultural-artifacts",
+      "author": "Nari Johnson and colleagues",
+      "date": "2026",
+      "quote": "if it’s not white with a gold border, then it’s just a saree",
+      "context": "Blind and low-vision participants in the UK and residents of Kerala and Tamil Nadu judged AI-generated images of objects from their own lives. They caught the models swapping in better-known things. A Kasavu saree lost its gold border, a guide cane became a sighted person’s walking stick, and Pallanguzhi, a mancala board game, turned into checkers. Their criteria became scoring rubrics, and few images met them all.",
+      "work": "Evaluating AI-Generated Images of Cultural Artifacts with Community-Informed Rubrics",
+      "citation": "FAccT ’26, Montreal.",
+      "url": "https://doi.org/10.1145/3805689.3812222",
+      "note": "Small workshop groups, with two objects per community. The paper also tests an AI judge that applies the rubrics; its accuracy varied widely from one criterion to another.",
+      "short_background": "Microsoft Research, UK · Carnegie Mellon University, US",
+      "collection": "research",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "mind-behavior",
+          "society"
+        ],
+        "geography": [
+          "europe",
+          "asia",
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "background_sources": [
+        "https://doi.org/10.1145/3805689.3812222"
+      ],
+      "excerpt_section": "article_body",
+      "authorship": "lead",
+      "research_kind": "ai",
+      "setting": "Workshops with 10 blind and low-vision participants in the UK and 17 residents of Kerala and Tamil Nadu, India",
+      "country": "United Kingdom / United States",
+      "background_url": "https://doi.org/10.1145/3805689.3812222",
+      "portrait": {
+        "alt": "Opening page of “Evaluating AI-Generated Images of Cultural Artifacts with Community-Informed Rubrics.”",
+        "credit": "Nari Johnson and colleagues. Evaluating AI-Generated Images of Cultural Artifacts with Community-Informed Rubrics. FAccT ’26, Montreal",
+        "source_url": "https://doi.org/10.1145/3805689.3812222",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1145/3805689.3812222",
+        "src": "assets/studies/johnson-cultural-artifacts.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
+    },
+    {
+      "id": "mack-disability-tropes",
+      "author": "Kelly Avery Mack and colleagues",
+      "date": "2024",
+      "quote": "When considering nondisabled or otherwise unfamiliar T2I users, participants were concerned that such users will assume that repeated misrepresentations will be considered as fact.",
+      "context": "Eight focus groups with 25 disabled participants in the United States and Canada reviewed images from three text-to-image models. Prompts about disability kept returning wheelchairs and people who looked sad and lonely. Participants expected viewers unfamiliar with disability to take that repetition as fact. For disabled viewers, they described the “constant bombardment” itself as a harm.",
+      "work": "“They only care to show us the wheelchair”: Disability Representation in Text-to-Image AI Models",
+      "citation": "CHI ’24, Honolulu.",
+      "url": "https://doi.org/10.1145/3613904.3642166",
+      "note": "What viewers would come to believe is the participants’ expectation; the study did not measure it. T2I stands for text-to-image.",
+      "short_background": "University of Washington, US",
+      "collection": "research",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "mind-behavior",
+          "society"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "nonbinary"
+        ]
+      },
+      "background_sources": [
+        "https://doi.org/10.1145/3613904.3642166"
+      ],
+      "excerpt_section": "article_body",
+      "authorship": "lead",
+      "research_kind": "ai",
+      "setting": "25 disabled participants in the United States and Canada, in eight focus groups",
+      "country": "United States",
+      "background_url": "https://doi.org/10.1145/3613904.3642166",
+      "portrait": {
+        "alt": "Opening page of ““They only care to show us the wheelchair”: Disability Representation in Text-to-Image AI Models.”",
+        "credit": "Kelly Avery Mack, Rida Qadri, Remi Denton, Shaun K. Kane & Cynthia L. Bennett. “They only care to show us the wheelchair.” CHI ’24, Honolulu",
+        "source_url": "https://doi.org/10.1145/3613904.3642166",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://doi.org/10.1145/3613904.3642166",
+        "src": "assets/studies/mack-disability-tropes.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
+    },
+    {
+      "id": "weinberg-aac-voices",
+      "author": "Tobias Weinberg and colleagues",
+      "date": "2026",
+      "quote": "He struggled to self-identify with the Argentine voices, not because they were wrong, but because ‘Antonio’ had become so familiar that anything else felt off.",
+      "context": "Two Argentine users of speech-generating devices had spoken for years through Spanish voices from elsewhere, “Rodrigo,” a Mexican voice, and “Antonio,” a Castilian voice with a Galician accent. The researchers generated Argentine voices for them. One man found the new voices off. The other sent clips to friends, who answered, “ese no sos vos” (“that’s not you”).",
+      "work": "Me, Myself, and My Voice: Exploring Cultural and Linguistic Identity in AAC AI-generated Voices",
+      "citation": "arXiv:2605.24337 (preprint, May 2026).",
+      "url": "https://arxiv.org/abs/2605.24337",
+      "note": "A preprint, not yet peer reviewed. The first two authors contributed equally. The passage describes two of six interviewees, as the authors interpret them.",
+      "short_background": "Cornell Tech, US",
+      "collection": "research",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "mind-behavior",
+          "society"
+        ],
+        "geography": [
+          "north-america",
+          "latin-america-caribbean"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "background_sources": [
+        "https://arxiv.org/abs/2605.24337"
+      ],
+      "excerpt_section": "article_body",
+      "authorship": "lead",
+      "research_kind": "ai",
+      "setting": "A survey of 53 AAC users in eight countries and interviews with six; the passage concerns two Argentine interviewees",
+      "country": "Argentina / United States",
+      "background_url": "https://arxiv.org/abs/2605.24337",
+      "portrait": {
+        "alt": "Opening page of “Me, Myself, and My Voice: Exploring Cultural and Linguistic Identity in AAC AI-generated Voices.”",
+        "credit": "Tobias Weinberg and colleagues. Me, Myself, and My Voice. arXiv:2605.24337 (preprint, 2026)",
+        "source_url": "https://arxiv.org/abs/2605.24337",
+        "license": "First-page preview; copyright retained by the authors or publisher",
+        "license_url": "https://arxiv.org/abs/2605.24337",
+        "src": "assets/studies/weinberg-aac-voices.png",
+        "modified": false,
+        "kind": "study-preview"
+      }
     }
   ],
   "featured": [

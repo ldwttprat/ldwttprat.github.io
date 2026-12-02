@@ -744,6 +744,34 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 - Rights: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Preparation: Source image retained; PDF pages rendered or article opening captured where applicable.
 
+## Rida Qadri and colleagues
+
+- File: `studies/qadri-cultural-defaults.png`
+- Source and credit: [Rida Qadri, Renee Shelby, Cynthia L. Bennett & Remi Denton. AI’s Regimes of Representation. FAccT ’23 (arXiv version, May 2023)](https://arxiv.org/abs/2305.11844)
+- Rights: [First-page preview; copyright retained by the authors or publisher](https://arxiv.org/abs/2305.11844)
+- Preparation: Source image retained; PDF first page rendered.
+
+## Nari Johnson and colleagues
+
+- File: `studies/johnson-cultural-artifacts.png`
+- Source and credit: [Nari Johnson and colleagues. Evaluating AI-Generated Images of Cultural Artifacts with Community-Informed Rubrics. FAccT ’26, Montreal](https://doi.org/10.1145/3805689.3812222)
+- Rights: [First-page preview; copyright retained by the authors or publisher](https://doi.org/10.1145/3805689.3812222)
+- Preparation: Source image retained; PDF first page rendered.
+
+## Kelly Avery Mack and colleagues
+
+- File: `studies/mack-disability-tropes.png`
+- Source and credit: [Kelly Avery Mack, Rida Qadri, Remi Denton, Shaun K. Kane & Cynthia L. Bennett. “They only care to show us the wheelchair.” CHI ’24, Honolulu](https://doi.org/10.1145/3613904.3642166)
+- Rights: [First-page preview; copyright retained by the authors or publisher](https://doi.org/10.1145/3613904.3642166)
+- Preparation: Source image retained; PDF first page rendered.
+
+## Tobias Weinberg and colleagues
+
+- File: `studies/weinberg-aac-voices.png`
+- Source and credit: [Tobias Weinberg and colleagues. Me, Myself, and My Voice. arXiv:2605.24337 (preprint, 2026)](https://arxiv.org/abs/2605.24337)
+- Rights: [First-page preview; copyright retained by the authors or publisher](https://arxiv.org/abs/2605.24337)
+- Preparation: Source image retained; PDF first page rendered.
+
 ## Daniel Whelan-Shamy & Dominique Carlon
 
 - File: `studies/whelan-carlon-verisimilitude.jpg`
