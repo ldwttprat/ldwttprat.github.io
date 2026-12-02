@@ -774,10 +774,10 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Daniel Whelan-Shamy & Dominique Carlon
 
-- File: `studies/whelan-carlon-verisimilitude.jpg`
+- File: `studies/whelan-carlon-verisimilitude.png`
 - Source and credit: [Daniel Whelan-Shamy and Dominique Carlon · Big Data & Society, 2026](https://journals.sagepub.com/doi/10.1177/20539517261506960)
 - Rights: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
-- Preparation: Source image retained; PDF pages rendered or article opening captured where applicable.
+- Preparation: First page of the published PDF rendered (replaced the HTML capture on December 2, 2026).
 
 ## Yijing, Xici commentary (composite text)
 

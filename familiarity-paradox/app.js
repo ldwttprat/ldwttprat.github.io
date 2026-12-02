@@ -322,7 +322,8 @@ async function start() {
   for (const f of facets) {
     const detail = node('details', undefined, 'facet');
     // On the studies page, places are where each study was done (Lindsey, 2 December).
-    detail.append(node('summary', f.id === 'geography' && document.body.dataset.collection === 'research' ? 'Where studied' : f.label));
+    const onStudies = document.body.dataset.collection === 'research';
+    detail.append(node('summary', onStudies && f.id === 'geography' ? 'Where studied' : onStudies && f.id === 'gender' ? 'Lead author’s gender' : f.label));
     const options = node('div', undefined, 'facet-options');
     for (const [term, label] of Object.entries(f.terms)) {
       if (!filterCards().some(c => tagsFor(c, f.id).includes(term))) continue;

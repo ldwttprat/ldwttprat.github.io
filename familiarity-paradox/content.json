@@ -44,9 +44,9 @@
       "id": "gender",
       "label": "Gender",
       "terms": {
-        "women": "Women authors",
-        "men": "Men authors",
-        "nonbinary": "Nonbinary authors"
+        "women": "Women",
+        "men": "Men",
+        "nonbinary": "Nonbinary"
       }
     }
   ],
@@ -4834,10 +4834,10 @@
       "country": "English-language Reddit community · Australia (lead author’s institution at publication)",
       "background_url": "https://doi.org/10.1177/20539517261506960",
       "portrait": {
-        "src": "assets/studies/whelan-carlon-verisimilitude.jpg",
-        "alt": "Opening of Verisimilitude and the politics of similarity: Language models and the mimicry of communication on the publisher’s HTML article page.",
+        "src": "assets/studies/whelan-carlon-verisimilitude.png",
+        "alt": "Opening page of “Verisimilitude and the politics of similarity: Language models and the mimicry of communication.”",
         "credit": "Daniel Whelan-Shamy and Dominique Carlon · Big Data & Society, 2026",
-        "source_url": "https://journals.sagepub.com/doi/10.1177/20539517261506960",
+        "source_url": "https://doi.org/10.1177/20539517261506960",
         "license": "CC BY-NC 4.0",
         "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
         "modified": false,
