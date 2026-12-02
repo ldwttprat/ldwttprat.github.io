@@ -210,7 +210,14 @@ async function start() {
   for (const [label, entries] of [['Featured', featuredCards], ['Full collection · A–Z', alphabeticalCards]]) {
     const group = node('optgroup'); group.label = label;
     for (const c of entries) {
-      const option = node('option', `${displayAuthor(c.author)} · ${c.work}`);
+      const fullLabel = `${displayAuthor(c.author)} · ${c.work}`;
+      // Native menus size themselves to the longest option, ignoring CSS width.
+      // Keep browsing labels compact; the complete title remains on the entry.
+      const characters = Array.from(fullLabel);
+      const label = characters.length > 56 ? `${characters.slice(0, 55).join('').trimEnd()}…` : fullLabel;
+      const option = node('option', label);
+      option.title = fullLabel;
+      option.setAttribute('aria-label', fullLabel);
       option.value = c.id; group.append(option);
     }
     entryIndex.append(group);
