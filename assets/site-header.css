@@ -1,0 +1,6 @@
+/* Shared navigation for the personal website. */
+:root{--site-header-height:100px}
+html{scroll-padding-top:calc(var(--site-header-height) + 20px)}
+.site-head{position:sticky;top:0;z-index:100;background:var(--paper,var(--bg,#FCFBF8));flex-shrink:0}
+@media(max-width:600px){.site-head .shell{padding-top:14px;padding-bottom:14px;gap:8px 20px}.site-head .site-nav{gap:4px 16px}}
+@media print{.to-top{display:none!important}.site-head{position:static}html{scroll-padding-top:0}}
