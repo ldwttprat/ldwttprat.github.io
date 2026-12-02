@@ -16,222 +16,94 @@
 <meta name="description" content="I bring people and ideas together through research and storytelling. Talks, moderation, and program organization.">
 <link rel="icon" href="/assets/img/favicon.ico">
 <style>
-:root{
-  --paper:#FCFBF8;
-  --ink:#211E1A;
-  --muted:#6E675C;
-  --accent:#E60415;
-  --line:#DDD7CC;
-  --wash:#F5F1EA;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Charter,'Bitstream Charter','Iowan Old Style',Georgia,'Hiragino Mincho ProN','Yu Mincho',serif;font-size:16.5px;line-height:1.8}
-img{max-width:100%;display:block}
-a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-.shell{max-width:1140px;margin:0 auto;padding:0 24px}
-.site-head{border-bottom:1px solid var(--line)}
-.site-head .shell{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:22px}
-.wordmark{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}
-.site-nav{display:flex;flex-wrap:wrap;gap:4px 22px}
-.site-nav a{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;padding:2px 0}
-.site-nav a:hover{color:var(--accent)}
-.site-nav a[aria-current]{color:var(--accent);font-weight:600;box-shadow:0 2px 0 var(--accent)}
-.kicker{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
-.prose{max-width:680px}
-.prose p{margin:0 0 1.4em}
-/* hero */
-.hero{margin:0}
-.hero img{width:100%;max-height:560px;object-fit:cover;object-position:center 30%}
-.intro{padding:56px 0 6px}
-/* gallery */
-.gallery{columns:2;column-gap:26px;margin:52px 0}
-.gallery figure{margin:0 0 26px;break-inside:avoid}
-.gallery img{width:100%;border:1px solid var(--line);display:block}
-.gallery figcaption,.hero figcaption{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-size:.84rem;color:var(--muted);margin-top:10px}
-.hero figcaption{max-width:1140px;margin:10px auto 0;padding:0 24px;text-align:right}
-.clip{margin:52px 0 52px auto;max-width:520px}
-.clip video{width:100%;display:block;border:1px solid var(--line);background:#000}
-.clip iframe{width:100%;aspect-ratio:16/9;display:block;border:1px solid var(--line);background:#000}
-.clips{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;margin:52px 0}
-.clips .clip{margin:0;max-width:none}
-.clips .clip figcaption{text-align:left}
-.clip .yt{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);background:#000;cursor:pointer}
-.clip .yt img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
-.clip .yt::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.500z'/%3E%3C/svg%3E") center/34px no-repeat}
-@media (max-width:640px){.clips{grid-template-columns:1fr;margin:40px 0}}
-.clip figcaption{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-size:.84rem;color:var(--muted);margin-top:10px;text-align:right}
-@media (max-width:640px){.clip{margin:40px 0}.clip figcaption{text-align:left}}
-/* testimonial */
-.testimonial{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:center;background:var(--wash);padding:44px;margin:56px 0 80px}
-.testimonial h2{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:1.4rem;letter-spacing:-.01em;margin:0 0 18px}
-.testimonial blockquote{margin:0}
-.testimonial blockquote p{font-size:1.22rem;line-height:1.9;margin:0 0 16px}
-.testimonial .attrib{font-size:.92rem;color:var(--muted);margin:0}
-.testimonial figure{margin:0;max-width:380px;justify-self:center}
-.testimonial img{width:100%;border:1px solid var(--line)}
-.site-foot{border-top:1px solid var(--line)}
-.site-foot .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-top:26px;padding-bottom:34px;font-size:.84rem;color:var(--muted)}
-.foot-hanko{width:24px;vertical-align:-7px;margin-right:8px}
-.site-foot a{color:var(--muted)}
-@media (max-width:860px){
-  .gallery{columns:1}
-  .testimonial{grid-template-columns:1fr;padding:26px}
-}
-.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Avenir Next',Avenir,sans-serif;font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(33,30,26,.14);z-index:20}
-.to-top:hover{background:var(--accent);color:var(--paper)}
-
-.speaking-heading{padding-top:48px;padding-bottom:38px}
-.speaking-heading h1{font-family:'Avenir Next',Avenir,sans-serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:600;line-height:1.18;letter-spacing:-.025em;max-width:33ch;margin:0;text-wrap:balance}
-.hero{max-width:1440px;margin:0 auto}.hero img{height:auto;max-height:none;object-fit:contain}.hero figcaption{text-align:left}
-.organizer-note{margin:28px 0 52px;font-size:.95rem}
-.recent-events h2,.engagement-record h2{font-family:'Avenir Next',Avenir,sans-serif;font-size:1.65rem;line-height:1.3}
-.event{border-top:1px solid var(--line);padding:30px 0 40px;scroll-margin-top:20px}
-.event h3,.engagement-record h3{font-family:'Avenir Next',Avenir,sans-serif;font-size:1.4rem;line-height:1.35;margin:0 0 10px}
-.event .kicker{margin-bottom:10px}.event p{max-width:760px;margin-top:0}.event-meta{color:var(--muted)}
-.event-links,.more-photos summary,.engagement-record summary{font-family:'Avenir Next',Avenir,sans-serif;font-size:.9rem;font-weight:600}
-.event-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:26px}
-.event-photos figure{margin:0}.event-photos img{width:100%;height:280px;object-fit:contain;background:var(--wash)}
-.event-photos figcaption{font-size:.82rem;color:var(--muted);margin-top:8px;font-family:'Avenir Next',Avenir,sans-serif}
-.more-photos{margin-top:24px}.more-photos summary,.engagement-record summary{cursor:pointer;color:var(--accent);padding:8px 0}
-.engagement-record{border-top:1px solid var(--line);padding-top:25px;margin-bottom:50px}
-.engagement-record ul{list-style:none;padding:0;max-width:850px}.engagement-record li{margin-bottom:22px}
-@media(max-width:780px){.event-photos{grid-template-columns:repeat(2,minmax(0,1fr))}.event-photos img{height:240px}}
-@media(max-width:480px){.speaking-heading{padding-top:32px;padding-bottom:26px}.event-photos{grid-template-columns:1fr}.event-photos img{height:auto;max-height:530px}.event-photos figure{max-width:100%}.hero figcaption{font-size:.75rem}}
-</style>
+:root{--paper:#FCFBF8;--ink:#211E1A;--muted:#6E675C;--accent:#E60415;--line:#DDD7CC;--wash:#F5F1EA}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Charter,'Iowan Old Style',Georgia,serif;font-size:16.5px;line-height:1.8}img{max-width:100%;display:block}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.shell{max-width:1140px;margin:0 auto;padding:0 24px}.site-head{border-bottom:1px solid var(--line)}.site-head .shell{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:22px}.wordmark{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}.site-nav{display:flex;flex-wrap:wrap;gap:4px 22px}.site-nav a{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;padding:2px 0}.site-nav a:hover{color:var(--accent)}.site-nav a[aria-current]{color:var(--accent);font-weight:600;box-shadow:0 2px 0 var(--accent)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero{margin:0}.hero img{width:100%;aspect-ratio:3/2;max-height:760px;object-fit:cover;object-position:center 55%}.hero figcaption{max-width:1140px;margin:12px auto 0;padding:0 24px}
+figcaption{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-size:.84rem;line-height:1.6;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 26px;margin:36px 0 42px}.gallery figure{margin:0;min-width:0}.gallery figure>img,.gallery figure>a>img{width:100%;aspect-ratio:16/10;object-fit:cover}.gallery figcaption{margin-top:11px}.gallery .epic img{aspect-ratio:1477/830;object-fit:contain}.gallery .room img{aspect-ratio:1477/830;object-fit:cover}.gallery .feedback img{object-fit:contain;background:var(--wash)}
+.clip video,.clip iframe{width:100%;aspect-ratio:16/10;display:block;border:0;background:#111}.clip .yt{position:relative;display:block;width:100%;padding:0;border:0;background:#111;cursor:pointer}.clip .yt img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.clip .yt::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.500z'/%3E%3C/svg%3E") center/34px no-repeat}
+.page-links{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-size:.86rem;margin:0 0 48px}.site-foot{border-top:1px solid var(--line)}.site-foot .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-top:26px;padding-bottom:34px;font-size:.84rem;color:var(--muted)}.foot-hanko{width:24px;vertical-align:-7px;margin-right:8px}.site-foot a{color:var(--muted)}.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Avenir Next',Avenir,sans-serif;font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(33,30,26,.14);z-index:20}.to-top:hover{background:var(--accent);color:var(--paper)}
+@media(max-width:680px){.gallery{grid-template-columns:1fr;gap:30px;margin-top:28px}.hero figcaption{font-size:.77rem}}
+.gallery img[src$="spk-panel-mic.jpg"]{object-position:center 15%}.gallery img[src$="spk-slide-meaning.jpg"]{object-fit:contain;background:#111}.gallery .epfl img{object-position:right center}</style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
 <script src="/assets/site-header.js?v=20261202" defer></script>
 </head>
 <body>
-
 <header class="site-head" id="top">
-  <div class="shell">
-    <a class="wordmark" href="/">Lindsey DeWitt Prat, PhD</a>
-    <nav class="site-nav" aria-label="Site">
-      <a href="/bio/">Bio</a>
-      <a href="/dewittcv/">CV</a>
-      <a href="/povs/">POVs</a>
-      <a href="/academic-research/">Academia</a>
-      <a href="/speaking/" aria-current="page">Speaking</a>
-      <a href="/translation/">Translation</a>
-      <a href="/teaching/">Teaching</a>
-      <a href="/press/">Press</a>
-    </nav>
-  </div>
-</header>
-
-<div class="speaking-heading shell">
-  <p class="kicker">Speaking</p>
-  <h1>I bring people and ideas together through research and storytelling.</h1>
+<div class="shell">
+<a class="wordmark" href="/">Lindsey DeWitt Prat, PhD</a>
+<nav aria-label="Site" class="site-nav">
+<a href="/bio/">Bio</a>
+<a href="/dewittcv/">CV</a>
+<a href="/povs/">POVs</a>
+<a href="/academic-research/">Academia</a>
+<a aria-current="page" href="/speaking/">Speaking</a>
+<a href="/translation/">Translation</a>
+<a href="/teaching/">Teaching</a>
+<a href="/press/">Press</a>
+</nav>
 </div>
-<figure class="hero">
-  <img src="/assets/img/spk-sma-1522.jpg" width="2000" height="1333" alt="Lindsey delivering the closing talk at Science Meets Art, framed by the red-lit concrete walls of the Tanks at Tate Modern." fetchpriority="high">
-  <figcaption>“Face Value” · Science Meets Art · The Tanks, Tate Modern, London · November 4, 2026</figcaption>
+</header>
+<figure class="hero"><img src="/assets/img/spk-sma-1522.jpg" width="2000" height="1333" alt="Lindsey speaking on the red-lit stage at Science Meets Art in the Tanks at Tate Modern." fetchpriority="high"><figcaption><a href="https://www.behance.net/gallery/258925489/Science-Meets-Art-What-Else">Science Meets Art</a> · Tate Modern, London · November 2026</figcaption></figure>
+<main class="shell"><h1 class="sr-only">Speaking</h1><div class="gallery">
+<figure class="epic"><img src="/assets/img/spk-epic-2026-moderation.jpg" alt="Lindsey moderating a conversation with Brent Hecht and David Ayman Shamma in Preston Bradley Hall at the Chicago Cultural Center." loading="lazy"><figcaption><a href="https://2026.epicpeople.org/program/deploying-context/">EPIC2026</a> · Plenary moderation with Brent Hecht and David Ayman Shamma · Chicago, October 2026</figcaption></figure>
+<figure class="room"><img src="/assets/img/spk-sma-1493.jpg" alt="The seated audience fills the Tanks at Tate Modern, viewed from the back of the room." loading="lazy"><figcaption><a href="https://www.behance.net/gallery/258925489/Science-Meets-Art-What-Else">Science Meets Art</a> · The Tanks, Tate Modern · November 2026</figcaption></figure>
+<figure class="epfl"><img src="/assets/img/spk-epfl-0732-corrected.jpg" alt="Lindsey holding a theatrical mask beside a projected illustration of Mount Fuji at EPFL." loading="lazy"><figcaption>“All of Tech’s a Stage” · <a href="https://luma.com/fed525vb">OpenTech Connect, EPFL</a> · Lausanne, November 2026</figcaption></figure>
+<figure>
+<img alt="Wide view of the closing high-level dialogue stage in Da Nang: six panelists in white armchairs beneath a screen reading From Vision to Action, Lindsey second from left." loading="lazy" src="/assets/img/spk-da-nang-romer.jpg"/>
+<figcaption>Closing plenary, Vietnam High-Level Policy Dialogue, Da Nang, July 2026</figcaption>
 </figure>
-
-<main class="shell">
-  <p class="organizer-note">Bios and photographs for programs and press are on the <a href="/media-kit/">media kit page</a>.</p>
-  <section class="recent-events" aria-labelledby="recent-engagements">
-  <h2 id="recent-engagements">Recent engagements</h2>
-  <article class="event" id="science-meets-art">
-    <p class="kicker">Closing talk · November 4, 2026</p>
-    <h3>Face Value</h3>
-    <p class="event-meta">Science Meets Art · The Tanks, Tate Modern, London · Hosted by Wise Design</p>
-    <p class="event-links"><a href="https://science-meets-art.wise.design/">Event &rarr;</a></p>
-    <div class="event-photos"><figure><a href="/assets/img/spk-sma-1478.jpg" aria-label="View larger photo: Face Value"><img src="/assets/img/spk-sma-1478.jpg" alt="Lindsey on stage beneath the Face Value title slide." loading="lazy"></a><figcaption>Face Value</figcaption></figure><figure><a href="/assets/img/spk-sma-1512.jpg" aria-label="View larger photo: Behind and beyond the mask"><img src="/assets/img/spk-sma-1512.jpg" alt="Lindsey holding a theatrical mask while speaking on stage." loading="lazy"></a><figcaption>Behind and beyond the mask</figcaption></figure><figure><a href="/assets/img/spk-sma-1485.jpg" aria-label="View larger photo: The mask of an insight"><img src="/assets/img/spk-sma-1485.jpg" alt="Lindsey gesturing beneath a slide reading The mask of an insight." loading="lazy"></a><figcaption>The mask of an insight</figcaption></figure></div><details class="more-photos"><summary>More photographs</summary><div class="event-photos"><figure><a href="/assets/img/spk-sma-0874.jpg" aria-label="View larger photo: Before the talk"><img src="/assets/img/spk-sma-0874.jpg" alt="Lindsey holding a half-mask in front of a concrete wall at Tate Modern." loading="lazy"></a><figcaption>Before the talk</figcaption></figure><figure><a href="/assets/img/spk-sma-1493.jpg" aria-label="View larger photo: The room at Tate Modern"><img src="/assets/img/spk-sma-1493.jpg" alt="A view from the back of the Tanks, with the seated audience facing the stage." loading="lazy"></a><figcaption>The room at Tate Modern</figcaption></figure><figure><a href="/assets/img/spk-sma-1540.jpg" aria-label="View larger photo: After the talks"><img src="/assets/img/spk-sma-1540.jpg" alt="Lindsey talking with other attendees after the event." loading="lazy"></a><figcaption>After the talks</figcaption></figure><figure><a href="/assets/img/spk-sma-1579.jpg" aria-label="View larger photo: Science Meets Art"><img src="/assets/img/spk-sma-1579.jpg" alt="Lindsey and fellow attendees posing together in the event space." loading="lazy"></a><figcaption>Science Meets Art</figcaption></figure><figure><a href="/assets/img/spk-sma-1613.jpg" aria-label="View larger photo: Conversations after the talk"><img src="/assets/img/spk-sma-1613.jpg" alt="Lindsey holding a mask while talking with attendees in the Tanks." loading="lazy"></a><figcaption>Conversations after the talk</figcaption></figure></div></details>
-  </article>
-  <article class="event" id="epfl">
-    <p class="kicker">Talk · November 11, 2026</p>
-    <h3>All of Tech’s a Stage: Old Stories, New Futures</h3>
-    <p class="event-meta">OpenTech Connect · EPFL Innovation Park, Lausanne</p>
-    <p class="event-links"><a href="https://luma.com/fed525vb">Event &rarr;</a> &nbsp; <a href="https://lausworld.substack.com/p/all-of-techs-a-stage">Related essay with Lauren Benjamin Mushro &rarr;</a></p>
-    <div class="event-photos"><figure><a href="/assets/img/spk-epfl-0720.jpg" aria-label="View larger photo: All of Tech’s a Stage"><img src="/assets/img/spk-epfl-0720.jpg" alt="Lindsey beside the title slide All of Tech’s a Stage: Old Stories, New Futures." loading="lazy"></a><figcaption>All of Tech’s a Stage</figcaption></figure><figure><a href="/assets/img/spk-epfl-0723.jpg" aria-label="View larger photo: Masks all the way down"><img src="/assets/img/spk-epfl-0723.jpg" alt="Lindsey gesturing beside an orange slide showing a stack of masks." loading="lazy"></a><figcaption>Masks all the way down</figcaption></figure><figure><a href="/assets/img/spk-epfl-0732.jpg" aria-label="View larger photo: Miho, Suruga Bay"><img src="/assets/img/spk-epfl-0732.jpg" alt="Lindsey holding a mask beside a projected illustration of Mount Fuji and the pine grove at Miho." loading="lazy"></a><figcaption>Miho, Suruga Bay</figcaption></figure></div><details class="more-photos"><summary>More photographs</summary><div class="event-photos"><figure><a href="/assets/img/spk-epfl-0727.jpg" aria-label="View larger photo: Arlequin’s audience"><img src="/assets/img/spk-epfl-0727.jpg" alt="Lindsey wearing a black half-mask beside a quotation from the Arlequin story." loading="lazy"></a><figcaption>Arlequin’s audience</figcaption></figure><figure><a href="/assets/img/spk-epfl-0728.jpg" aria-label="View larger photo: Performing the story"><img src="/assets/img/spk-epfl-0728.jpg" alt="A closer view of Lindsey wearing the half-mask as she speaks." loading="lazy"></a><figcaption>Performing the story</figcaption></figure><figure><a href="/assets/img/spk-epfl-0731.jpg" aria-label="View larger photo: Between two worlds"><img src="/assets/img/spk-epfl-0731.jpg" alt="Lindsey beside a diagram of a Noh stage and its bridge." loading="lazy"></a><figcaption>Between two worlds</figcaption></figure><figure><a href="/assets/img/spk-epfl-0735.jpg" aria-label="View larger photo: Behind and beyond the mask"><img src="/assets/img/spk-epfl-0735.jpg" alt="Lindsey beside the closing slide Behind the mask / Beyond the mask." loading="lazy"></a><figcaption>Behind and beyond the mask</figcaption></figure></div></details>
-  </article>
-  <article class="event" id="epic2026">
-    <p class="kicker">Program organization and moderation · October 26–28, 2026</p>
-    <h3>EPIC2026</h3>
-    <p class="event-meta">Chicago Cultural Center, Chicago</p>
-    <p>Focal-sessions Co-chair and EPIC Board Member. Plenary Moderator for “Deploying Context,” with Brent Hecht and David Ayman Shamma, October 28.</p>
-    <p class="event-links"><a href="https://2026.epicpeople.org/program/deploying-context/">Plenary &rarr;</a> &nbsp; <a href="https://2026.epicpeople.org/conference-team/">Conference team &rarr;</a></p>
-  </article>
-</section>
-
-  <div class="clips">
-    <figure class="clip">
-      <button class="yt" type="button" data-src="https://www.youtube-nocookie.com/embed/JMdjmnuLn_o?start=2706&amp;end=2761&amp;rel=0&amp;autoplay=1" aria-label="Play video: Lindsey DeWitt Prat at Futureproofing Anthropology, UCL">
-        <img src="/assets/video/ucl-2026-poster.jpg" alt="Lindsey speaking at a roundtable table beside two other panelists." loading="lazy">
-      </button>
-      <figcaption><a href="https://www.ucl.ac.uk/social-historical-sciences/anthropology/research/futureproofing-anthropology" target="_blank" rel="noopener">Futureproofing Anthropology</a>, University College London, June 2026</figcaption>
-    </figure>
-    <figure class="clip">
-      <video controls preload="metadata" playsinline poster="/assets/video/hwid-2026-poster.jpg">
-        <source src="/assets/video/hwid-2026-clip.mp4" type="video/mp4">
+<figure class="clip">
+<button aria-label="Play video: Lindsey DeWitt Prat at Futureproofing Anthropology, UCL" class="yt" data-src="https://www.youtube-nocookie.com/embed/JMdjmnuLn_o?start=2706&amp;end=2761&amp;rel=0&amp;autoplay=1" type="button">
+<img alt="Lindsey speaking at a roundtable table beside two other panelists." loading="lazy" src="/assets/video/ucl-2026-poster.jpg"/>
+</button>
+<figcaption><a href="https://www.ucl.ac.uk/social-historical-sciences/anthropology/research/futureproofing-anthropology" rel="noopener" target="_blank">Futureproofing Anthropology</a>, University College London, June 2026</figcaption>
+</figure>
+<figure class="clip">
+<video controls="" playsinline="" poster="/assets/video/hwid-2026-poster.jpg" preload="metadata">
+<source src="/assets/video/hwid-2026-clip.mp4" type="video/mp4"/>
         Your browser does not support embedded video.
       </video>
-      <figcaption><a href="https://wg6.ifip-tc13.org/human-work-interaction-design-2026-hwid-2026/" target="_blank" rel="noopener">Human Work Interaction Design 2026</a>, University of West London, June 2026</figcaption>
-    </figure>
-  </div>
-
-  <section class="gallery" aria-label="Speaking photographs">
-    <figure>
-      <img src="/assets/img/spk-da-nang-romer.jpg" alt="Wide view of the closing high-level dialogue stage in Da Nang: six panelists in white armchairs beneath a screen reading From Vision to Action, Lindsey second from left." loading="lazy">
-      <figcaption>Closing plenary, Vietnam High-Level Policy Dialogue, Da Nang, July 2026</figcaption>
-    </figure>
-    <figure>
-      <img src="/assets/img/spk-panel-mic.jpg" alt="Lindsey seated on a panel, speaking into a handheld microphone, wearing a dark top with a floral scarf." loading="lazy">
-      <figcaption>Future of Being Human Symposium, Abu Dhabi, November 2025</figcaption>
-    </figure>
-    <figure>
-      <img src="/assets/img/spk-slide-meaning.jpg" alt="Lindsey on a masterclass stage beside a large slide titled Two ways meaning gets lost, contrasting structure and culture." loading="lazy">
-      <figcaption>UXMC, Bangalore, October 2025</figcaption>
-    </figure>
-    <figure>
-      <img src="/assets/img/spk-roundtable.jpg" alt="Lindsey in an olive shirt speaking into a handheld microphone at a roundtable, with flowers and other participants blurred behind." loading="lazy">
-      <figcaption>Future of Being Human Symposium, Abu Dhabi, November 2025</figcaption>
-    </figure>
-    <figure>
-      <img src="/assets/img/spk-un-geneva.jpg" alt="Conference hall at the United Nations Office at Geneva during the AI for Developing Countries Forum, with a desk monitor showing Lindsey speaking behind a nameplate reading L. DeWitt Prat." loading="lazy">
-      <figcaption>AIFOD, United Nations Geneva, January 2025</figcaption>
-    </figure>
-    <figure>
-      <img src="/assets/img/spk-studio-set.jpg" alt="View from a video control desk of Lindsey presenting at a lectern against a brick wall, surrounded by studio cameras and truss lighting." loading="lazy">
-      <figcaption>GUACfest keynote, Google, June 2025</figcaption>
-    </figure>
-    <figure>
-      <img src="/assets/img/spk-llm-africa-talk.jpg" alt="Lindsey on stage in a black dress beneath a projected slide titled Ethnographic LLM Research in Africa." loading="lazy">
-      <figcaption>EPIC 2024</figcaption>
-    </figure>
-  </section>
-
-<section class="engagement-record" aria-labelledby="engagement-record"><h2 id="engagement-record">Engagement record</h2><h3>2026</h3><ul><li><strong>Jul 2026</strong> <a href="https://vietnampolicyforum.com/">Vietnam High-Level Policy Dialogue</a>, Da Nang Economics–Finance–Technology Week 2026. Distinguished Speaker: “New Growth Model – Innovation – Global City Vision.” Three panels, including the closing plenary with Nobel laureate Paul Romer. Furama Resort Da Nang, Vietnam. July 7–8.</li><li><strong>Jun 2026</strong> <a href="https://wg6.ifip-tc13.org/human-work-interaction-design-2026-hwid-2026/">Human Work Interaction Design 2026</a> (HWID 2026). Panelist, The Future of Work (session by Matias Duarte, with Walter Werzowa and José Abdelnour-Nocera). June 17–18.</li><li><strong>Jun 2026</strong> <a href="https://datacare.inclusiveailab.nl/">Data Care Festival</a>. Provocateur, Crafting AI: Cultural Representation and Fairness for Globally-Informed Creative Practices. June 9–12.</li><li><strong>Jun 2026</strong> “<a href="https://www.ucl.ac.uk/social-historical-sciences/events/2026/jun/futureproofing-anthropology-what-world-needs-us">Futureproofing Anthropology: What the World Needs from Us</a>.” Panelist. Ethnographic Insights Lab, UCL East, University College London (UCL bicentenary event). June 5.</li><li><strong>May 2026</strong> EPIC Learning &amp; Networking Week 2026. Speaker, “<a href="https://www.epicpeople.org/event/its-not-one-shot-automation-and-craftwork-in-creative-production/">It’s Not One Shot — Automation and Craftwork in Creative Production</a>” (with Bhautik Joshi and Karl Mendonca). May 4–7.</li><li><strong>May 2026</strong> AI for Developing Countries Forum / AIFOD AI Weekly Review. Panelist: “<a href="https://www.youtube.com/watch?v=sXUB2QNuWZ0">Why Are Larger Models Becoming Less Transparent?</a>” (with Fabrizio Degni, Christian Corredoira, and Georg Zangl). May 2.</li><li><strong>Mar 2026</strong> “<a href="https://www.userinterviews.com/events/evaluating-ai-across-the-research-pipeline">Evaluating AI Across the Research Pipeline: Decoding the Risk Cascade (&amp; What to Do About It)</a>.” Webinar, User Interviews. 850+ registered. March 31, 2026.</li><li><strong>Mar 2026</strong> “<a href="https://www.bcs.org/events-calendar/2026/march/webinar-thinking-language-fast-and-slow-speed-data-and-decolonial-inquiry/">Thinking Language, Fast and Slow: Speed, Data, and Decolonial Inquiry</a>.” Webinar, BCS Sociotechnical SG. March 24.</li><li><strong>Mar 2026</strong> “Innovation Ecosystems, Fast and Slow.” Keynote, <a href="https://www.ipipglobal.org/">Innovation Praxis for Impact Programme</a> Residential Visit, Hughes Hall, University of Cambridge. March 2, 2026.</li><li><strong>Feb 2026</strong> “Thinking Language, Fast and Slow: Speed, Data, and Decolonial Inquiry.” Conference “Decolonial Perspectives Across Disciplines: Data, Research and Teaching,” All Souls College, University of Oxford. February 26.</li><li><strong>Jan 2026</strong> <a href="https://2026.epicpeople.org/kickoff/">EPIC2026 Kickoff</a>. Chair and Co-host (with Abbas Jaffer, Visa). Theme: “Context is the central challenge of 2026.”</li></ul><details><summary>2025 engagements</summary><ul><li><strong>Dec 2025</strong> AI for Developing Countries Forum. Panelist: “The Marketization Trap of Financial Inclusion.” <a href="https://af.net/news/financial-stress-moments-need-human-support/">Forum report</a></li><li><strong>Nov 2025</strong> <a href="https://www.sbs.edu/cscfs/2025-conference-the-human-factor-of-ai-implementation/">The Human Factor of AI Implementation</a>, Zurich, Switzerland. Co-organizer and Panel Moderator: Belonging or Breaking Apart.</li><li><strong>Nov 2025</strong> <a href="https://ai-nexus.mbzuai.ac.ae/?panel=Human-Computer-Interaction-Symposium-2025">The Future of Being Human: HCI Symposium 2025</a>, MBZUAI, Abu Dhabi, UAE. Panelist: Data’s Many Lives.</li><li><strong>Nov 2025</strong> <a href="https://luma.com/em1iou9c">IBM TechXchange Dev Day – Open Source in Data and AI</a>, Lausanne, Switzerland. Panelist and Speaker.</li><li><strong>Oct 2025</strong> “Mind the AI Gaps in UX Research.” <a href="https://www.uxmasterclass.com/speakers/lindsey-dewitt-prat">22nd UX Masterclass</a>, Bangalore, India.</li><li><strong>Sep 2025</strong> “Interactive AI &amp; Cultural Complexity” (salon co-host). <a href="https://2025.epicpeople.org/salons-interactive-ai/">21st EPIC Conference</a>, Helsinki, Finland.</li><li><strong>Sep 2025</strong> AI for Developing Countries Forum. Panelist: “<a href="https://af.net/news/the-certification-gold-rush/">The Certification Gold Rush: Global AI Standards and Certification Frameworks</a>.”</li><li><strong>Jun 2025</strong> “Build for Everyone with a Multidimensional Mindset” (keynote). GUACfest—Google UX for All Conference (virtual, 300+ attendees).</li><li><strong>Jun 2025</strong> EPIC Tutorial: “Your Tech Stack Needs a Thinking Stack: Building a High-Value Ethnographic Practice in the AI Era.” <a href="https://www.epicpeople.org/project/6425-your-tech-stack-needs-a-thinking-stack/">Event page</a></li><li><strong>May 2025</strong> EPIC2025 Learning Week. Discussant: “Generative AI, Cognitive Offloading, and the Future of Critical Thinking in Research and Society.” <a href="https://www.epicpeople.org/future-of-critical-thinking">Event page</a></li><li><strong>Apr 2025</strong> “Lost in Translation: AI, Language Gaps, and UX Research.” <a href="https://uxinsight.org/ux-research-conference-festival/program/">UXinsight Festival</a>, Leiden, Netherlands.</li><li><strong>Apr 2025</strong> AI for Developing Countries Forum. Moderator: “Small Language Models at the Edge: A Path to Technological Autonomy for Developing Nations.” <a href="https://af.net/news/small-language-models-at-the-edge-a-path-to-technological-autonomy-for-developing-nations/">Forum report</a></li><li><strong>Apr 2025</strong> Singapore Internet Governance Forum / United Nations IGF. Panelist: “AI-First Nation to AI-First World.” <a href="https://singaporeigf.sg/ai-first-nation-to-ai-first-world-singapore-igf-webinar-series-episode-1/">Event page</a></li><li><strong>Apr 2025</strong> AI-driven Design Leaders Masterclass (Symetria, Warsaw). Featured Guest Speaker: “Mind the Gap: Building Influence Through Global AI/UX Expertise.” <a href="https://symetria.pl/szkolenie/design-leaders-masterclass/">Event page</a></li><li><strong>Jan 2025</strong> <a href="https://af.net/event_agendas/data-rights-reconstruction-and-distribution/">AI for Developing Countries Forum</a>, UN Geneva, Switzerland. Panel Moderator: Data Rights, Reconstruction, and Distribution.</li><li><strong>Jan 2025</strong> EPIC2025 Kickoff. Featured Speaker: “Intelligences in Translation” (with Ishtiaque Ahmed, University of Toronto). <a href="https://2025.epicpeople.org/kickoff">Event page</a></li></ul></details><p><a href="/dewittcv/#invited-academic-lectures">Earlier academic talks, workshops, and conference papers &rarr;</a></p></section>
-
-  <section class="testimonial">
-    <div>
-      <h2>What People Say</h2>
-      <blockquote>
-        <p>Our keynote was exceptionally well-received&hellip;As one attendee put it, &ldquo;The keynote speaker had a simple yet powerful framework that was compelling and inspiring.&rdquo;</p>
-      </blockquote>
-      <p class="attrib">&mdash;Katie Wainwright, Staff UX Researcher and UX team lead, Google</p>
-    </div>
-    <figure>
-      <img src="/assets/img/spk-guacfest-2025.png" alt="Screenshot of Katie Wainwright's LinkedIn post about GUACfest 2025, Google's UX for All conference, praising the keynote, above the green GUACfest 2025 banner." loading="lazy">
-    </figure>
-  </section>
-
-</main>
-
+<figcaption><a href="https://wg6.ifip-tc13.org/human-work-interaction-design-2026-hwid-2026/" rel="noopener" target="_blank">Human Work Interaction Design 2026</a>, University of West London, June 2026</figcaption>
+</figure>
+<figure>
+<img alt="Lindsey seated on a panel, speaking into a handheld microphone, wearing a dark top with a floral scarf." loading="lazy" src="/assets/img/spk-panel-mic.jpg"/>
+<figcaption>Future of Being Human Symposium, Abu Dhabi, November 2025</figcaption>
+</figure>
+<figure>
+<img alt="Lindsey on a masterclass stage beside a large slide titled Two ways meaning gets lost, contrasting structure and culture." loading="lazy" src="/assets/img/spk-slide-meaning.jpg"/>
+<figcaption>UXMC, Bangalore, October 2025</figcaption>
+</figure>
+<figure>
+<img alt="Lindsey in an olive shirt speaking into a handheld microphone at a roundtable, with flowers and other participants blurred behind." loading="lazy" src="/assets/img/spk-roundtable.jpg"/>
+<figcaption>Future of Being Human Symposium, Abu Dhabi, November 2025</figcaption>
+</figure>
+<figure>
+<img alt="Conference hall at the United Nations Office at Geneva during the AI for Developing Countries Forum, with a desk monitor showing Lindsey speaking behind a nameplate reading L. DeWitt Prat." loading="lazy" src="/assets/img/spk-un-geneva.jpg"/>
+<figcaption>AIFOD, United Nations Geneva, January 2025</figcaption>
+</figure>
+<figure>
+<img alt="View from a video control desk of Lindsey presenting at a lectern against a brick wall, surrounded by studio cameras and truss lighting." loading="lazy" src="/assets/img/spk-studio-set.jpg"/>
+<figcaption>GUACfest keynote, Google, June 2025</figcaption>
+</figure>
+<figure>
+<img alt="Lindsey on stage in a black dress beneath a projected slide titled Ethnographic LLM Research in Africa." loading="lazy" src="/assets/img/spk-llm-africa-talk.jpg"/>
+<figcaption>EPIC 2024</figcaption>
+</figure>
+<figure class="feedback"><img src="/assets/img/spk-guacfest-2025.png" alt="Katie Wainwright’s LinkedIn feedback on Lindsey’s GUACfest keynote." loading="lazy"><figcaption>GUACfest keynote · Google · June 2025</figcaption></figure>
+</div><p class="page-links"><a href="/dewittcv/">Full CV</a> &nbsp;·&nbsp; <a href="/media-kit/">Media kit</a></p></main>
 <footer class="site-foot">
-  <div class="shell">
-    <span><img class="foot-hanko" src="/assets/img/hanko.png" alt="" aria-hidden="true"> &copy; 2026 Lindsey DeWitt Prat</span>
-    <span>
-      <a href="https://lindseydewittprat.substack.com/">Substack</a> &nbsp;&middot;&nbsp;
-      <a href="https://www.linkedin.com/in/ldprat-phd/">LinkedIn</a> &nbsp;&middot;&nbsp;
+<div class="shell">
+<span><img alt="" aria-hidden="true" class="foot-hanko" src="/assets/img/hanko.png"/> © 2026 Lindsey DeWitt Prat</span>
+<span>
+<a href="https://lindseydewittprat.substack.com/">Substack</a>  · 
+      <a href="https://www.linkedin.com/in/ldprat-phd/">LinkedIn</a>  · 
       <a href="https://www.instagram.com/ledewitt/">Instagram</a>
-    </span>
-  </div>
+</span>
+</div>
 </footer>
-
-
 <a class="to-top" href="#top" aria-label="Back to top">&uarr;</a>
 <script>
 document.querySelectorAll('.clip .yt').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src=b.dataset.src;f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; web-share';f.allowFullscreen=true;b.replaceWith(f);});});
