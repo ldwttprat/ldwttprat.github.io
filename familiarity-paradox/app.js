@@ -202,26 +202,82 @@ async function start() {
   startThinkerCloud(allCards);
   const featuredCards = [...new Set(featured)].map(id => indexed.get(id)).filter(Boolean);
   const entryIndex = byId('entry-index');
-  const indexPrompt = node('option', 'Choose a writer or work…'); indexPrompt.value = '';
-  entryIndex.replaceChildren(indexPrompt);
+  const indexMenu = byId('entry-index-menu');
+  const indexItems = [];
   const alphabeticalCards = [...allCards].sort((a, b) =>
     displayAuthor(a.author).localeCompare(displayAuthor(b.author), 'en', {sensitivity:'base'}) ||
     a.work.localeCompare(b.work, 'en', {sensitivity:'base'}));
-  for (const [label, entries] of [['Featured', featuredCards], ['Full collection · A–Z', alphabeticalCards]]) {
-    const group = node('optgroup'); group.label = label;
-    for (const c of entries) {
-      const fullLabel = `${displayAuthor(c.author)} · ${c.work}`;
-      // Native menus size themselves to the longest option, ignoring CSS width.
-      // Keep browsing labels compact; the complete title remains on the entry.
-      const characters = Array.from(fullLabel);
-      const label = characters.length > 56 ? `${characters.slice(0, 55).join('').trimEnd()}…` : fullLabel;
-      const option = node('option', label);
-      option.title = fullLabel;
-      option.setAttribute('aria-label', fullLabel);
-      option.value = c.id; group.append(option);
-    }
-    entryIndex.append(group);
+  function closeIndex(restoreFocus = false) {
+    indexMenu.hidden = true;
+    entryIndex.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) entryIndex.focus({preventScroll:true});
   }
+  function focusIndex(index) {
+    const item = indexItems[(index + indexItems.length) % indexItems.length];
+    item.focus({preventScroll:true});
+    item.scrollIntoView({block:'nearest', behavior:'instant'});
+  }
+  function openIndex(last = false) {
+    if (window.innerHeight - entryIndex.getBoundingClientRect().bottom < 200) {
+      entryIndex.scrollIntoView({block:'center', behavior:'instant'});
+    }
+    indexMenu.hidden = false;
+    sizeIndexMenu();
+    entryIndex.setAttribute('aria-expanded', 'true');
+    focusIndex(last ? indexItems.length - 1 : 0);
+    sizeIndexMenu();
+  }
+  function sizeIndexMenu() {
+    if (indexMenu.hidden) return;
+    indexMenu.style.setProperty('--entry-menu-space', `${Math.max(120, window.innerHeight - indexMenu.getBoundingClientRect().top - 16)}px`);
+  }
+  window.addEventListener('resize', sizeIndexMenu, {passive:true});
+  window.addEventListener('scroll', sizeIndexMenu, {passive:true});
+  for (const [label, entries] of [['Featured', featuredCards], ['Full collection · A–Z', alphabeticalCards]]) {
+    const group = node('div', undefined, 'entry-index-group');
+    group.setAttribute('role', 'group'); group.setAttribute('aria-label', label);
+    const heading = node('div', label, 'entry-index-group-label');
+    heading.setAttribute('aria-hidden', 'true'); group.append(heading);
+    for (const c of entries) {
+      const item = node('button', undefined, 'entry-index-item');
+      item.type = 'button'; item.tabIndex = -1; item.setAttribute('role', 'menuitem');
+      item.append(node('span', displayAuthor(c.author), 'entry-index-author'), node('span', c.work, 'entry-index-work'));
+      item.addEventListener('click', () => {
+        closeIndex();
+        if (cards.includes(c)) showEntry(c);
+        else { history.pushState(null, '', passageURL(c)); followHash(); }
+      });
+      indexItems.push(item); group.append(item);
+    }
+    indexMenu.append(group);
+  }
+  entryIndex.disabled = false;
+  entryIndex.addEventListener('click', () => indexMenu.hidden ? openIndex() : closeIndex(true));
+  entryIndex.addEventListener('keydown', event => {
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault(); openIndex(event.key === 'ArrowUp');
+    }
+  });
+  let indexSearch = '', indexSearchAt = 0;
+  indexMenu.addEventListener('keydown', event => {
+    const current = indexItems.indexOf(document.activeElement);
+    if (event.key === 'Escape') { event.preventDefault(); closeIndex(true); }
+    else if (event.key === 'Tab') closeIndex(true);
+    else if (['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) {
+      event.preventDefault();
+      focusIndex(event.key === 'Home' ? 0 : event.key === 'End' ? indexItems.length - 1 : current + (event.key === 'ArrowDown' ? 1 : -1));
+    } else if (event.key.length === 1 && event.key !== ' ' && !event.ctrlKey && !event.metaKey && !event.altKey) {
+      event.preventDefault();
+      const now = Date.now();
+      indexSearch = (now - indexSearchAt < 700 ? indexSearch : '') + event.key.toLocaleLowerCase();
+      indexSearchAt = now;
+      const match = indexItems.findIndex(item => item.querySelector('.entry-index-author').textContent.toLocaleLowerCase().startsWith(indexSearch));
+      if (match >= 0) focusIndex(match);
+    }
+  });
+  const indexControl = entryIndex.closest('.entry-index');
+  document.addEventListener('pointerdown', event => { if (!indexControl.contains(event.target)) closeIndex(); });
+  document.addEventListener('focusin', event => { if (!indexControl.contains(event.target)) closeIndex(); });
   const selected = Object.fromEntries(facets.map(f => [f.id, new Set()]));
   const rendered = new Map();
   const inputs = [];
@@ -485,13 +541,6 @@ async function start() {
   }
   }
   byId('reset').addEventListener('click', clear);
-  byId('entry-index').addEventListener('change', event => {
-    const c = indexed.get(event.target.value);
-    if (!c) return;
-    if (cards.includes(c)) showEntry(c);
-    else { history.pushState(null, '', passageURL(c)); followHash(); }
-    event.target.value = '';
-  });
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const anchor = event.target.closest('a');
