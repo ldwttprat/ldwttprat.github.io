@@ -638,7 +638,13 @@ function alignHeroFigure() {
     return Math.max(0, ...[...range.getClientRects()].map(rect => rect.right));
   };
   const preludeEl = document.querySelector('.hero-prelude');
-  const contentRight = Math.max(...[...title.children].map(textRight), preludeEl ? textRight(preludeEl) : 0);
+  // The sentence's text only; the decorative arrow after it points into the open space.
+  const preludeRight = () => {
+    const arrow = preludeEl.querySelector('.arlequin-arrow'); const range = document.createRange();
+    range.selectNodeContents(preludeEl); if (arrow) range.setEndBefore(arrow);
+    return Math.max(0, ...[...range.getClientRects()].map(rect => rect.right));
+  };
+  const contentRight = Math.max(...[...title.children].map(textRight), preludeEl ? preludeRight() : 0);
   const frameRight = window.innerWidth - parseFloat(getComputedStyle(document.querySelector('.topbar')).paddingRight);
   // The porcelain sits slightly left of center within the animation frame.
   const target = (contentRight + frameRight) / 2;
@@ -649,6 +655,7 @@ function alignHeroFigure() {
   if (prelude) {
     const imageBox = image.getBoundingClientRect();
     const words = document.createRange(); words.selectNodeContents(prelude);
+    const arrowEl = prelude.querySelector('.arlequin-arrow'); if (arrowEl) words.setEndBefore(arrowEl);
     const sentence = words.getBoundingClientRect();
     const band = y => Math.min(39, Math.max(0, Math.floor((y - imageBox.top) / imageBox.height * 40)));
     let edge = 1;
