@@ -21,11 +21,24 @@
         "poetry": "Poetry",
         "music": "Music & songwriting",
         "philosophy": "Philosophy",
-        "religion": "Religious thought & practice",
-        "religious-studies": "Religious studies",
+        "religion": "Religion & religious studies",
         "society": "Society & culture",
+        "science-technology": "Science & technology",
         "mind-behavior": "Mind, behavior & technology",
         "ecology": "Ecology & environment"
+      }
+    },
+    {
+      "id": "method",
+      "label": "Methods",
+      "terms": {
+        "experiment": "Experiment",
+        "field-experiment": "Field experiment",
+        "survey": "Survey",
+        "focus-groups": "Focus groups & workshops",
+        "interviews": "Interviews",
+        "ethnography": "Ethnography",
+        "review": "Review or commentary"
       }
     },
     {
@@ -1474,8 +1487,7 @@
           "nineteenth"
         ],
         "domain": [
-          "philosophy",
-          "mind-behavior"
+          "philosophy"
         ],
         "geography": [
           "north-america"
@@ -1612,7 +1624,7 @@
         ],
         "domain": [
           "society",
-          "religious-studies"
+          "religion"
         ],
         "geography": [
           "asia",
@@ -1750,7 +1762,7 @@
         ],
         "domain": [
           "society",
-          "religious-studies"
+          "religion"
         ],
         "geography": [
           "europe"
@@ -3197,7 +3209,7 @@
           "contemporary"
         ],
         "domain": [
-          "religious-studies"
+          "religion"
         ],
         "geography": [
           "europe"
@@ -3241,7 +3253,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "mind-behavior"
+          "science-technology"
         ],
         "geography": [
           "asia"
@@ -3921,6 +3933,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "review"
         ]
       },
       "background_sources": [
@@ -3968,6 +3983,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "method": [
+          "review"
         ]
       },
       "background_sources": [
@@ -4015,6 +4033,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "experiment"
         ]
       },
       "background_sources": [
@@ -4061,6 +4082,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "method": [
+          "experiment"
         ]
       },
       "background_sources": [
@@ -4107,7 +4131,10 @@
         "geography": [
           "north-america"
         ],
-        "gender": []
+        "gender": [],
+        "method": [
+          "experiment"
+        ]
       },
       "background_sources": [
         "https://doi.org/10.1037/xge0000098"
@@ -4153,7 +4180,10 @@
         "geography": [
           "north-america"
         ],
-        "gender": []
+        "gender": [],
+        "method": [
+          "experiment"
+        ]
       },
       "background_sources": [
         "https://doi.org/10.1037/h0025848"
@@ -4200,7 +4230,10 @@
           "north-america",
           "asia"
         ],
-        "gender": []
+        "gender": [],
+        "method": [
+          "experiment"
+        ]
       },
       "background_sources": [
         "https://doi.org/10.1521/soco.2015.33.4.308"
@@ -4246,7 +4279,10 @@
         "geography": [
           "europe"
         ],
-        "gender": []
+        "gender": [],
+        "method": [
+          "experiment"
+        ]
       },
       "background_sources": [
         "https://doi.org/10.1080/09658211.2020.1727519"
@@ -4296,6 +4332,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "experiment"
         ]
       },
       "background_sources": [
@@ -4345,6 +4384,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "survey"
         ]
       },
       "background_sources": [
@@ -4394,6 +4436,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "experiment"
         ]
       },
       "background_sources": [
@@ -4441,6 +4486,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "experiment"
         ]
       },
       "background_sources": [
@@ -4490,6 +4538,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "method": [
+          "experiment"
         ]
       },
       "background_sources": [
@@ -4538,6 +4589,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "method": [
+          "field-experiment"
         ]
       },
       "background_sources": [
@@ -4584,7 +4638,10 @@
         "geography": [
           "asia"
         ],
-        "gender": []
+        "gender": [],
+        "method": [
+          "experiment"
+        ]
       },
       "background_sources": [
         "https://doi.org/10.1080/10447318.2025.2598868"
@@ -4632,6 +4689,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "field-experiment"
         ]
       },
       "background_sources": [
@@ -4677,7 +4737,10 @@
           "asia",
           "north-america"
         ],
-        "gender": []
+        "gender": [],
+        "method": [
+          "experiment"
+        ]
       },
       "background_sources": [
         "https://doi.org/10.1145/3706598.3713564"
@@ -4725,6 +4788,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "method": [
+          "review"
         ]
       },
       "background_sources": [
@@ -4774,6 +4840,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "experiment"
         ]
       },
       "background_sources": [
@@ -4824,6 +4893,10 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "ethnography",
+          "interviews"
         ]
       },
       "background_sources": [
@@ -4994,7 +5067,7 @@
           "contemporary"
         ],
         "domain": [
-          "religious-studies"
+          "religion"
         ],
         "geography": [
           "north-america",
@@ -5048,6 +5121,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "method": [
+          "focus-groups"
         ]
       },
       "background_sources": [
@@ -5098,6 +5174,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "method": [
+          "focus-groups"
         ]
       },
       "background_sources": [
@@ -5147,6 +5226,9 @@
         ],
         "gender": [
           "nonbinary"
+        ],
+        "method": [
+          "focus-groups"
         ]
       },
       "background_sources": [
@@ -5199,6 +5281,10 @@
         ],
         "gender": [
           "men"
+        ],
+        "method": [
+          "survey",
+          "interviews"
         ]
       },
       "background_sources": [

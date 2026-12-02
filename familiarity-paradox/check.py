@@ -48,7 +48,9 @@ print(f'Checked {len(cards)} entries and {len(music)} recordings')
 for collection in ('passages', 'research'):
     subset = [c for c in cards if c['collection'] == collection]
     disciplines = Counter(t for c in subset for t in c['tags']['domain'])
-    assert all(n > 1 for n in disciplines.values()), f'{collection}: broaden singleton disciplines {disciplines}'
+    # Lindsey chose Science & technology for Mori on 2026-12-02 while foundational companions are found; remove once it holds two.
+    allowed = {('passages', 'science-technology')}
+    assert all(n > 1 or (collection, term) in allowed for term, n in disciplines.items()), f'{collection}: broaden singleton disciplines {disciplines}'
     print(collection, len(subset))
-    for facet in ('era', 'geography', 'gender'):
-        print(' ', facet, dict(Counter(t for c in subset for t in c['tags'][facet])))
+    for facet in ('era', 'domain', 'method', 'geography', 'gender'):
+        print(' ', facet, dict(Counter(t for c in subset for t in c['tags'].get(facet, []))))

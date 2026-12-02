@@ -334,6 +334,7 @@ async function start() {
       row.append(input, node('span', label, 'label'), number); options.append(row);
       inputs.push({input, number, label, facet:f.id, term});
     }
+    if (!options.children.length) continue; // e.g. Methods appears only where studies are shown
     detail.append(options); byId('facets').append(detail);
   }
   }
@@ -402,7 +403,7 @@ async function start() {
     const artwork = [
       ['Opening engraving', 'Gabriel Huquier after Claude Gillot · Bibliothèque nationale de France · Public domain. Unmodified.'],
       ['Derby porcelain, front and profile', 'Metropolitan Museum of Art · CC0.'],
-      ['Animated hero', 'Adapted from Lindsey’s existing Canva animation of the Derby porcelain bust; transparent crop and lossless WebP conversion. Original object images: Metropolitan Museum of Art · CC0.'],
+      ['Hero', 'Derby Porcelain Manufactory, Bust of Harlequin, ca. 1770s, with the background removed. Metropolitan Museum of Art · CC0.'],
       ['Frightened Harlequin', 'Meissen · Metropolitan Museum of Art · CC0.'],
       ['Arlequin illustration', 'Maurice Sand, 1860 · Public domain.'],
       ['Tristano Martinelli', 'Seventeenth-century costume image · Public domain.'],
@@ -623,9 +624,10 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
 }
 
 // Center the hero bust in the open space to the right of the title and opening sentence (Lindsey, 2 December).
-const HERO_LEFT_EDGE = [.636, .2, .16, .138, .124, .124, .124, .129, .142, .116, .104, .104, .131, .173, .173, .198,
-  .096, .076, .069, .06, .051, .049, .051, .071, .1, .122, .147, .164, .176, .193, .207, .22, .227, .231, .238, .26,
-  .278, .291, .298, .304];
+// The still bust’s leftmost opaque point in 40 horizontal bands, as a share of the image width (assets/arlequin-front.png).
+const HERO_LEFT_EDGE = [1, 1, 1, 1, .556, .398, .327, .296, .273, .256, .245, .234, .223, .205, .2, .2, .22, .27, .297, .229,
+  .185, .176, .173, .165, .162, .162, .167, .181, .203, .22, .235, .245, .254, .266, .275, .282, .286, .288, .298, .316];
+const HERO_RIGHT = .786; // rightmost opaque point of the bust
 function alignHeroFigure() {
   const image = document.querySelector('.hero-animation');
   const title = byId('page-title');
@@ -647,9 +649,9 @@ function alignHeroFigure() {
   };
   const contentRight = Math.max(...[...title.children].map(textRight), preludeEl ? preludeRight() : 0);
   const frameRight = window.innerWidth - parseFloat(getComputedStyle(document.querySelector('.topbar')).paddingRight);
-  // The porcelain sits slightly left of center within the animation frame.
+  // The porcelain sits slightly left of center within the image.
   const target = (contentRight + frameRight) / 2;
-  let left = target - frame.left - width * .48;
+  let left = target - frame.left - width * .474;
   // On smaller screens, nudge right only as far as needed to keep the bust clear of the opening sentence.
   // HERO_LEFT_EDGE is the bust's leftmost opaque point in 40 horizontal bands, taken across every animation frame.
   const prelude = document.querySelector('.hero-prelude');
@@ -662,6 +664,11 @@ function alignHeroFigure() {
     let edge = 1;
     for (let b = band(sentence.top); b <= band(sentence.bottom); b += 1) edge = Math.min(edge, HERO_LEFT_EDGE[b]);
     left = Math.max(left, sentence.right - frame.left + 28 - width * edge);
+  }
+  // Keep clear room between the bust and the museum caption on the right edge (Lindsey, 2 December).
+  const caption = image.closest('.hero-figure').querySelector('figcaption');
+  if (caption && getComputedStyle(caption).display !== 'none') {
+    left = Math.min(left, caption.getBoundingClientRect().left - frame.left - 80 - width * HERO_RIGHT);
   }
   image.style.left = `${left}px`;
   image.style.right = 'auto';
@@ -676,15 +683,12 @@ window.addEventListener('resize', alignHeroFigure, {passive:true});
   const toggle = byId('motion-toggle');
   if (!toggle) return;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  const hero = document.querySelector('.hero-animation');
-  const moving = hero ? hero.getAttribute('src') : '';
   let paused = false;
   try { paused = localStorage.getItem('familiarity-motion') === 'paused'; } catch (error) { /* storage unavailable */ }
   const apply = () => {
     document.documentElement.classList.toggle('motion-paused', paused);
     toggle.hidden = reduce.matches;
     toggle.textContent = paused ? 'Play motion' : 'Pause motion';
-    if (hero) hero.src = paused ? 'assets/arlequin-hero-still.png' : moving;
     arlequinVisits.setPaused(paused);
   };
   toggle.addEventListener('click', () => {

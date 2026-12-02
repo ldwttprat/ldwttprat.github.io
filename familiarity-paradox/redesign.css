@@ -429,3 +429,14 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
 /* Phrases that never split across lines (Lindsey, 2 December): her name and “Inclusive AI Lab blog post.”, marked .nowrap in the HTML.
    Welcome paragraphs avoid a lone last word. */
 .collection-opening p { text-wrap:pretty }
+
+/* Still bust (Lindsey, 2 December): the 1280-pixel three-quarter photograph, cropped in to hat, face and ruff. app.js centers it in the open
+   space, keeps it clear of the opening sentence and of the caption, and lets the title invert where it crosses the hat. */
+@media screen and (min-width:521px) {
+  .hero-figure img.hero-animation { top:-13%; bottom:auto; height:140%; animation:none }
+  .hero h1 { mix-blend-mode:difference }
+  .arlequin-arrow svg { width:clamp(220px,25vw,420px) }
+}
+@media screen and (max-width:520px) {
+  .hero-figure img.hero-animation { top:-3%; bottom:auto; height:88%; left:50%; right:auto; transform:translateX(-47.4%); animation:none }
+}
