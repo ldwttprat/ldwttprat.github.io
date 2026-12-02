@@ -414,6 +414,14 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
 @media (min-width:521px) { .collection-explore .entry-index { font-size:clamp(1.25rem,2vw,2.125rem); padding-left:28px; padding-right:68px } }
 @media (max-width:520px) { .collection-explore .entry-index { width:calc(100% - 24px); padding:14px 44px 14px 14px; font-size:.9375rem; background-position:right 14px center } }
 
+/* Keep the bold preview independent of the native menu's font size. Native
+   popups can ignore option sizes and use the select's own font instead. */
+.collection-explore .entry-index { display:flex; align-items:center }
+.entry-index-preview { display:block; min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis }
+.entry-index-menu { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; font:400 1rem/1.5 var(--sans); letter-spacing:0; text-transform:none }
+.collection-explore .entry-index-menu option,.collection-explore .entry-index-menu optgroup { font:inherit; letter-spacing:0; text-transform:none }
+.entry-index:focus-within { outline:3px solid var(--slate); outline-offset:4px }
+
 /* A loopy, hand-drawn vermilion arrow from “Just ask Arlequin.” toward the bust (Lindsey, 2 December). Decorative only. */
 .arlequin-arrow { position:relative; display:inline-block; width:0; height:1em; vertical-align:baseline; pointer-events:none }
 .arlequin-arrow svg { position:absolute; left:.3em; bottom:-.2em; width:clamp(280px,33vw,560px); height:auto; overflow:visible }

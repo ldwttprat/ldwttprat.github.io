@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;900&amp;family=Inter+Tight:wght@700;900&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261201-all-images1">
-  <link rel="stylesheet" href="redesign.css?v=20261202-za">
+  <link rel="stylesheet" href="redesign.css?v=20261202-menu">
   <script src="app.js?v=20261202-zb" defer></script>
 </head>
 <body id="page-top" data-collection="research">
@@ -62,7 +62,10 @@
           <div class="name-band name-band-bottom"><div class="name-track"></div></div>
         </div>
       <label class="index-label screen-reader" for="entry-index">Jump to an entry</label>
-      <select id="entry-index" class="entry-index"><option value="">Choose a writer or work…</option></select>
+      <div class="entry-index">
+        <span class="entry-index-preview" aria-hidden="true">Choose a writer or work…</span>
+        <select id="entry-index" class="entry-index-menu"><option value="">Choose a writer or work…</option></select>
+      </div>
       </div>
     </div>
     <div class="layout">
