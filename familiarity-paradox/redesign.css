@@ -376,3 +376,18 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
 .hero-prelude { font-size:clamp(1.25rem,1.9vw,1.75rem) }
 .collection-explore .entry-index { appearance:none; -webkit-appearance:none; padding-right:56px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 22px center; background-size:14px 9px }
 @media (max-width:520px) { .collection-explore .entry-index { padding-right:44px; background-position:right 16px center } }
+
+/* Mock 3 hero (Lindsey, 2 December): a light serif “the” over heavy, tightly set “familiarity paradox”,
+   left-aligned in the frame; a larger left-aligned opening sentence; the bust fills the hero height with its base on the bottom edge. */
+@media screen and (min-width:521px) {
+  .hero h1 { width:auto; max-width:none; margin:clamp(24px,5vh,64px) 0 0 var(--frame-inset); padding:0; font-family:'Inter Tight',var(--sans); font-weight:900; font-optical-sizing:auto; font-size:clamp(4rem,min(13.5vw,21vh),15rem); line-height:.84; letter-spacing:-.055em; mix-blend-mode:normal; text-align:left }
+  .hero-prelude { bottom:clamp(62px,9vh,120px); font-size:clamp(1.5rem,min(2.7vw,4.4vh),2.75rem); width:min(30ch,52%); line-height:1.2; letter-spacing:-.02em }
+  .hero-figure img.hero-animation { top:auto; bottom:-1.5%; height:100% }
+}
+.hero h1 .title-the { display:block; font-family:var(--serif); font-weight:300; font-size:.6em; letter-spacing:-.04em; line-height:1; margin:0 0 .02em .03em }
+.hero h1 .title-line,.hero h1 .title-script { display:block; font-family:inherit; font-weight:inherit; font-style:normal; font-size:1em; text-align:left; padding:0; margin:0 }
+@media screen and (max-width:520px) {
+  .hero h1 { font-family:'Inter Tight',var(--sans); font-weight:900; font-size:18vw; line-height:.86; letter-spacing:-.05em; text-align:left }
+}
+.nowrap { white-space:nowrap }
+.arlequin-invitation { white-space:nowrap }

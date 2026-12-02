@@ -619,24 +619,27 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   numberObserver.observe(byId('collection-size'));
 }
 
-// Center the hero bust on “paradox” at desktop widths; the image otherwise hugs the window edge.
+// Center the hero bust in the open space to the right of the title and opening sentence (Lindsey, 2 December).
 const HERO_LEFT_EDGE = [.636, .2, .16, .138, .124, .124, .124, .129, .142, .116, .104, .104, .131, .173, .173, .198,
   .096, .076, .069, .06, .051, .049, .051, .071, .1, .122, .147, .164, .176, .193, .207, .22, .227, .231, .238, .26,
   .278, .291, .298, .304];
 function alignHeroFigure() {
   const image = document.querySelector('.hero-animation');
-  const word = document.querySelector('.title-script');
-  if (!image || !word) return;
+  const title = byId('page-title');
+  if (!image || !title) return;
   if (window.innerWidth <= 520) { image.style.removeProperty('left'); image.style.removeProperty('right'); return; }
   const frame = image.closest('.hero-figure').getBoundingClientRect();
-  const range = document.createRange(); range.selectNodeContents(word);
-  const text = range.getBoundingClientRect();
   const width = image.getBoundingClientRect().width;
-  // Line the bust up with the red writer/work box below when that box sits in the right-hand column (Lindsey, 2 December);
-  // otherwise center it on “paradox”. The porcelain sits slightly left of center within the animation frame.
-  const explore = document.querySelector('.collection-explore')?.getBoundingClientRect();
-  const target = explore && explore.width && (explore.left + explore.right) / 2 > window.innerWidth * .55
-    ? (explore.left + explore.right) / 2 : (text.left + text.right) / 2;
+  // Measure the set text itself; the title lines are blocks as wide as the window.
+  const textRight = element => {
+    const range = document.createRange(); range.selectNodeContents(element);
+    return Math.max(0, ...[...range.getClientRects()].map(rect => rect.right));
+  };
+  const preludeEl = document.querySelector('.hero-prelude');
+  const contentRight = Math.max(...[...title.children].map(textRight), preludeEl ? textRight(preludeEl) : 0);
+  const frameRight = window.innerWidth - parseFloat(getComputedStyle(document.querySelector('.topbar')).paddingRight);
+  // The porcelain sits slightly left of center within the animation frame.
+  const target = (contentRight + frameRight) / 2;
   let left = target - frame.left - width * .48;
   // On smaller screens, nudge right only as far as needed to keep the bust clear of the opening sentence.
   // HERO_LEFT_EDGE is the bust's leftmost opaque point in 40 horizontal bands, taken across every animation frame.
