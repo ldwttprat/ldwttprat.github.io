@@ -22,9 +22,11 @@
         "music": "Music & songwriting",
         "philosophy": "Philosophy",
         "religion": "Religion & religious studies",
+        "psychology": "Psychology & cognitive science",
+        "hci": "Human–computer interaction & responsible AI",
+        "communication-economics": "Communication, media & economics",
         "society": "Society & culture",
         "science-technology": "Science & technology",
-        "mind-behavior": "Mind, behavior & technology",
         "ecology": "Ecology & environment"
       }
     },
@@ -3926,7 +3928,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "europe"
@@ -3976,7 +3978,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america"
@@ -4026,7 +4028,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america"
@@ -4075,7 +4077,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america"
@@ -4126,7 +4128,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america"
@@ -4175,7 +4177,7 @@
           "late-twentieth"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america"
@@ -4224,7 +4226,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america",
@@ -4274,7 +4276,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "europe"
@@ -4325,7 +4327,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "asia"
@@ -4376,7 +4378,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "communication-economics"
         ],
         "geography": [
           "north-america",
@@ -4428,7 +4430,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "europe",
@@ -4479,7 +4481,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "europe"
@@ -4531,7 +4533,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america"
@@ -4582,7 +4584,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "asia"
@@ -4633,7 +4635,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "hci"
         ],
         "geography": [
           "asia"
@@ -4681,8 +4683,8 @@
           "contemporary"
         ],
         "domain": [
-          "society",
-          "mind-behavior"
+          "communication-economics",
+          "society"
         ],
         "geography": [
           "africa"
@@ -4731,7 +4733,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "hci"
         ],
         "geography": [
           "asia",
@@ -4781,7 +4783,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior"
+          "psychology"
         ],
         "geography": [
           "north-america"
@@ -4832,7 +4834,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior",
+          "hci",
           "society"
         ],
         "geography": [
@@ -4885,7 +4887,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior",
+          "communication-economics",
           "society"
         ],
         "geography": [
@@ -5113,7 +5115,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior",
+          "hci",
           "society"
         ],
         "geography": [
@@ -5165,7 +5167,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior",
+          "hci",
           "society"
         ],
         "geography": [
@@ -5218,7 +5220,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior",
+          "hci",
           "society"
         ],
         "geography": [
@@ -5270,7 +5272,7 @@
           "contemporary"
         ],
         "domain": [
-          "mind-behavior",
+          "hci",
           "society"
         ],
         "geography": [
