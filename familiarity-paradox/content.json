@@ -108,7 +108,8 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:David_Byrne_2009.04.24_016.jpg",
         "source_width": 1537,
         "source_height": 1023
-      }
+      },
+      "track": "once-in-a-lifetime"
     },
     {
       "id": "smith-insider-research",
@@ -242,6 +243,52 @@
         "alt": "Oumou Sangaré in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 1277
+      }
+    },
+    {
+      "collection": "passages",
+      "note": "Hur lists the shows and quotes earlier records; he does not describe how spectators reacted.",
+      "background_sources": [
+        "https://asia.ubc.ca/?p=46138"
+      ],
+      "id": "hur-asakusa-lifelike-dolls",
+      "author": "Nam-lin Hur",
+      "date": "2000",
+      "country": "Japan / Canada",
+      "short_background": "Japan · Canada",
+      "quote": "competed with one another to reproduce traditional cultural themes, popular actors and heroes, the world of Yoshiwara courtesans, and the daily lives of Edoites",
+      "context": "On the grounds of Sensōji in Asakusa, Edo’s show makers worked in straw, bamboo, mother-of-pearl, and papier-mâché. In 1855 crowds paid to see lifelike dolls, among them an effigy of the kabuki star Ichikawa Danjūrō, who had taken his own life, on his way to paradise. Familiar faces and scenes, made lifelike, drew the crowds.",
+      "work": "Prayer and Play in Late Tokugawa Japan: Asakusa Sensōji and Edo Society",
+      "citation": "Harvard University Asia Center, 2000, p. 61; the 1855 show is listed on pp. 60–61, n. 48.",
+      "url": "https://openlibrary.org/search?q=Prayer+and+Play+in+Late+Tokugawa+Japan",
+      "background_url": "https://asia.ubc.ca/?p=46138",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "religion",
+          "society"
+        ],
+        "geography": [
+          "asia",
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "portrait": {
+        "alt": "Utagawa Kuniyoshi’s 1855 print of the lifelike dolls shown at Asakusa Okuyama, depicting legendary long-armed and long-legged peoples.",
+        "credit": "Utagawa Kuniyoshi, Asakusa Okuyama iki-ningyō, 1855 · British Museum",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Asakusa_Okuyama_ikiningyo_%E6%B5%85%E8%8D%89%E5%A5%A5%E5%B1%B1%E7%94%9F%E4%BA%BA%E5%BD%A2_(Living_Dolls_of_Asakusa%27s_Okuyama)_(BM_2008,3037.18202).jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/hur-kuniyoshi-ikiningyo.jpg",
+        "modified": true,
+        "kind": "artwork",
+        "source_width": 1089,
+        "source_height": 1600
       }
     },
     {
@@ -733,6 +780,51 @@
       }
     },
     {
+      "collection": "passages",
+      "note": "Read in an ebook without page numbers; the print page follows standard citations.",
+      "background_sources": [
+        "https://doi.org/10.1145/365153.365168"
+      ],
+      "id": "weizenbaum-eliza-secretary",
+      "author": "Joseph Weizenbaum",
+      "date": "1976",
+      "country": "Germany / United States",
+      "short_background": "Germany · United States",
+      "quote": "What I had not realized is that extremely short exposures to a relatively simple computer program could induce powerful delusional thinking in quite normal people.",
+      "context": "Weizenbaum wrote ELIZA in the mid-1960s, a short program that answered typed sentences in the manner of a psychotherapist. His secretary had watched him build it for months and knew it was only a program. After a few exchanges she asked him to leave the room. He was startled by how quickly people became emotionally involved with it.",
+      "work": "Computer Power and Human Reason: From Judgment to Calculation",
+      "citation": "W. H. Freeman, 1976, Introduction (about pp. 6–7).",
+      "url": "https://openlibrary.org/search?q=Computer+Power+and+Human+Reason+Weizenbaum",
+      "background_url": "https://doi.org/10.1145/365153.365168",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "science-technology"
+        ],
+        "geography": [
+          "europe",
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "portrait": {
+        "alt": "Joseph Weizenbaum in 1982, seated, hands folded.",
+        "credit": "Rochester Institute of Technology, News and Events, 1982",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Weizenbaum_1982.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/weizenbaum-1982.jpg",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 692,
+        "source_height": 1017
+      }
+    },
+    {
       "id": "adichie-single-story",
       "author": "Chimamanda Ngozi Adichie",
       "date": "2009",
@@ -1208,6 +1300,50 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "modified": true
+      }
+    },
+    {
+      "collection": "passages",
+      "note": "Read in an advance copy; wording to be checked against the published book.",
+      "background_sources": [
+        "https://en.wikipedia.org/wiki/Sherry_Turkle"
+      ],
+      "id": "turkle-pretend-empathy",
+      "author": "Sherry Turkle",
+      "date": "2026",
+      "country": "United States",
+      "short_background": "United States",
+      "quote": "What you can show is pretend empathy, and when we engage with you, we begin to feel that pretend empathy might be empathy enough.",
+      "context": "Turkle opens the book by addressing ChatGPT directly. Asked about a child arranging her books, it answered in an intimate register about the calm she might have felt. Chatbots now keep company with people looking for solace and love, Turkle writes, though they were never born and have known no loss.",
+      "work": "Artificial Intimacy",
+      "citation": "Little, Brown, 2026, Preface.",
+      "url": "https://openlibrary.org/search?q=Artificial+Intimacy+Turkle",
+      "background_url": "https://en.wikipedia.org/wiki/Sherry_Turkle",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "science-technology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "alt": "Sherry Turkle in 2009, listening.",
+        "credit": "jeanbaptisteparis, 2009 (cropped)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sherry_Turkle.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "src": "assets/entry-art/turkle-2009.jpg",
+        "modified": true,
+        "kind": "artwork",
+        "source_width": 2160,
+        "source_height": 1440
       }
     },
     {
@@ -1699,6 +1835,49 @@
       }
     },
     {
+      "collection": "passages",
+      "background_sources": [
+        "https://en.wikipedia.org/wiki/Nathan_Hill_(writer)"
+      ],
+      "id": "hill-wellness-cling",
+      "author": "Nathan Hill",
+      "date": "2023",
+      "country": "United States",
+      "short_background": "United States",
+      "quote": "When you cling too hard to what you want, you miss what’s really there.",
+      "context": "Near the novel’s end, Jack looks back at his family in Kansas. His mother clung so hard to her needs that she drove people away, and Jack sees he did the same with his wife, Elizabeth. He needed her so much that he choked the life out of their marriage. His late sister, Evelyn, had tried to teach him this long before.",
+      "work": "Wellness",
+      "citation": "Knopf, 2023, p. 575. Evelyn’s words are set in italics in the novel.",
+      "url": "https://openlibrary.org/search?q=Wellness+Nathan+Hill",
+      "background_url": "https://en.wikipedia.org/wiki/Nathan_Hill_(writer)",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "portrait": {
+        "alt": "Nathan Hill speaking at the LiteratureXchange festival in Aarhus, 2026.",
+        "credit": "Hreinn Gudlaugsson, 2026 (cropped)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nathan-Hill_DSC00835.jpg",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "src": "assets/entry-art/nathan-hill-2026.jpg",
+        "modified": true,
+        "kind": "artwork",
+        "source_width": 1200,
+        "source_height": 800
+      }
+    },
+    {
       "id": "mingyur-familiar-freedom",
       "author": "Yongey Mingyur Rinpoche & Eric Swanson",
       "date": "2007",
@@ -2183,6 +2362,50 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "modified": true
+      }
+    },
+    {
+      "collection": "passages",
+      "note": "Graham dates most of the text to about 300 CE, possibly the work of one hand.",
+      "background_sources": [
+        "https://en.wikipedia.org/wiki/Liezi"
+      ],
+      "id": "liezi-yan-shi-automaton",
+      "author": "Liezi (compiled text)",
+      "date": "c. 300 CE",
+      "country": "China",
+      "short_background": "China",
+      "quote": "王以爲實人也",
+      "translation": "“The King thought it really was a man.” — translated by A. C. Graham",
+      "context": "A craftsman, Yan Shi, presents King Mu of Zhou with a figure that sings and dances. The king takes it for a man until it winks at the ladies of his court, and in a rage he orders the craftsman killed. Yan Shi takes the figure apart. It is leather, wood, glue, and lacquer.",
+      "work": "列子 · 湯問 (The Questions of T’ang)",
+      "citation": "Chinese from Wikisource. English from A. C. Graham, The Book of Lieh-tzŭ (John Murray, 1960), p. 111.",
+      "url": "https://zh.wikisource.org/wiki/列子/湯問篇",
+      "background_url": "https://en.wikipedia.org/wiki/Liezi",
+      "tags": {
+        "era": [
+          "ancient"
+        ],
+        "domain": [
+          "philosophy",
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": []
+      },
+      "portrait": {
+        "alt": "A devotional image of Liezi, the sage who rides the wind.",
+        "credit": "Unknown artist; image presented in 1911",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Liezi-1921.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/liezi-1921.jpg",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 1051,
+        "source_height": 1486
       }
     },
     {
@@ -2672,6 +2895,50 @@
       }
     },
     {
+      "collection": "passages",
+      "background_sources": [
+        "https://en.wikipedia.org/wiki/Kathasaritsagara"
+      ],
+      "id": "somadeva-wooden-city",
+      "author": "Somadeva",
+      "date": "11th century",
+      "country": "India",
+      "short_background": "India",
+      "quote": "kāṣṭhayantramayaṃ sarvaṃ ceṣṭamānaṃ sajīvavat",
+      "translation": "“merchants, women, and citizens were wooden automata, that moved as if they were alive, but were recognised as lifeless by their want of speech” — translated by C. H. Tawney",
+      "context": "In this Kashmiri story collection, Prince Naravāhanadatta walks through a seaside city of traders, courtesans, and townspeople. Only their silence gives them away. A lonely carpenter made the whole population of wood, he explains, because wishing could bring him food but not a wife or companions.",
+      "work": "Kathāsaritsāgara (Ocean of the Streams of Story) 7.9.10–11",
+      "citation": "Sanskrit from GRETIL (Durgaprasad and Parab edition). English from C. H. Tawney, The Kathá Sarit Ságara, vol. 1 (Asiatic Society, 1880), p. 390.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.55149",
+      "background_url": "https://en.wikipedia.org/wiki/Kathasaritsagara",
+      "tags": {
+        "era": [
+          "middle-period"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "portrait": {
+        "alt": "A painted folio from an early seventeenth-century Kathāsaritsāgara manuscript.",
+        "credit": "Unknown artist, folio from a Kathāsaritsāgara, early 1600s",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Folio_from_Kathasaritsagara.JPG",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/kathasaritsagara-folio.jpg",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 2685,
+        "source_height": 4431
+      }
+    },
+    {
       "id": "novalis-romanticizing",
       "author": "Novalis",
       "date": "1798",
@@ -3149,6 +3416,51 @@
         "alt": "Binyavanga Wainaina in a cutout from the credited photograph.",
         "source_width": 1700,
         "source_height": 1470
+      }
+    },
+    {
+      "collection": "passages",
+      "note": "Hozumi Ikan recorded the conversation in his commentary on jōruri.",
+      "background_sources": [
+        "https://en.wikipedia.org/wiki/Chikamatsu_Monzaemon"
+      ],
+      "id": "chikamatsu-skin-thin",
+      "author": "Chikamatsu Monzaemon, as recorded by Hozumi Ikan",
+      "date": "1738",
+      "country": "Japan",
+      "short_background": "Japan",
+      "quote": "藝といふものハ実と虚との皮膜の間にあるもの也",
+      "translation": "“Art lies in the skin-thin space between the real and the make-believe.” — translation for this collection",
+      "context": "Asked whether actors should copy real life exactly, the playwright points to stage makeup. A real chief retainer does not paint his face, yet no one would enjoy an actor who walked on unshaven and balding to match him. Pleasure, Chikamatsu says, lies between the real and the made-up.",
+      "work": "難波土産 (Naniwa miyage), opening section",
+      "citation": "Hozumi Ikan, Naniwa miyage (Osaka, 1738); University of Tokyo, Katei Bunko copy.",
+      "url": "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/5d0071c9-c51a-4a84-b2c6-abd4d0fe6bbf",
+      "background_url": "https://en.wikipedia.org/wiki/Chikamatsu_Monzaemon",
+      "tags": {
+        "era": [
+          "early-modern"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "portrait": {
+        "alt": "A seated portrait of Chikamatsu Monzaemon beneath a long inscription.",
+        "credit": "Portrait of Chikamatsu Monzaemon",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chikamatsu_Monzaemon.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/chikamatsu-portrait.jpg",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 291,
+        "source_height": 498
       }
     },
     {
@@ -3636,6 +3948,51 @@
         "alt": "Oneohtrix Point Never in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 2501
+      }
+    },
+    {
+      "collection": "passages",
+      "note": "Tyler’s print page to be confirmed.",
+      "background_sources": [
+        "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
+      ],
+      "id": "murasaki-genji-likeness",
+      "author": "Murasaki Shikibu",
+      "date": "Early 11th century",
+      "country": "Japan",
+      "short_background": "Japan",
+      "quote": "昔おぼゆる人形をも作り、絵にも描きとりて、行なひはべらむ",
+      "translation": "“I would make a doll in her likeness there, and paint her picture, too, and pursue my devotions before them.” — translated by Royall Tyler",
+      "context": "Kaoru cannot forget Ōigimi, the elder Uji princess, who has died. He tells her younger sister he would make a likeness of her and pray before it. The sister answers that such dolls are cast into streams to carry away impurity, then mentions a half-sister who resembles Ōigimi. That half-sister, Ukifune, becomes his substitute.",
+      "work": "源氏物語 · 宿木 (Yadorigi)",
+      "citation": "Japanese from Wikisource. English from Royall Tyler, The Tale of Genji (Viking, 2001), ch. 49, “The Ivy.”",
+      "url": "https://ja.wikisource.org/wiki/源氏物語/宿木",
+      "background_url": "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+      "tags": {
+        "era": [
+          "middle-period"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "alt": "A scene from the “Yadorigi” chapter of the twelfth-century Genji Monogatari Emaki handscroll.",
+        "credit": "Genji Monogatari Emaki, 12th century, “Yadorigi”",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genji_emaki_YADORIGI_2_(cropped_to_center).JPG",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "src": "assets/entry-art/genji-emaki-yadorigi.jpg",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 2343,
+        "source_height": 2499
       }
     },
     {

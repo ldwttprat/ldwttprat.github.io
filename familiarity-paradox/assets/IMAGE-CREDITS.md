@@ -806,3 +806,60 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 - Source and credit: [Adam Tinworth / NEXT Conference, 2024](https://commons.wikimedia.org/wiki/File:NEXT_Conference_2024_(54023067556).jpg)
 - Rights: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
 - Preparation: Background removed, with AI assistance.
+
+## Nam-lin Hur
+
+- File: `entry-art/hur-kuniyoshi-ikiningyo.jpg`
+- Source and credit: [Utagawa Kuniyoshi, Asakusa Okuyama iki-ningyō, 1855 · British Museum](https://commons.wikimedia.org/wiki/File:Asakusa_Okuyama_ikiningyo_%E6%B5%85%E8%8D%89%E5%A5%A5%E5%B1%B1%E7%94%9F%E4%BA%BA%E5%BD%A2_(Living_Dolls_of_Asakusa%27s_Okuyama)_(BM_2008,3037.18202).jpg)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- Preparation: Cropped and resized.
+
+## Joseph Weizenbaum
+
+- File: `entry-art/weizenbaum-1982.jpg`
+- Source and credit: [Rochester Institute of Technology, News and Events, 1982](https://commons.wikimedia.org/wiki/File:Weizenbaum_1982.jpg)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- Preparation: Resized; no other changes.
+
+## Sherry Turkle
+
+- File: `entry-art/turkle-2009.jpg`
+- Source and credit: [jeanbaptisteparis, 2009 (cropped)](https://commons.wikimedia.org/wiki/File:Sherry_Turkle.jpg)
+- Rights: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)
+- Preparation: Cropped and resized.
+
+## Nathan Hill
+
+- File: `entry-art/nathan-hill-2026.jpg`
+- Source and credit: [Hreinn Gudlaugsson, 2026 (cropped)](https://commons.wikimedia.org/wiki/File:Nathan-Hill_DSC00835.jpg)
+- Rights: [CC0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Preparation: Cropped and resized.
+
+## Liezi (compiled text)
+
+- File: `entry-art/liezi-1921.jpg`
+- Source and credit: [Unknown artist; image presented in 1911](https://commons.wikimedia.org/wiki/File:Liezi-1921.jpg)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- Preparation: Resized; no other changes.
+
+## Somadeva
+
+- File: `entry-art/kathasaritsagara-folio.jpg`
+- Source and credit: [Unknown artist, folio from a Kathāsaritsāgara, early 1600s](https://commons.wikimedia.org/wiki/File:Folio_from_Kathasaritsagara.JPG)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- Preparation: Resized; no other changes.
+
+## Chikamatsu Monzaemon, as recorded by Hozumi Ikan
+
+- File: `entry-art/chikamatsu-portrait.jpg`
+- Source and credit: [Portrait of Chikamatsu Monzaemon](https://commons.wikimedia.org/wiki/File:Chikamatsu_Monzaemon.jpg)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- Preparation: Resized; no other changes.
+
+## Murasaki Shikibu
+
+- File: `entry-art/genji-emaki-yadorigi.jpg`
+- Source and credit: [Genji Monogatari Emaki, 12th century, “Yadorigi”](https://commons.wikimedia.org/wiki/File:Genji_emaki_YADORIGI_2_(cropped_to_center).JPG)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+- Preparation: Resized; no other changes.
+
