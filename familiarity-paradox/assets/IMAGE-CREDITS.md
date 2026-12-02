@@ -863,3 +863,10 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 - Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
 - Preparation: Resized; no other changes.
 
+## Kazuo Ishiguro
+
+- File: `entry-art/ishiguro-2017.jpg`
+- Source and credit: [Frankie Fouganthin, 2017](https://commons.wikimedia.org/wiki/File:Kazuo_Ishiguro_in_Stockholm_2017_02.jpg)
+- Rights: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Preparation: Resized; no other changes.
+

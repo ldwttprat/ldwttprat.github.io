@@ -3952,7 +3952,7 @@
     },
     {
       "collection": "passages",
-      "note": "Tyler’s print page to be confirmed.",
+      "note": "Edward Seidensticker renders the same wish as “If I could just have a statue or a picture of her.” Tyler’s word is a doll; Seidensticker’s, a statue.",
       "background_sources": [
         "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
       ],
@@ -4174,6 +4174,50 @@
         "alt": "Bob Dylan in a cutout from the credited photograph.",
         "source_width": 1620,
         "source_height": 2165
+      }
+    },
+    {
+      "id": "ishiguro-klara-inside-those",
+      "author": "Kazuo Ishiguro",
+      "date": "2021",
+      "country": "United Kingdom / Japan",
+      "short_background": "United Kingdom · Japan",
+      "quote": "There was something very special, but it wasn’t inside Josie. It was inside those who loved her.",
+      "context": "Klara is an Artificial Friend bought as a companion for Josie, an ill girl. Josie’s mother asks Klara to learn Josie so closely that she could continue her, and Klara has practiced walking as Josie walks. Near the end, sitting in the Yard, Klara tells the Manager of her old store why the plan would never have worked.",
+      "work": "Klara and the Sun",
+      "citation": "Knopf, 2021, Part Six.",
+      "url": "https://openlibrary.org/search?q=Klara+and+the+Sun+Ishiguro",
+      "background_url": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+      "background_sources": [
+        "https://en.wikipedia.org/wiki/Kazuo_Ishiguro"
+      ],
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "europe",
+          "asia"
+        ],
+        "gender": [
+          "men"
+        ]
+      },
+      "portrait": {
+        "alt": "Kazuo Ishiguro in Stockholm, 2017.",
+        "credit": "Frankie Fouganthin, 2017",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kazuo_Ishiguro_in_Stockholm_2017_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "src": "assets/entry-art/ishiguro-2017.jpg",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 1219,
+        "source_height": 1500
       }
     },
     {
