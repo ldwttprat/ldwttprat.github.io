@@ -34,6 +34,10 @@ for card in cards:
         assert isinstance(parts, list) and len(parts) > 1, f'{card["id"]}: invalid paired quotations'
         assert all(p.get('label') and p.get('text') for p in parts), f'{card["id"]}: missing quotation attribution'
         assert '\n\n'.join(p['text'] for p in parts) == card['quote'], f'{card["id"]}: paired quotations differ from excerpt'
+    assert 'language' in card['tags'], f'{card["id"]}: missing language review'
+    assert card.get('language_sources'), f'{card["id"]}: missing language evidence'
+    if not card['tags']['language']:
+        assert card.get('language_note'), f'{card["id"]}: unexplained unassigned language'
     assert card.get('background_sources'), f'{card["id"]}: missing author source'
     for facet, terms in card['tags'].items():
         assert facet in vocabulary, f'Unknown facet {facet}'

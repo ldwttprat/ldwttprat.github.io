@@ -497,6 +497,9 @@ async function start() {
         credit.append(node('strong', [...names].join(', ')), document.createTextNode(' · '));
         credit.append(link(portrait.credit || 'Source', portrait.source_url || portrait.src));
         addLicense(credit, portrait);
+        for (const extra of portrait.additional_sources || []) {
+          credit.append(document.createTextNode(' · '), link(extra.label, extra.url));
+        }
         if (portrait.modified) credit.append(document.createTextNode(' · background removed'));
         credits.append(credit);
       }

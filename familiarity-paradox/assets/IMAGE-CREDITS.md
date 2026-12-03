@@ -788,10 +788,10 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Alan Watts
 
-- File: `portraits/alan-watts.png`
-- Source and credit: [University of Vermont Alumni Magazine, 1958; photographer unknown](https://commons.wikimedia.org/wiki/File:Alan_Watts_UVM_15_June_1958.jpg)
-- Rights: [Public domain](https://commons.wikimedia.org/wiki/File:Alan_Watts_UVM_15_June_1958.jpg)
-- Preparation: Background removed, with AI assistance.
+- File: `assets/portraits/alan-watts-later-cutout.png`
+- Source and credit: [Photographer unknown; via Wikipedia, which lists alanwatts.org as the immediate source](https://en.wikipedia.org/wiki/File:Alan_Watts.png)
+- Rights: [Copyrighted photograph; no free license stated](https://en.wikipedia.org/wiki/File:Alan_Watts.png)
+- Preparation: Background removed with AI assistance; display capped to the 312×312 source.
 
 ## Swami Vivekananda
 
@@ -880,55 +880,55 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Approved December 3 card additions
 
-- **Joy Buolamwini** — Niccolò Caranti. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Joy_Buolamwini,_2018_(cropped).jpg). `assets/portraits/joy-buolamwini.jpg`. Source image used intact; no generative edits.
+- **Joy Buolamwini** — Niccolò Caranti. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Joy_Buolamwini,_2018_(cropped).jpg). `assets/portraits/joy-buolamwini-cutout.png`. Background removed with AI assistance.
 
-- **Han Kang** — John Sears. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Han_Kang,_2024_Nobel_Prize_Laureate_in_Literature_(cropped).jpg). `assets/portraits/han-kang.jpg`. Source image used intact; no generative edits.
+- **Han Kang** — John Sears. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Han_Kang,_2024_Nobel_Prize_Laureate_in_Literature_(cropped).jpg). `assets/portraits/han-kang-cutout.png`. Background removed with AI assistance.
 
-- **Vauhini Vara** — Rosie Stephenson-Goodknight (Rosiestep). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Vauhini_Vara_at_2026_AWP_(cropped).jpg). `assets/portraits/vauhini-vara.jpg`. Source image used intact; no generative edits.
+- **Vauhini Vara** — Rosie Stephenson-Goodknight (Rosiestep). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Vauhini_Vara_at_2026_AWP_(cropped).jpg). `assets/portraits/vauhini-vara-cutout.png`. Background removed with AI assistance.
 
-- **Zeyneb Hanoum** — Photographer uncredited; A Turkish Woman’s European Impressions (1913). [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Zennour_Noury-Bey.jpg). `assets/portraits/zeyneb-hanoum.jpg`. Source image used intact; no generative edits.
+- **Zeyneb Hanoum** — Photographer uncredited; A Turkish Woman’s European Impressions (1913). [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Zennour_Noury-Bey.jpg). `assets/portraits/zeyneb-hanoum-cutout.png`. Background removed with AI assistance.
 
-- **Der Ling, recounting Cixi** — Unknown photographer. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Princess_Der_Ling_(1885-1944)_in_1900.jpg). `assets/portraits/der-ling.jpg`. Source image used intact; no generative edits.
+- **Der Ling, recounting Cixi** — Unknown photographer. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Princess_Der_Ling_(1885-1944)_in_1900.jpg). `assets/portraits/der-ling-cutout.png`. Background removed with AI assistance.
 
-- **Emily Ruete (Sayyida Salme)** — Heinrich Friedrich Plate. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Emily_Ruete_(Sayyida_Salme),_Princess_of_Zanzibar.jpg). `assets/portraits/emily-ruete.jpg`. Source image used intact; no generative edits.
+- **Emily Ruete (Sayyida Salme)** — Heinrich Friedrich Plate. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Emily_Ruete_(Sayyida_Salme),_Princess_of_Zanzibar.jpg). `assets/portraits/emily-ruete-cutout.png`. Background removed with AI assistance.
 
-- **Etsu Inagaki Sugimoto** — Unknown photographer. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Etsu_Inagaki_Sugimoto_author_potrait,_A_Daughter_of_The_Samurai.jpg). `assets/portraits/etsu-inagaki-sugimoto.jpg`. Source image used intact; no generative edits.
+- **Etsu Inagaki Sugimoto** — Unknown photographer. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Etsu_Inagaki_Sugimoto_author_potrait,_A_Daughter_of_The_Samurai.jpg). `assets/portraits/etsu-inagaki-sugimoto-cutout.png`. Background removed with AI assistance.
 
-- **Cornelia Sorabji** — Agence Rol. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji_at_the_1924_Braemar_Gathering.jpg). `assets/portraits/cornelia-sorabji.jpg`. Source image used intact; no generative edits.
+- **Cornelia Sorabji** — Agence Rol. [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji_at_the_1924_Braemar_Gathering.jpg). `assets/portraits/cornelia-sorabji-cutout.png`. Background removed with AI assistance.
 
-- **Sui Sin Far** — Image from the private collection of Diana Birchall, granddaughter of Winnifred Eaton.. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Sui_Sin_Far.jpg). `assets/portraits/sui-sin-far.jpg`. Source image used intact; no generative edits.
+- **Sui Sin Far** — Image from the private collection of Diana Birchall, granddaughter of Winnifred Eaton.. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Sui_Sin_Far.jpg). `assets/portraits/sui-sin-far-cutout.png`. Background removed with AI assistance.
 
-- **Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell** — King of Hearts. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Emily_M_Bender_CHM_Mountain_View_March_2025.jpg). `assets/portraits/emily-m-bender.jpg`. Source image used intact; no generative edits.
+- **Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell** — King of Hearts. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Emily_M_Bender_CHM_Mountain_View_March_2025.jpg). `assets/portraits/emily-m-bender-cutout.png`. Background removed with AI assistance.
 
-- **Xia Jia** — Henry Söderlund. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). [Source](https://commons.wikimedia.org/wiki/File:Xia_Jia_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki_(cropped).jpg). `assets/portraits/xia-jia.jpg`. Source image used intact; no generative edits.
+- **Xia Jia** — Henry Söderlund. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). [Source](https://commons.wikimedia.org/wiki/File:Xia_Jia_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki_(cropped).jpg). `assets/portraits/xia-jia-cutout.png`. Background removed with AI assistance.
 
-- **Ruha Benjamin** — Data & Society Research Institute. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0). [Source](https://commons.wikimedia.org/wiki/File:Ruha_Benjamin,_Databite_124,_2019_(cropped).jpg). `assets/portraits/ruha-benjamin.jpg`. Source image used intact; no generative edits.
+- **Ruha Benjamin** — Data & Society Research Institute. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0). [Source](https://commons.wikimedia.org/wiki/File:Ruha_Benjamin,_Databite_124,_2019_(cropped).jpg). `assets/portraits/ruha-benjamin-cutout.png`. Background removed with AI assistance.
 
-- **Kate Crawford** — andresmh. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). [Source](https://commons.wikimedia.org/wiki/File:Kate_Crawford_by_flickr_user_andresmh.jpg). `assets/portraits/kate-crawford.jpg`. Source image used intact; no generative edits.
+- **Kate Crawford** — andresmh. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). [Source](https://commons.wikimedia.org/wiki/File:Kate_Crawford_by_flickr_user_andresmh.jpg). `assets/portraits/kate-crawford-cutout.png`. Background removed with AI assistance.
 
-- **Safiya Umoja Noble** — Jan Michalko / re:publica. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). [Source](https://commons.wikimedia.org/wiki/File:Re_publica_18_-_Day_1_(26984263637)_(cropped).jpg). `assets/portraits/safiya-umoja-noble.jpg`. Source image used intact; no generative edits.
+- **Safiya Umoja Noble** — Jan Michalko / re:publica. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0). [Source](https://commons.wikimedia.org/wiki/File:Re_publica_18_-_Day_1_(26984263637)_(cropped).jpg). `assets/portraits/safiya-umoja-noble-cutout.png`. Background removed with AI assistance.
 
-- **Abeba Birhane** — Xuthoria. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:UN_AI_for_Good_Summit_2025_-_Abeba_Birhane_02.jpg). `assets/portraits/abeba-birhane.jpg`. Source image used intact; no generative edits.
+- **Abeba Birhane** — Xuthoria. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:UN_AI_for_Good_Summit_2025_-_Abeba_Birhane_02.jpg). `assets/portraits/abeba-birhane-cutout.png`. Background removed with AI assistance.
 
 - **Noriko Arai** — Toyo Keizai Inc.. [Copyrighted book cover; used for identification and commentary](https://str.toyokeizai.net/books/9784492762394/). [Source](https://str.toyokeizai.net/books/9784492762394/). `assets/portraits/noriko-arai-ai-textbooks.jpg`. Source image used intact; no generative edits.
 
-- **Annalee Newitz** — Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). [Source](https://commons.wikimedia.org/wiki/File:Annalee_Newitz_by_Gage_Skidmore.jpg). `assets/portraits/annalee-newitz.jpg`. Source image used intact; no generative edits.
+- **Annalee Newitz** — Gage Skidmore. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). [Source](https://commons.wikimedia.org/wiki/File:Annalee_Newitz_by_Gage_Skidmore.jpg). `assets/portraits/annalee-newitz-cutout.png`. Background removed with AI assistance.
 
-- **Sarah Gailey** — Henry Söderlund. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). [Source](https://commons.wikimedia.org/wiki/File:Portrait_photoshoot_at_Worldcon_75,_Helsinki,_before_the_Hugo_Awards_%E2%80%93_Sarah_Gailey.jpg). `assets/portraits/sarah-gailey.jpg`. Source image used intact; no generative edits.
+- **Sarah Gailey** — Henry Söderlund. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). [Source](https://commons.wikimedia.org/wiki/File:Portrait_photoshoot_at_Worldcon_75,_Helsinki,_before_the_Hugo_Awards_%E2%80%93_Sarah_Gailey.jpg). `assets/portraits/sarah-gailey-cutout.png`. Background removed with AI assistance.
 
 - **Hildegard of Bingen** — Unknown illuminator; Rupertsberg Scivias manuscript, c. 1175. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg). `assets/portraits/hildegard-bingen.jpg`. Source image used intact; no generative edits.
 
-- **Phillis Wheatley** — Attributed to Scipio Moorhead, 1773. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Phillis_Wheatley_frontispiece.jpg). `assets/portraits/phillis-wheatley.jpg`. Source image used intact; no generative edits.
+- **Phillis Wheatley** — Attributed to Scipio Moorhead, 1773. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Phillis_Wheatley_frontispiece.jpg). `assets/portraits/phillis-wheatley-cutout.png`. Background removed with AI assistance.
 
 - **Subhā of Jīvaka’s Mango Grove — traditional attribution** — Richard Pischel (editor); Google Books scan. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://static.sirimangalo.org/pdf/therigatha.pdf). `assets/portraits/theri-page-005.png`. Source image used intact; no generative edits.
 
-- **Ismat Chughtai** — Unknown photographer, c. 1940s. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Ismat_Chughtai.jpg). `assets/portraits/ismat-chughtai.jpg`. Source image used intact; no generative edits.
+- **Ismat Chughtai** — Unknown photographer, c. 1940s. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Ismat_Chughtai.jpg). `assets/portraits/ismat-chughtai-cutout.png`. Background removed with AI assistance.
 
 - **Noémia de Sousa** — Amanda de Azevedo (cover art); Kapulana, 2016. [Copyrighted book cover; used for identification and commentary](https://www.kapulana.com.br/produto/sangue-negro/). [Source](https://www.kapulana.com.br/produto/sangue-negro/). `assets/portraits/noemia-sousa-sangue-negro.jpg`. Source image used intact; no generative edits.
 
 - **Teresia K. Teaiwa** — University of Hawaiʻi Press; image supplied by UBC Press. [Copyrighted book cover; used for identification and commentary](https://uhpress.hawaii.edu/title/sweat-and-salt-water-selected-works/). [Source](https://uhpress.hawaii.edu/title/sweat-and-salt-water-selected-works/). `assets/portraits/teresia-teaiwa-sweat-salt-water.jpg`. Source image used intact; no generative edits.
 
-- **Sarah Winnemucca Hopkins** — Elmer Chickering, c. 1883. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Sarah_Winnemucca_Hopkins.jpg). `assets/portraits/sarah-winnemucca.jpg`. Source image used intact; no generative edits.
+- **Sarah Winnemucca Hopkins** — Elmer Chickering, c. 1883. [Public domain](https://creativecommons.org/publicdomain/mark/1.0/). [Source](https://commons.wikimedia.org/wiki/File:Sarah_Winnemucca_Hopkins.jpg). `assets/portraits/sarah-winnemucca-cutout.png`. Background removed with AI assistance.
 
 - **Olive Senior** — Carcanet Press. [Copyrighted book cover; used for identification and commentary](https://www.carcanet.co.uk/9781800172166/hurricane-watch/). [Source](https://www.carcanet.co.uk/9781800172166/hurricane-watch/). `assets/portraits/olive-senior-hurricane-watch.jpg`. Source image used intact; no generative edits.
 
