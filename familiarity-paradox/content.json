@@ -65,32 +65,6 @@
       }
     },
     {
-      "id": "language",
-      "label": "Languages",
-      "terms": {
-        "bengali": "Bengali",
-        "chinese": "Chinese",
-        "dutch": "Dutch",
-        "english": "English",
-        "french": "French",
-        "german": "German",
-        "greek": "Greek",
-        "jamaican-creole": "Jamaican Creole",
-        "japanese": "Japanese",
-        "korean": "Korean",
-        "latin": "Latin",
-        "mojave": "Mojave",
-        "pali": "Pali",
-        "persian": "Persian",
-        "portuguese": "Portuguese",
-        "russian": "Russian",
-        "sanskrit": "Sanskrit",
-        "spanish": "Spanish",
-        "urdu": "Urdu",
-        "yoruba": "Yorùbá"
-      }
-    },
-    {
       "id": "thread",
       "label": "Threads",
       "terms": {
@@ -124,9 +98,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -145,10 +116,7 @@
         "source_width": 1537,
         "source_height": 1023
       },
-      "track": "once-in-a-lifetime",
-      "language_sources": [
-        "https://www.tonyclaytonlea.com/interview-david-byrne/"
-      ]
+      "track": "once-in-a-lifetime"
     },
     {
       "id": "smith-insider-research",
@@ -174,9 +142,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -196,10 +161,7 @@
         "kind": "portrait",
         "source_width": 960,
         "source_height": 1440
-      },
-      "language_sources": [
-        "https://doi.org/10.5040/9781350225282"
-      ]
+      }
     },
     {
       "id": "ramdass-family-religion",
@@ -225,9 +187,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -246,10 +205,7 @@
         "modified": true,
         "source_width": 479,
         "source_height": 643
-      },
-      "language_sources": [
-        "https://www.ramdass.org/on-playing-your-part-in-family-and-religion-part-one/"
-      ]
+      }
     },
     {
       "id": "buolamwini-white-mask",
@@ -283,9 +239,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -303,9 +256,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://www.penguinrandomhouse.com/books/670356/unmasking-ai-by-joy-buolamwini/"
       ]
     },
     {
@@ -332,15 +282,12 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "french"
         ]
       },
       "background_sources": [
         "https://www.worldcircuit.co.uk/artists/oumou-sangare/"
       ],
-      "translation": "“I base it on the rhythm because I don’t want to create something that people’s ears aren’t used to.” — translation with Claude Opus 5.5",
+      "translation": "“I base it on the rhythm because I don’t want to create something that people’s ears aren’t used to.” — translated by Lindsey DeWitt Prat",
       "track": "fadjamou",
       "country": "Mali",
       "background_url": "https://www.worldcircuit.co.uk/artists/oumou-sangare/",
@@ -354,11 +301,7 @@
         "alt": "Oumou Sangaré in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 1277
-      },
-      "language_sources": [
-        "https://motspluriels.arts.uwa.edu.au/MP1299sangare.html"
-      ],
-      "language_note": "French is the language of the published interview. The language spoken during the interview is undocumented."
+      }
     },
     {
       "collection": "passages",
@@ -391,9 +334,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -407,10 +347,7 @@
         "kind": "artwork",
         "source_width": 1089,
         "source_height": 1600
-      },
-      "language_sources": [
-        "https://openlibrary.org/search?q=Prayer+and+Play+in+Late+Tokugawa+Japan"
-      ]
+      }
     },
     {
       "id": "rizal-demon-of-comparisons",
@@ -437,9 +374,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "spanish"
         ]
       },
       "background_sources": [
@@ -458,10 +392,7 @@
         "modified": true,
         "source_width": 955,
         "source_height": 1358
-      },
-      "language_sources": [
-        "https://es.wikisource.org/wiki/Noli_me_tángere_(1903)/Recuerdos"
-      ]
+      }
     },
     {
       "id": "han-kang-unknowable",
@@ -493,9 +424,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "korean"
         ]
       },
       "portrait": {
@@ -510,10 +438,7 @@
         "source_width": 960,
         "source_height": 1291,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://thebookerprizes.com/the-booker-library/books/the-vegetarian"
-      ]
+      }
     },
     {
       "id": "behn-just-as-tis-here",
@@ -542,9 +467,6 @@
         ],
         "thread": [
           "arlequin"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -561,10 +483,7 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://archive.org/details/theworksofaphrab10039gut"
-      ]
+      }
     },
     {
       "id": "tagawa",
@@ -591,9 +510,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "background_sources": [
@@ -613,10 +529,7 @@
         "kind": "book-cover",
         "source_width": 1400,
         "source_height": 2100
-      },
-      "language_sources": [
-        "https://wisdomexperience.org/product/living-yogacara/"
-      ]
+      }
     },
     {
       "id": "anzaldua-homecoming-alienation",
@@ -643,9 +556,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -664,10 +574,7 @@
         "alt": "Gloria Anzaldúa in a cutout from the credited photograph.",
         "source_width": 960,
         "source_height": 1280
-      },
-      "language_sources": [
-        "https://www.auntlute.com/borderlands"
-      ]
+      }
     },
     {
       "id": "aristotle",
@@ -695,9 +602,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "greek"
         ]
       },
       "background_sources": [
@@ -717,10 +621,7 @@
         "modified": true,
         "source_width": 1700,
         "source_height": 2275
-      },
-      "language_sources": [
-        "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0055:section=1448b"
-      ]
+      }
     },
     {
       "id": "vara-ghosts",
@@ -753,9 +654,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "quote_parts": [
@@ -783,9 +681,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://www.thebeliever.net/ghosts/"
       ]
     },
     {
@@ -813,9 +708,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -831,10 +723,7 @@
         "license": "CC BY 2.0",
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142"
-      ]
+      }
     },
     {
       "id": "tagore-known-stranger",
@@ -861,9 +750,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "bengali"
         ]
       },
       "background_sources": [
@@ -881,10 +767,7 @@
         "license": "CC BY-SA 3.0 DE",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "modified": true
-      },
-      "language_sources": [
-        "https://www.gutenberg.org/files/22217/22217-h/22217-h.htm"
-      ]
+      }
     },
     {
       "id": "mitchell-both-sides",
@@ -911,9 +794,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -931,10 +811,7 @@
         "license": "CC BY-SA 3.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://jonimitchell.com/music/song.cfm?id=83"
-      ]
+      }
     },
     {
       "id": "costanza-chock-scanner",
@@ -966,27 +843,22 @@
         ],
         "gender": [
           "nonbinary"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
-        "src": "assets/portraits/sasha-costanza-chock.png",
-        "alt": "Sasha Costanza-Chock speaking into a microphone, cut out from the credited photograph.",
-        "credit": "The Berkman Klein Center for Internet & Society, 2017",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Sasha_Costanza-Chock_-_2017.jpg",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "modified": true,
-        "source_width": 1044,
-        "source_height": 1080
+        "src": "assets/entry-art/design-justice-cover.jpg",
+        "alt": "MIT Press cover of Design Justice by Sasha Costanza-Chock, with purple and pink lettering on black.",
+        "credit": "The MIT Press · Design Justice, Landmark Collection cover",
+        "source_url": "https://mitpress.mit.edu/9780262043458/design-justice/",
+        "license": "Copyrighted book cover",
+        "license_url": "https://mitpress.mit.edu/9780262043458/design-justice/",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 1536,
+        "source_height": 2319
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://doi.org/10.7551/mitpress/12255.001.0001"
       ]
     },
     {
@@ -1014,9 +886,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "chinese"
         ]
       },
       "background_sources": [
@@ -1036,10 +905,7 @@
         "kind": "artwork",
         "source_width": 1920,
         "source_height": 1373
-      },
-      "language_sources": [
-        "https://cbetaonline.dila.edu.tw/T2016_011"
-      ]
+      }
     },
     {
       "id": "kimmerer-speaking-nature",
@@ -1066,9 +932,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1086,10 +949,7 @@
         "modified": true,
         "source_width": 913,
         "source_height": 1036
-      },
-      "language_sources": [
-        "https://orionmagazine.org/article/speaking-of-nature/"
-      ]
+      }
     },
     {
       "id": "bourdieu-practice",
@@ -1115,9 +975,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "french"
         ]
       },
       "background_sources": [
@@ -1135,10 +992,7 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://doi.org/10.1515/9781503621749"
-      ]
+      }
     },
     {
       "id": "zeyneb-france-expectations",
@@ -1172,9 +1026,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -1189,12 +1040,7 @@
         "source_width": 769,
         "source_height": 865,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://archive.org/details/turkishwomanseur00zeyn",
-        "https://www.egyptandaustria.at/pdf/EAXIV_Budapest_2024_Programme_and_list_of_abstracts_25-29_September_final_0309.pdf"
-      ],
-      "language_note": "Danijela Stefanović’s conference abstract explicitly identifies the letters as written in English; Grace Ellison edited the published collection."
+      }
     },
     {
       "collection": "passages",
@@ -1226,9 +1072,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -1245,9 +1088,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://openlibrary.org/search?q=Computer+Power+and+Human+Reason+Weizenbaum"
       ]
     },
     {
@@ -1274,9 +1114,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1292,10 +1129,7 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://www.ted.com/talks/chimamanda_ngozi_adichie_the_danger_of_a_single_story?view=transcript"
-      ]
+      }
     },
     {
       "id": "wallace-mediated-familiarity",
@@ -1322,9 +1156,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1342,10 +1173,7 @@
         "alt": "David Foster Wallace in a cutout from the credited photograph.",
         "source_width": 1113,
         "source_height": 888
-      },
-      "language_sources": [
-        "https://www.dalkeyarchive.com/2013/08/02/a-conversation-with-david-foster-wallace-by-larry-mccaffery/"
-      ]
+      }
     },
     {
       "id": "analects-warm-old-know-new",
@@ -1369,10 +1197,7 @@
         "geography": [
           "asia"
         ],
-        "gender": [],
-        "language": [
-          "chinese"
-        ]
+        "gender": []
       },
       "background_sources": [
         "https://hdl.handle.net/2022/23420"
@@ -1390,10 +1215,7 @@
         "modified": true,
         "source_width": 345,
         "source_height": 322
-      },
-      "language_sources": [
-        "https://hdl.handle.net/2022/23420"
-      ]
+      }
     },
     {
       "id": "der-ling-cixi-waltz",
@@ -1426,9 +1248,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -1443,10 +1262,7 @@
         "source_width": 249,
         "source_height": 266,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://www.gutenberg.org/ebooks/889"
-      ]
+      }
     },
     {
       "id": "fagunwa-wrong-tree",
@@ -1472,9 +1288,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "yoruba"
         ]
       },
       "background_sources": [
@@ -1492,10 +1305,7 @@
         "src": "assets/entry-art/fagunwa-wrong-tree.jpg",
         "modified": false,
         "kind": "book-cover"
-      },
-      "language_sources": [
-        "https://citylights.com/city-lights-published/forest-of-a-thousand-daemons-tr-soyinka/"
-      ]
+      }
     },
     {
       "id": "sarashina-life-from-stories",
@@ -1521,9 +1331,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "background_sources": [
@@ -1542,10 +1349,7 @@
         "src": "assets/entry-art/sarashina-life-from-stories.jpg",
         "modified": false,
         "kind": "artwork"
-      },
-      "language_sources": [
-        "https://cup.columbia.edu/book/the-sarashina-diary/9780231186773/"
-      ]
+      }
     },
     {
       "id": "hunter-terrapin-storytelling",
@@ -1572,9 +1376,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1593,10 +1394,7 @@
         "alt": "Robert Hunter (lyricist) in a cutout from the credited photograph.",
         "source_width": 1704,
         "source_height": 2272
-      },
-      "language_sources": [
-        "https://jerrygarcia.com/song/terrapin-station/"
-      ]
+      }
     },
     {
       "id": "ruete-land-of-fables",
@@ -1631,9 +1429,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "german"
         ]
       },
       "portrait": {
@@ -1648,10 +1443,7 @@
         "source_width": 440,
         "source_height": 525,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://archive.org/details/memoirsofarabian00ruet"
-      ]
+      }
     },
     {
       "id": "dharker-right-word",
@@ -1678,9 +1470,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1700,10 +1489,7 @@
         "alt": "Imtiaz Dharker in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 2880
-      },
-      "language_sources": [
-        "https://poetryarchive.org/poem/right-word/"
-      ]
+      }
     },
     {
       "id": "glissant-opacity",
@@ -1731,9 +1517,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "french"
         ]
       },
       "background_sources": [
@@ -1752,10 +1535,7 @@
         "modified": true,
         "source_width": 1641,
         "source_height": 927
-      },
-      "language_sources": [
-        "https://doi.org/10.3998/mpub.10257"
-      ]
+      }
     },
     {
       "id": "pema-chodron-hooked",
@@ -1781,9 +1561,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1799,10 +1576,7 @@
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://www.lionsroar.com/how-we-get-hooked-shenpa-and-how-we-get-unhooked/"
-      ]
+      }
     },
     {
       "id": "sugimoto-flowers",
@@ -1836,9 +1610,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -1853,10 +1624,7 @@
         "source_width": 960,
         "source_height": 1669,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://archive.org/details/sugimoto-1928-a-daughter-of-the-samurai"
-      ]
+      }
     },
     {
       "id": "suzuki-beginners-mind",
@@ -1883,9 +1651,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1904,10 +1669,7 @@
         "modified": true,
         "source_width": 1562,
         "source_height": 2082
-      },
-      "language_sources": [
-        "https://openlibrary.org/works/OL464662W"
-      ]
+      }
     },
     {
       "id": "zitkala-sa-short-hair",
@@ -1933,9 +1695,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -1951,10 +1710,7 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html"
-      ]
+      }
     },
     {
       "collection": "passages",
@@ -1985,9 +1741,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -2004,9 +1757,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://openlibrary.org/search?q=Artificial+Intimacy+Turkle"
       ]
     },
     {
@@ -2038,9 +1788,6 @@
         ],
         "thread": [
           "arlequin"
-        ],
-        "language": [
-          "french"
         ]
       },
       "background_sources": [
@@ -2058,10 +1805,7 @@
         "modified": true,
         "source_width": 1920,
         "source_height": 1440
-      },
-      "language_sources": [
-        "https://mediatheoryjournal.org/2021/11/19/timothy-barker-michel-serres-messengers/"
-      ]
+      }
     },
     {
       "id": "sorabji-heathen",
@@ -2095,9 +1839,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -2112,10 +1853,7 @@
         "source_width": 856,
         "source_height": 1090,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://archive.org/details/dli.ministry.03046"
-      ]
+      }
     },
     {
       "id": "tawada",
@@ -2141,9 +1879,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "background_sources": [
@@ -2161,10 +1896,7 @@
         "modified": true,
         "source_width": 614,
         "source_height": 799
-      },
-      "language_sources": [
-        "https://wasafiri.org/content/exclusive-extract-exophony-by-yoko-tawada/"
-      ]
+      }
     },
     {
       "id": "eco",
@@ -2190,9 +1922,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -2210,12 +1939,7 @@
         "alt": "Umberto Eco in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 2886
-      },
-      "language_sources": [
-        "https://www.amacad.org/sites/default/files/daedalus/downloads/Daedalus_Fa05_50-Years.pdf#page=198",
-        "https://www.persee.fr/doc/reso_0751-7971_1994_num_12_68_2617"
-      ],
-      "language_note": "The selected Dædalus essay is an English publication. The later Réseaux version credits a translation from Dædalus."
+      }
     },
     {
       "id": "simpson-fairly-normalized",
@@ -2242,9 +1966,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -2264,10 +1985,7 @@
         "kind": "book-cover",
         "source_width": 1618,
         "source_height": 2500
-      },
-      "language_sources": [
-        "https://doi.org/10.5749/j.ctt1pwt77c"
-      ]
+      }
     },
     {
       "id": "sui-sin-far-prejudice",
@@ -2302,9 +2020,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -2319,10 +2034,7 @@
         "source_width": 442,
         "source_height": 629,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://archive.org/details/sim_independent_1909-01-21_66_3138"
-      ]
+      }
     },
     {
       "id": "rumi-elephant-dark",
@@ -2349,9 +2061,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "persian"
         ]
       },
       "background_sources": [
@@ -2369,10 +2078,7 @@
         "src": "assets/entry-art/rumi-elephant-dark.jpg",
         "modified": false,
         "kind": "artwork"
-      },
-      "language_sources": [
-        "https://www.dar-al-masnavi.org/n.a-III-1259.html"
-      ]
+      }
     },
     {
       "id": "grace-butterflies",
@@ -2398,9 +2104,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -2416,10 +2119,7 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://www.penguin.co.nz/article/1607-short-story-club-29-june"
-      ]
+      }
     },
     {
       "id": "james",
@@ -2445,9 +2145,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -2465,10 +2162,7 @@
         "modified": true,
         "source_width": 1410,
         "source_height": 1880
-      },
-      "language_sources": [
-        "https://upload.wikimedia.org/wikipedia/commons/2/2a/William_James_essays_in_popular_philosophy_1919.pdf#page=92"
-      ]
+      }
     },
     {
       "id": "bender-stochastic-parrots",
@@ -2501,9 +2195,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -2521,9 +2212,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://doi.org/10.1145/3442188.3445922"
       ]
     },
     {
@@ -2551,9 +2239,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "portuguese"
         ]
       },
       "background_sources": [
@@ -2572,10 +2257,7 @@
         "modified": true,
         "source_width": 276,
         "source_height": 392
-      },
-      "language_sources": [
-        "https://theoffingmag.com/fiction/love-amor/"
-      ]
+      }
     },
     {
       "id": "leibniz",
@@ -2604,9 +2286,6 @@
         ],
         "thread": [
           "arlequin"
-        ],
-        "language": [
-          "french"
         ]
       },
       "background_sources": [
@@ -2627,10 +2306,7 @@
         "kind": "portrait-painting",
         "source_width": 960,
         "source_height": 1185
-      },
-      "language_sources": [
-        "https://leibniz-search.digitalhumanities.fas.harvard.edu/entries/harvard_ii4_70"
-      ]
+      }
     },
     {
       "id": "mahmood",
@@ -2661,9 +2337,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -2682,10 +2355,7 @@
         "kind": "work-preview",
         "source_width": 981,
         "source_height": 1600
-      },
-      "language_sources": [
-        "https://doi.org/10.1525/ae.2001.28.4.827"
-      ]
+      }
     },
     {
       "id": "mistral-perpetual-newcomer",
@@ -2712,9 +2382,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "spanish"
         ]
       },
       "background_sources": [
@@ -2731,10 +2398,7 @@
         "license": "Public domain (Chile)",
         "license_url": "https://commons.wikimedia.org/wiki/Template:PD-Chile",
         "modified": true
-      },
-      "language_sources": [
-        "https://www.cervantesvirtual.com/obra-visor/tala--1/html/ff25d1ee-82b1-11df-acc7-002185ce6064_9.html"
-      ]
+      }
     },
     {
       "id": "xia-jia-christopher",
@@ -2767,9 +2431,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "chinese"
         ]
       },
       "translation": "— Alan Turing as imagined by Xia Jia; translated by Ken Liu",
@@ -2788,9 +2449,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://writingchinese.leeds.ac.uk/book-club/october-2019-xia-jia-%E5%A4%8F%E7%AC%B3/goodnight-melancholy/"
       ]
     },
     {
@@ -2821,9 +2479,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -2837,10 +2492,7 @@
         "kind": "artwork",
         "source_width": 1200,
         "source_height": 800
-      },
-      "language_sources": [
-        "https://openlibrary.org/search?q=Wellness+Nathan+Hill"
-      ]
+      }
     },
     {
       "id": "mingyur-familiar-freedom",
@@ -2868,9 +2520,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -2890,10 +2539,7 @@
         "modified": true,
         "source_width": 1920,
         "source_height": 2607
-      },
-      "language_sources": [
-        "https://openlibrary.org/works/OL12284284W"
-      ]
+      }
     },
     {
       "id": "douglas",
@@ -2921,9 +2567,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -2942,10 +2585,7 @@
         "kind": "book-cover",
         "source_width": 180,
         "source_height": 276
-      },
-      "language_sources": [
-        "https://www.routledge.com/Purity-and-Danger-An-Analysis-of-Concepts-of-Pollution-and-Taboo/Douglas/p/book/9780415289955"
-      ]
+      }
     },
     {
       "id": "benjamin-trained-eye",
@@ -2978,9 +2618,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -2998,9 +2635,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://www.wiley.com/en-us/race-after-technology-abolitionist-tools-for-the-new-jim-code-p-9781509526437"
       ]
     },
     {
@@ -3027,9 +2661,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3047,10 +2678,7 @@
         "modified": true,
         "source_width": 1920,
         "source_height": 2652
-      },
-      "language_sources": [
-        "https://upload.wikimedia.org/wikipedia/commons/d/d4/Kavanagh,_a_tale_(IA_talekavanagh00longrich).pdf#page=181"
-      ]
+      }
     },
     {
       "id": "aidoo-girl-who-can",
@@ -3076,9 +2704,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3098,17 +2723,14 @@
         "alt": "Ama Ata Aidoo in a cutout from the credited photograph.",
         "source_width": 273,
         "source_height": 365
-      },
-      "language_sources": [
-        "https://openlibrary.org/works/OL2335996W"
-      ]
+      }
     },
     {
       "id": "fatouville",
       "author": "Anne Mauduit de Fatouville",
       "date": "1684",
       "quote": "C’est tout comme ici.",
-      "translation": "“It’s just like here!” — translation with Claude Opus 5.5",
+      "translation": "“It’s just like here!” — translated by Lindsey DeWitt Prat",
       "context": "In Arlequin, empereur dans la lune, Arlequin describes his supposed lunar empire in terms his Parisian listeners recognize. The doctor and Colombine respond with the same delighted refrain. Recognition helps the trick succeed.",
       "work": "Arlequin, empereur dans la lune",
       "citation": "Scene VIII, 1725 printing, p. 41.",
@@ -3131,9 +2753,6 @@
         ],
         "thread": [
           "arlequin"
-        ],
-        "language": [
-          "french"
         ]
       },
       "background_sources": [
@@ -3153,10 +2772,7 @@
         "kind": "artwork",
         "source_width": 1584,
         "source_height": 993
-      },
-      "language_sources": [
-        "https://www.theatre-classique.fr/pages/pdf/FATOUVILLE_ARLEQUINEMPEREURDANSLALUNE.pdf#page=41"
-      ]
+      }
     },
     {
       "id": "crawford-posed-emotions",
@@ -3190,9 +2806,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -3210,9 +2823,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/"
       ]
     },
     {
@@ -3238,10 +2848,7 @@
         "geography": [
           "asia"
         ],
-        "gender": [],
-        "language": [
-          "chinese"
-        ]
+        "gender": []
       },
       "background_sources": [
         "https://plato.stanford.edu/entries/chinese-change/"
@@ -3258,10 +2865,7 @@
         "src": "assets/entry-art/yijing-xici-changing-rule.jpg",
         "modified": false,
         "kind": "artwork"
-      },
-      "language_sources": [
-        "https://svenrus.dk/leggesiching.pdf#page=425"
-      ]
+      }
     },
     {
       "id": "stein-familiar-importance",
@@ -3288,9 +2892,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3308,10 +2909,7 @@
         "modified": true,
         "source_width": 1500,
         "source_height": 1875
-      },
-      "language_sources": [
-        "https://modernismandcinema.weebly.com/uploads/2/3/9/8/23986456/gertrude_stein_paris_france.pdf#page=11"
-      ]
+      }
     },
     {
       "id": "vivekananda-well-frog",
@@ -3339,9 +2937,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3359,10 +2954,7 @@
         "kind": "historical-portrait-reproduction",
         "source_width": 960,
         "source_height": 1398
-      },
-      "language_sources": [
-        "https://belurmath.org/swami-vivekananda-speeches-at-the-parliament-of-religions-chicago-1893/"
-      ]
+      }
     },
     {
       "id": "lugones",
@@ -3389,9 +2981,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3410,10 +2999,7 @@
         "modified": false,
         "source_width": 800,
         "source_height": 1200
-      },
-      "language_sources": [
-        "https://doi.org/10.1111/j.1527-2001.1987.tb01062.x"
-      ]
+      }
     },
     {
       "id": "noble-best-information",
@@ -3446,9 +3032,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -3466,9 +3049,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://nyupress.org/9781479849949/algorithms-of-oppression/"
       ]
     },
     {
@@ -3495,9 +3075,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3513,10 +3090,7 @@
         "license": "CC BY 2.0",
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://deadstudies.org/wp-content/uploads/2022/04/Proceedings_v1_Bailey.pdf"
-      ]
+      }
     },
     {
       "id": "emezi-nigerian-english",
@@ -3543,9 +3117,6 @@
         ],
         "gender": [
           "nonbinary"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3562,10 +3133,7 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://therumpus.net/2018/02/21/the-rumpus-interview-with-akwaeke-emezi/"
-      ]
+      }
     },
     {
       "collection": "passages",
@@ -3596,10 +3164,7 @@
         "geography": [
           "asia"
         ],
-        "gender": [],
-        "language": [
-          "chinese"
-        ]
+        "gender": []
       },
       "portrait": {
         "alt": "A devotional image of Liezi, the sage who rides the wind.",
@@ -3612,10 +3177,7 @@
         "kind": "artwork",
         "source_width": 1051,
         "source_height": 1486
-      },
-      "language_sources": [
-        "https://zh.wikisource.org/wiki/列子/湯問篇"
-      ]
+      }
     },
     {
       "id": "birhane-relational-ethics",
@@ -3649,9 +3211,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -3669,9 +3228,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://doi.org/10.1016/j.patter.2021.100205"
       ]
     },
     {
@@ -3699,9 +3255,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "background_sources": [
@@ -3721,10 +3274,7 @@
         "kind": "artwork",
         "source_width": 1121,
         "source_height": 1403
-      },
-      "language_sources": [
-        "https://kyoten-nohken.ws.hosei.ac.jp/words-of-noh/zeami-densho/"
-      ]
+      }
     },
     {
       "id": "rich-unspeakable",
@@ -3750,9 +3300,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3771,10 +3318,7 @@
         "alt": "Adrienne Rich in a cutout from the credited photograph.",
         "source_width": 1024,
         "source_height": 768
-      },
-      "language_sources": [
-        "https://www.sinisterwisdom.org/sites/default/files/Sinister%20Wisdom%203.pdf#page=8"
-      ]
+      }
     },
     {
       "id": "richter-musical-conventions",
@@ -3800,9 +3344,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3820,10 +3361,7 @@
         "alt": "Max Richter in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 2560
-      },
-      "language_sources": [
-        "https://www.theguardian.com/music/2017/jan/22/britain-must-embrace-classical-music-says-taboo-composer"
-      ]
+      }
     },
     {
       "id": "arai-exam-essay",
@@ -3855,9 +3393,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -3874,9 +3409,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://www.ted.com/talks/noriko_arai_can_a_robot_pass_a_university_entrance_exam"
       ]
     },
     {
@@ -3903,9 +3435,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -3924,10 +3453,7 @@
         "modified": true,
         "source_width": 267,
         "source_height": 228
-      },
-      "language_sources": [
-        "https://openlibrary.org/works/OL2004614W"
-      ]
+      }
     },
     {
       "id": "shklovsky-seeing-again",
@@ -3954,9 +3480,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "russian"
         ]
       },
       "background_sources": [
@@ -3975,10 +3498,7 @@
         "modified": true,
         "source_width": 260,
         "source_height": 348
-      },
-      "language_sources": [
-        "https://doi.org/10.1215/03335372-3160709"
-      ]
+      }
     },
     {
       "id": "arora-dishonourable-work",
@@ -4005,9 +3525,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -4025,10 +3542,7 @@
         "kind": "portrait",
         "source_width": 3322,
         "source_height": 3624
-      },
-      "language_sources": [
-        "https://femlab.co/2020/10/31/the-future-of-dishonourable-work/"
-      ]
+      }
     },
     {
       "id": "wolfe-group-codes",
@@ -4055,9 +3569,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -4075,10 +3586,7 @@
         "alt": "Tom Wolfe in a cutout from the credited photograph.",
         "source_width": 1198,
         "source_height": 1414
-      },
-      "language_sources": [
-        "https://us.macmillan.com/books/9781429961141/theelectrickoolaidacidtest/"
-      ]
+      }
     },
     {
       "id": "newitz-robot-crow",
@@ -4112,9 +3620,6 @@
         ],
         "gender": [
           "nonbinary"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -4132,9 +3637,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://issues.org/futuretensefiction/fiction-archives-when-robot-and-crow-saved-east-st-louis-annalee-newitz/"
       ]
     },
     {
@@ -4161,9 +3663,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -4181,10 +3680,7 @@
         "modified": true,
         "source_width": 1280,
         "source_height": 1376
-      },
-      "language_sources": [
-        "https://brickmag.com/an-interview-with-tsitsi-dangarembga/"
-      ]
+      }
     },
     {
       "id": "parra-seventeen-again",
@@ -4212,9 +3708,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "spanish"
         ]
       },
       "background_sources": [
@@ -4233,10 +3726,7 @@
         "alt": "Violeta Parra in a cutout from the credited photograph.",
         "source_width": 290,
         "source_height": 374
-      },
-      "language_sources": [
-        "https://medicina.uv.cl/images/segundaguiamedicinanarrativa.pdf#page=37"
-      ]
+      }
     },
     {
       "id": "kinney-reset-board",
@@ -4262,9 +3752,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -4282,10 +3769,7 @@
         "alt": "Jeff Kinney in a cutout from the credited photograph.",
         "source_width": 1440,
         "source_height": 1844
-      },
-      "language_sources": [
-        "https://news.disney.com/wimpy-kid-rodrick-2022"
-      ]
+      }
     },
     {
       "id": "gailey-fairy-picture",
@@ -4318,9 +3802,6 @@
         ],
         "gender": [
           "nonbinary"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -4335,10 +3816,7 @@
         "source_width": 960,
         "source_height": 1200,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://reactormag.com/reprints-bread-and-milk-and-salt-sarah-gailey/"
-      ]
+      }
     },
     {
       "id": "riaz-unwelcome-resemblance",
@@ -4364,9 +3842,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "urdu"
         ]
       },
       "background_sources": [
@@ -4385,10 +3860,7 @@
         "alt": "Fahmida Riaz in a cutout from the credited photograph.",
         "source_width": 565,
         "source_height": 1018
-      },
-      "language_sources": [
-        "https://indianexpress.com/article/trending/dont-become-another-pakistan-wants-poet-from-across-border/"
-      ]
+      }
     },
     {
       "collection": "passages",
@@ -4419,9 +3891,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "sanskrit"
         ]
       },
       "portrait": {
@@ -4435,10 +3904,7 @@
         "kind": "artwork",
         "source_width": 2685,
         "source_height": 4431
-      },
-      "language_sources": [
-        "https://archive.org/details/in.ernet.dli.2015.55149"
-      ]
+      }
     },
     {
       "id": "novalis-romanticizing",
@@ -4465,9 +3931,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "german"
         ]
       },
       "background_sources": [
@@ -4484,10 +3947,7 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://projekt-gutenberg.org/authors/novalis/books/aphorismen/chapter/6/"
-      ]
+      }
     },
     {
       "id": "hildegard-nurse-vision",
@@ -4519,9 +3979,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "latin"
         ]
       },
       "translation": "I asked a nurse of mine whether she saw anything besides outward things. — translated by GPT-6 (gpt-6-astra)",
@@ -4536,10 +3993,7 @@
         "kind": "artwork",
         "source_width": 960,
         "source_height": 1404
-      },
-      "language_sources": [
-        "https://archive.org/details/patrologiaecursu0197mign"
-      ]
+      }
     },
     {
       "id": "oyewumi-invention-women",
@@ -4565,9 +4019,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -4585,10 +4036,7 @@
         "modified": true,
         "source_width": 720,
         "source_height": 960
-      },
-      "language_sources": [
-        "https://doi.org/10.5749/9780816685905"
-      ]
+      }
     },
     {
       "id": "chomei-same-city",
@@ -4616,9 +4064,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "background_sources": [
@@ -4637,10 +4082,7 @@
         "modified": true,
         "source_width": 1335,
         "source_height": 1071
-      },
-      "language_sources": [
-        "https://www.aozora.gr.jp/cards/000196/files/975_15935.html"
-      ]
+      }
     },
     {
       "id": "hurston-spyglass",
@@ -4667,9 +4109,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -4686,10 +4125,7 @@
         "license": "Public domain / no known copyright restrictions",
         "license_url": "https://www.loc.gov/rr/print/res/079_vanv.html",
         "modified": true
-      },
-      "language_sources": [
-        "https://openlibrary.org/works/OL1890334W"
-      ]
+      }
     },
     {
       "id": "aesop-fox-lion",
@@ -4714,10 +4150,7 @@
         "geography": [
           "europe"
         ],
-        "gender": [],
-        "language": [
-          "greek"
-        ]
+        "gender": []
       },
       "background_sources": [
         "https://web.archive.org/web/2023/http://mythfolklore.net/aesopica/perry/10.htm"
@@ -4734,10 +4167,7 @@
         "src": "assets/entry-art/aesop-fox-lion.png",
         "modified": false,
         "kind": "artwork"
-      },
-      "language_sources": [
-        "https://web.archive.org/web/20230325103930/http://mythfolklore.net/aesopica/chambry/42.htm"
-      ]
+      }
     },
     {
       "id": "wheatley-scornful-eye",
@@ -4771,9 +4201,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -4788,10 +4215,7 @@
         "source_width": 806,
         "source_height": 1024,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://www.poetryfoundation.org/poems/45465/on-being-brought-from-africa-to-america"
-      ]
+      }
     },
     {
       "id": "tuwhare-hotere",
@@ -4817,9 +4241,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -4839,11 +4260,7 @@
         "kind": "book-cover",
         "source_width": 400,
         "source_height": 612
-      },
-      "language_sources": [
-        "https://doi.org/10.26686/neke.v1i1.5074"
-      ],
-      "language_note": "English original; the Māori text on the card is Patu Hohepa’s translation and does not change the original-language tag."
+      }
     },
     {
       "id": "diaz-first-water",
@@ -4870,10 +4287,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english",
-          "mojave"
         ]
       },
       "background_sources": [
@@ -4892,11 +4305,7 @@
         "modified": true,
         "source_width": 885,
         "source_height": 685
-      },
-      "language_sources": [
-        "https://emergencemagazine.org/poem/the-first-water-is-the-body/"
-      ],
-      "language_note": "The selected Mojave sentence and the author’s own English rendering are both part of the original English/Mojave poem."
+      }
     },
     {
       "id": "jiayu-orchid-room",
@@ -4921,10 +4330,7 @@
         "geography": [
           "asia"
         ],
-        "gender": [],
-        "language": [
-          "chinese"
-        ]
+        "gender": []
       },
       "background_sources": [
         "https://zh.wikisource.org/wiki/孔子家語"
@@ -4941,10 +4347,7 @@
         "src": "assets/entry-art/jiayu-orchid-room.jpg",
         "modified": false,
         "kind": "artwork"
-      },
-      "language_sources": [
-        "https://zh.wikisource.org/wiki/孔子家語/卷四"
-      ]
+      }
     },
     {
       "id": "subha-painted-figure",
@@ -4977,9 +4380,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "pali"
         ]
       },
       "translation": "— translated by Bhikkhu Sujato",
@@ -4994,10 +4394,7 @@
         "kind": "book-page",
         "source_width": 652,
         "source_height": 1000
-      },
-      "language_sources": [
-        "https://suttacentral.net/thig14.1/en/sujato"
-      ]
+      }
     },
     {
       "id": "arendt-cliches",
@@ -5024,9 +4421,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5045,10 +4439,7 @@
         "modified": true,
         "source_width": 1323,
         "source_height": 1740
-      },
-      "language_sources": [
-        "https://archive.org/details/lifeofmind00aren"
-      ]
+      }
     },
     {
       "id": "udana-elephant",
@@ -5073,10 +4464,7 @@
         "geography": [
           "asia"
         ],
-        "gender": [],
-        "language": [
-          "pali"
-        ]
+        "gender": []
       },
       "background_sources": [
         "https://suttacentral.net/ud"
@@ -5093,10 +4481,7 @@
         "src": "assets/entry-art/udana-elephant.png",
         "modified": true,
         "kind": "artwork"
-      },
-      "language_sources": [
-        "https://suttacentral.net/ud6.4/pi/sujato"
-      ]
+      }
     },
     {
       "id": "wainaina-reader-familiarity",
@@ -5123,9 +4508,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5143,10 +4525,7 @@
         "alt": "Binyavanga Wainaina in a cutout from the credited photograph.",
         "source_width": 1700,
         "source_height": 1470
-      },
-      "language_sources": [
-        "https://www2.publishersweekly.com/pw/print/20110725/48093-binyavanga-wainaina-talking-about-writing-about-africa.html"
-      ]
+      }
     },
     {
       "id": "chughtai-quilt",
@@ -5178,9 +4557,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "urdu"
         ]
       },
       "translation": "— translated by Surjit Singh Dulai and Carlo Coppola",
@@ -5196,10 +4572,7 @@
         "source_width": 791,
         "source_height": 954,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://www.franpritchett.com/00urdu/ismat/txt_quilt_dulai_coppola.html"
-      ]
+      }
     },
     {
       "collection": "passages",
@@ -5231,9 +4604,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "portrait": {
@@ -5247,10 +4617,7 @@
         "kind": "artwork",
         "source_width": 291,
         "source_height": 498
-      },
-      "language_sources": [
-        "https://da.dl.itc.u-tokyo.ac.jp/portal/assets/5d0071c9-c51a-4a84-b2c6-abd4d0fe6bbf"
-      ]
+      }
     },
     {
       "id": "lorde-litany",
@@ -5276,9 +4643,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5295,10 +4659,7 @@
         "license": "CC BY 2.0",
         "license_url": "https://creativecommons.org/licenses/by/2.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://www.poetryfoundation.org/poems/147275/a-litany-for-survival"
-      ]
+      }
     },
     {
       "id": "app",
@@ -5328,9 +4689,6 @@
         ],
         "thread": [
           "arlequin"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5348,10 +4706,7 @@
         "modified": true,
         "source_width": 200,
         "source_height": 299
-      },
-      "language_sources": [
-        "https://universitymedia.org/the-cult-of-emptiness/"
-      ]
+      }
     },
     {
       "id": "mori-uncanny-valley",
@@ -5378,9 +4733,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "background_sources": [
@@ -5403,9 +4755,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://spectrum.ieee.org/the-uncanny-valley"
       ]
     },
     {
@@ -5439,9 +4788,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "portuguese"
         ]
       },
       "translation": "— translated by Frederick G. Williams",
@@ -5456,10 +4802,7 @@
         "kind": "book-cover",
         "source_width": 719,
         "source_height": 1024
-      },
-      "language_sources": [
-        "https://kennedy.byu.edu/alumni/bridges/features/african-lusophone-poet-in-translation"
-      ]
+      }
     },
     {
       "id": "parton-glam-expectations",
@@ -5485,9 +4828,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5506,10 +4846,7 @@
         "alt": "Dolly Parton in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 2467
-      },
-      "language_sources": [
-        "https://www.ted.com/podcasts/dolly-parton-is-burning-up-not-burning-out-transcript"
-      ]
+      }
     },
     {
       "id": "nietzsche",
@@ -5536,9 +4873,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "german"
         ]
       },
       "background_sources": [
@@ -5557,10 +4891,7 @@
         "modified": true,
         "source_width": 1464,
         "source_height": 1986
-      },
-      "language_sources": [
-        "https://www.orientation-philosophy.com/work/publications/english-articles-by-werner-stegmaier/fearless-findings-article/"
-      ]
+      }
     },
     {
       "id": "kidjo-rock-african",
@@ -5586,9 +4917,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5606,10 +4934,7 @@
         "alt": "Angélique Kidjo in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 2655
-      },
-      "language_sources": [
-        "https://www.kidjo.com/videos/remain-in-light"
-      ]
+      }
     },
     {
       "id": "teaiwa-bikini",
@@ -5641,9 +4966,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -5657,10 +4979,7 @@
         "kind": "book-cover",
         "source_width": 526,
         "source_height": 800
-      },
-      "language_sources": [
-        "https://hdl.handle.net/10125/12958"
-      ]
+      }
     },
     {
       "id": "watts-fixed-intelligible",
@@ -5688,9 +5007,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5716,10 +5032,7 @@
             "url": "https://www.alanwatts.org/"
           }
         ]
-      },
-      "language_sources": [
-        "https://www.penguinrandomhouse.com/books/205321/the-wisdom-of-insecurity-by-alan-watts/9780307809865/"
-      ]
+      }
     },
     {
       "id": "sor-juana-everyone",
@@ -5747,9 +5060,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "spanish"
         ]
       },
       "background_sources": [
@@ -5766,10 +5076,7 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://she-philosopher.com/library/juana-kitchen-philosophy_Pt2.html"
-      ]
+      }
     },
     {
       "id": "huxley-middle-distance",
@@ -5797,9 +5104,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5817,10 +5121,7 @@
         "modified": true,
         "source_width": 1245,
         "source_height": 1700
-      },
-      "language_sources": [
-        "https://www.fadedpage.com/books/20171022/html.php"
-      ]
+      }
     },
     {
       "id": "winnemucca-white-brothers",
@@ -5853,9 +5154,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -5870,10 +5168,7 @@
         "source_width": 683,
         "source_height": 1288,
         "editing_method": "AI-assisted background removal"
-      },
-      "language_sources": [
-        "https://archive.org/details/lifeamongpiutes00manngoog"
-      ]
+      }
     },
     {
       "id": "mernissi-size-six",
@@ -5900,9 +5195,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5920,10 +5212,7 @@
         "modified": true,
         "source_width": 1646,
         "source_height": 1410
-      },
-      "language_sources": [
-        "https://www.simonandschuster.com/books/Scheherazade-Goes-West/Fatema-Mernissi/9780743422536"
-      ]
+      }
     },
     {
       "id": "lopatin-thriller",
@@ -5950,9 +5239,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -5971,10 +5257,7 @@
         "alt": "Oneohtrix Point Never in a cutout from the credited photograph.",
         "source_width": 1920,
         "source_height": 2501
-      },
-      "language_sources": [
-        "https://www.dazeddigital.com/music/article/22050/1/oneohtrix-point-never-goes-intergalactic"
-      ]
+      }
     },
     {
       "collection": "passages",
@@ -6006,9 +5289,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "japanese"
         ]
       },
       "portrait": {
@@ -6022,10 +5302,7 @@
         "kind": "artwork",
         "source_width": 2343,
         "source_height": 2499
-      },
-      "language_sources": [
-        "https://ja.wikisource.org/wiki/源氏物語/宿木"
-      ]
+      }
     },
     {
       "id": "kartini-used-to-it",
@@ -6053,9 +5330,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "dutch"
         ]
       },
       "background_sources": [
@@ -6074,10 +5348,7 @@
         "modified": true,
         "source_width": 534,
         "source_height": 700
-      },
-      "language_sources": [
-        "https://archive.org/details/doorduisternisto35220gut"
-      ]
+      }
     },
     {
       "id": "senior-colonial-school",
@@ -6109,9 +5380,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -6125,10 +5393,7 @@
         "kind": "book-cover",
         "source_width": 800,
         "source_height": 1280
-      },
-      "language_sources": [
-        "https://poetryarchive.org/poem/colonial-girls-school/"
-      ]
+      }
     },
     {
       "id": "lewis",
@@ -6156,9 +5421,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6176,10 +5438,7 @@
         "modified": true,
         "source_width": 900,
         "source_height": 1104
-      },
-      "language_sources": [
-        "https://openlibrary.org/works/OL71126W"
-      ]
+      }
     },
     {
       "id": "castellanos-another-way",
@@ -6207,9 +5466,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "spanish"
         ]
       },
       "background_sources": [
@@ -6227,10 +5483,7 @@
         "modified": true,
         "source_width": 283,
         "source_height": 400
-      },
-      "language_sources": [
-        "https://ideasfem.wordpress.com/textos/l/l04/"
-      ]
+      }
     },
     {
       "id": "dylan-learning-vernacular",
@@ -6257,9 +5510,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6278,10 +5528,7 @@
         "alt": "Bob Dylan in a cutout from the credited photograph.",
         "source_width": 1620,
         "source_height": 2165
-      },
-      "language_sources": [
-        "https://www.svenskaakademien.se/en/nobel-lecture"
-      ]
+      }
     },
     {
       "id": "bennett-colonization-reverse",
@@ -6314,9 +5561,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "jamaican-creole"
         ]
       },
       "portrait": {
@@ -6330,10 +5574,7 @@
         "kind": "book-cover",
         "source_width": 720,
         "source_height": 720
-      },
-      "language_sources": [
-        "https://poemsontheunderground.org/colonization-in-reverse"
-      ]
+      }
     },
     {
       "id": "ishiguro-klara-inside-those",
@@ -6364,9 +5605,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -6383,9 +5621,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://openlibrary.org/search?q=Klara+and+the+Sun+Ishiguro"
       ]
     },
     {
@@ -6413,8 +5648,7 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": []
+        ]
       },
       "background_sources": [
         "https://openlibrary.org/works/OL1602162W"
@@ -6432,11 +5666,7 @@
         "modified": true,
         "source_width": 960,
         "source_height": 987
-      },
-      "language_sources": [
-        "https://openlibrary.org/works/OL1602162W"
-      ],
-      "language_note": "Original language not established. The English anthology identifies a 1992 report co-written with Sherif Hetata, but supplies no translation/original-language statement for this chapter. Do not infer Arabic from the author’s background."
+      }
     },
     {
       "id": "zhuangzi-well-frog",
@@ -6462,10 +5692,7 @@
         "geography": [
           "asia"
         ],
-        "gender": [],
-        "language": [
-          "chinese"
-        ]
+        "gender": []
       },
       "background_sources": [
         "https://plato.stanford.edu/entries/zhuangzi/"
@@ -6484,10 +5711,7 @@
         "kind": "posthumous-depiction",
         "source_width": 960,
         "source_height": 1290
-      },
-      "language_sources": [
-        "https://zh.wikisource.org/wiki/莊子/秋水"
-      ]
+      }
     },
     {
       "id": "robertson-asimo-family",
@@ -6521,9 +5745,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "portrait": {
@@ -6540,9 +5761,6 @@
       },
       "also_in": [
         "research"
-      ],
-      "language_sources": [
-        "https://www.ucpress.edu/books/robo-sapiens-japanicus/hardcover"
       ]
     },
     {
@@ -6574,9 +5792,6 @@
         ],
         "method": [
           "review"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6597,10 +5812,7 @@
         "kind": "study-preview"
       },
       "author_country": "United Kingdom / Denmark",
-      "lead_institution": "University of Oxford, UK · Aarhus University, Denmark",
-      "language_sources": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956347/"
-      ]
+      "lead_institution": "University of Oxford, UK · Aarhus University, Denmark"
     },
     {
       "id": "zebrowitz",
@@ -6630,9 +5842,6 @@
         ],
         "method": [
           "review"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6653,10 +5862,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "Brandeis University, US",
-      "language_sources": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811283/"
-      ]
+      "lead_institution": "Brandeis University, US"
     },
     {
       "id": "reber",
@@ -6686,9 +5892,6 @@
         ],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6709,10 +5912,7 @@
         "kind": "study-preview"
       },
       "author_country": "France / Switzerland",
-      "lead_institution": "Dijon, France · Bern, Switzerland",
-      "language_sources": [
-        "https://pages.ucsd.edu/~pwinkiel/reber-winkielman-schwarz-Fluency-PS-1998.pdf"
-      ]
+      "lead_institution": "Dijon, France · Bern, Switzerland"
     },
     {
       "id": "hasher-referential-validity",
@@ -6741,9 +5941,6 @@
         ],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6766,10 +5963,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "Temple University, US",
-      "language_sources": [
-        "https://doi.org/10.1016/S0022-5371(77)80012-1"
-      ]
+      "lead_institution": "Temple University, US"
     },
     {
       "id": "fazio-knowledge",
@@ -6796,9 +5990,6 @@
         "gender": [],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6821,10 +6012,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "Duke University, US",
-      "language_sources": [
-        "https://doi.org/10.1037/xge0000098"
-      ]
+      "lead_institution": "Duke University, US"
     },
     {
       "id": "zajonc-mere-exposure",
@@ -6851,9 +6039,6 @@
         "gender": [],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6876,10 +6061,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "University of Michigan, US",
-      "language_sources": [
-        "https://doi.org/10.1037/h0025848"
-      ]
+      "lead_institution": "University of Michigan, US"
     },
     {
       "id": "mourey-cultural-fluency",
@@ -6907,9 +6089,6 @@
         "gender": [],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6932,10 +6111,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "DePaul University, US",
-      "language_sources": [
-        "https://doi.org/10.1521/soco.2015.33.4.308"
-      ]
+      "lead_institution": "DePaul University, US"
     },
     {
       "id": "moulin-jamais-vu",
@@ -6962,9 +6138,6 @@
         "gender": [],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -6987,10 +6160,7 @@
         "kind": "study-preview"
       },
       "author_country": "France",
-      "lead_institution": "Université Grenoble Alpes, France",
-      "language_sources": [
-        "https://doi.org/10.1080/09658211.2020.1727519"
-      ]
+      "lead_institution": "Université Grenoble Alpes, France"
     },
     {
       "id": "lin",
@@ -7021,9 +6191,6 @@
         ],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7044,10 +6211,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "MIT & Cornell, US",
-      "language_sources": [
-        "https://doi.org/10.1093/pnasnexus/pgae481"
-      ]
+      "lead_institution": "MIT & Cornell, US"
     },
     {
       "id": "ahmed-2024-deepfakes",
@@ -7079,9 +6243,6 @@
         ],
         "method": [
           "survey"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7102,10 +6263,7 @@
         "kind": "study-preview"
       },
       "author_country": "Singapore",
-      "lead_institution": "Nanyang Technological University, Singapore",
-      "language_sources": [
-        "https://doi.org/10.1080/08838151.2024.2410783"
-      ]
+      "lead_institution": "Nanyang Technological University, Singapore"
     },
     {
       "id": "grinfeld-ai-images",
@@ -7137,9 +6295,6 @@
         ],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7160,10 +6315,7 @@
         "kind": "study-preview"
       },
       "author_country": "Israel",
-      "lead_institution": "Tel Aviv University, Israel",
-      "language_sources": [
-        "https://doi.org/10.1037/xlm0001505"
-      ]
+      "lead_institution": "Tel Aviv University, Israel"
     },
     {
       "id": "kramer-ai-faces",
@@ -7193,9 +6345,6 @@
         ],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7217,10 +6366,7 @@
         "kind": "study-preview"
       },
       "author_country": "United Kingdom",
-      "lead_institution": "University of Lincoln, UK",
-      "language_sources": [
-        "https://onlinelibrary.wiley.com/doi/10.1002/acp.70229"
-      ]
+      "lead_institution": "University of Lincoln, UK"
     },
     {
       "id": "dash-ai-paraphrases",
@@ -7251,9 +6397,6 @@
         ],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7274,10 +6417,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "University of Washington, US",
-      "language_sources": [
-        "https://academic.oup.com/pnasnexus/article/4/7/pgaf207/8209914"
-      ]
+      "lead_institution": "University of Washington, US"
     },
     {
       "id": "nandi",
@@ -7308,9 +6448,6 @@
         ],
         "method": [
           "field-experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7331,10 +6468,7 @@
         "kind": "study-preview"
       },
       "author_country": "India",
-      "lead_institution": "IISER Kolkata, India",
-      "language_sources": [
-        "https://doi.org/10.1007/s10071-026-02046-4"
-      ]
+      "lead_institution": "IISER Kolkata, India"
     },
     {
       "id": "fang",
@@ -7363,9 +6497,6 @@
         "gender": [],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7386,10 +6517,7 @@
         "kind": "study-preview"
       },
       "author_country": "China",
-      "lead_institution": "Shanghai International Studies University, China",
-      "language_sources": [
-        "https://doi.org/10.1080/10447318.2025.2598868"
-      ]
+      "lead_institution": "Shanghai International Studies University, China"
     },
     {
       "id": "otis",
@@ -7420,9 +6548,6 @@
         ],
         "method": [
           "field-experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7443,10 +6568,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "UC Berkeley, US",
-      "language_sources": [
-        "https://doi.org/10.1287/mnsc.2024.06909"
-      ]
+      "lead_institution": "UC Berkeley, US"
     },
     {
       "id": "agarwal-western-styles",
@@ -7474,9 +6596,6 @@
         "gender": [],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7499,10 +6618,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "Cornell University, US",
-      "language_sources": [
-        "https://doi.org/10.1145/3706598.3713564"
-      ]
+      "lead_institution": "Cornell University, US"
     },
     {
       "id": "kidd-birhane-beliefs",
@@ -7531,9 +6647,6 @@
         ],
         "method": [
           "review"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7556,10 +6669,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "UC Berkeley, US",
-      "language_sources": [
-        "https://doi.org/10.1126/science.adi0248"
-      ]
+      "lead_institution": "UC Berkeley, US"
     },
     {
       "id": "basoah-not-like-us",
@@ -7589,9 +6699,6 @@
         ],
         "method": [
           "experiment"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7614,10 +6721,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "University of Washington, US",
-      "language_sources": [
-        "https://doi.org/10.1145/3715275.3732045"
-      ]
+      "lead_institution": "University of Washington, US"
     },
     {
       "id": "whelan-carlon-verisimilitude",
@@ -7649,9 +6753,6 @@
         "method": [
           "ethnography",
           "interviews"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7672,10 +6773,7 @@
         "kind": "study-preview"
       },
       "author_country": "Australia",
-      "lead_institution": "Queensland University of Technology, Australia",
-      "language_sources": [
-        "https://doi.org/10.1177/20539517261506960"
-      ]
+      "lead_institution": "Queensland University of Technology, Australia"
     },
     {
       "id": "sand-ploughmans-chant",
@@ -7703,9 +6801,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "french"
         ]
       },
       "background_sources": [
@@ -7722,10 +6817,7 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "modified": true
-      },
-      "language_sources": [
-        "https://fr.wikisource.org/wiki/La_Mare_au_diable/02"
-      ]
+      }
     },
     {
       "id": "miner-nacirema",
@@ -7751,9 +6843,6 @@
         ],
         "gender": [
           "men"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7773,10 +6862,7 @@
         "kind": "work-preview",
         "source_width": 1001,
         "source_height": 1600
-      },
-      "language_sources": [
-        "https://doi.org/10.1525/aa.1956.58.3.02a00080"
-      ]
+      }
     },
     {
       "id": "taketori-jeweled-branch",
@@ -7800,10 +6886,7 @@
         "geography": [
           "asia"
         ],
-        "gender": [],
-        "language": [
-          "japanese"
-        ]
+        "gender": []
       },
       "background_sources": [
         "https://rmda.kulib.kyoto-u.ac.jp/item/rb00010893/explanation/taketori"
@@ -7821,10 +6904,7 @@
         "src": "assets/entry-art/taketori-jeweled-branch.jpg",
         "modified": false,
         "kind": "artwork"
-      },
-      "language_sources": [
-        "https://ja.wikisource.org/wiki/竹取物語_(國民文庫)"
-      ]
+      }
     },
     {
       "id": "dewitt-prat-perception-of-purity",
@@ -7852,9 +6932,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7873,10 +6950,7 @@
         "modified": true,
         "source_width": 1600,
         "source_height": 2000
-      },
-      "language_sources": [
-        "https://doi.org/10.5109/1654566"
-      ]
+      }
     },
     {
       "id": "samoyault-assimilation",
@@ -7909,9 +6983,6 @@
         ],
         "gender": [
           "women"
-        ],
-        "language": [
-          "french"
         ]
       },
       "quote_parts": [
@@ -7935,10 +7006,7 @@
         "kind": "book-cover",
         "source_width": 1838,
         "source_height": 2775
-      },
-      "language_sources": [
-        "https://press.princeton.edu/books/ebook/9780691294216/translation-and-violence"
-      ]
+      }
     },
     {
       "id": "qadri-cultural-defaults",
@@ -7968,9 +7036,6 @@
         ],
         "method": [
           "focus-groups"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -7993,10 +7058,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "Google Research, US",
-      "language_sources": [
-        "https://doi.org/10.1145/3593013.3594016"
-      ]
+      "lead_institution": "Google Research, US"
     },
     {
       "id": "johnson-cultural-artifacts",
@@ -8027,9 +7089,6 @@
         ],
         "method": [
           "focus-groups"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -8052,10 +7111,7 @@
         "kind": "study-preview"
       },
       "author_country": "United Kingdom / United States",
-      "lead_institution": "Microsoft Research, UK · Carnegie Mellon University, US",
-      "language_sources": [
-        "https://doi.org/10.1145/3805689.3812222"
-      ]
+      "lead_institution": "Microsoft Research, UK · Carnegie Mellon University, US"
     },
     {
       "id": "mack-disability-tropes",
@@ -8085,9 +7141,6 @@
         ],
         "method": [
           "focus-groups"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -8110,10 +7163,7 @@
         "kind": "study-preview"
       },
       "author_country": "United States",
-      "lead_institution": "University of Washington, US",
-      "language_sources": [
-        "https://doi.org/10.1145/3613904.3642166"
-      ]
+      "lead_institution": "University of Washington, US"
     },
     {
       "id": "weinberg-aac-voices",
@@ -8147,9 +7197,6 @@
         "method": [
           "survey",
           "interviews"
-        ],
-        "language": [
-          "english"
         ]
       },
       "background_sources": [
@@ -8172,10 +7219,7 @@
         "kind": "study-preview"
       },
       "author_country": "Argentina / United States",
-      "lead_institution": "Cornell Tech, US",
-      "language_sources": [
-        "https://arxiv.org/abs/2605.24337"
-      ]
+      "lead_institution": "Cornell Tech, US"
     }
   ],
   "featured": [

@@ -873,10 +873,11 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Sasha Costanza-Chock
 
-- File: `portraits/sasha-costanza-chock.png`
-- Source and credit: [The Berkman Klein Center for Internet & Society, 2017](https://commons.wikimedia.org/wiki/File:Sasha_Costanza-Chock_-_2017.jpg)
-- Rights: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-- Preparation: Background removed with Apple Vision subject masking on this machine; cropped to head and torso.
+- File: `entry-art/design-justice-cover.jpg`
+- Source and credit: [The MIT Press · Design Justice, Landmark Collection cover](https://mitpress.mit.edu/9780262043458/design-justice/)
+- Image supplied by the publisher: https://mit-press-new-us.imgix.net/covers/9780262043458.jpg
+- Rights: Copyrighted book cover.
+- Preparation: Complete cover, unchanged.
 
 ## Approved December 3 card additions
 
