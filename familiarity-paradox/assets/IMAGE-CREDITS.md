@@ -25,10 +25,11 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Ama Ata Aidoo
 
-- File: `portraits/ama-ata-aidoo.png`
-- Source and credit: [RUTV Journalism Rhodes University](https://commons.wikimedia.org/wiki/File:Ama_Ata_Aidoo_(2016).png)
-- Rights: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
-- Preparation: Background removed, with AI assistance.
+- File: `entry-art/girl-who-can-cover.jpg`
+- Source and credit: [Heinemann African Writers Series; cover via Open Library](https://openlibrary.org/works/OL2335996W)
+- Cover image: https://covers.openlibrary.org/b/id/5432711-L.jpg
+- Rights: Copyrighted book cover.
+- Preparation: Complete cover, unchanged.
 
 ## Jeff Kinney
 
@@ -319,10 +320,11 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Wangari Maathai
 
-- File: `portraits/wangari-maathai.png`
-- Source and credit: [Demosh](https://commons.wikimedia.org/wiki/File:Wangari_Maathai.jpg)
-- Rights: [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
-- Preparation: Background removed, with AI assistance.
+- File: `entry-art/replenishing-the-earth-cover.jpg`
+- Source and credit: [Doubleday Religion / Penguin Random House](https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142)
+- Cover image: https://images.randomhouse.com/cover/9780307591142
+- Rights: Copyrighted book cover.
+- Preparation: Complete cover, unchanged.
 
 ## Aristotle
 
@@ -494,10 +496,11 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Leslie Marmon Silko
 
-- File: `portraits/leslie-marmon-silko.png`
-- Source and credit: [Uche Ogbuji from Superior, Colorado, USA](https://commons.wikimedia.org/wiki/File:Headliner_Leslie_Marmon_Silko_at_the_banquet_reading_(6233509362)_(cropped).jpg)
-- Rights: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
-- Preparation: Background removed, with AI assistance.
+- File: `entry-art/ceremony-cover.jpg`
+- Source and credit: [Penguin Vitae / Penguin Random House](https://www.penguinrandomhouse.com/books/296060/ceremony-by-leslie-marmon-silko/)
+- Cover image: https://images3.penguinrandomhouse.com/cover/9780143137191
+- Rights: Copyrighted book cover.
+- Preparation: Complete cover, unchanged.
 
 ## Leanne Betasamosake Simpson
 
@@ -522,17 +525,19 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Fatema Mernissi
 
-- File: `portraits/fatema-mernissi.png`
-- Source and credit: [Praemium Erasmianum Foundation](https://commons.wikimedia.org/wiki/File:Fatima_Mernissi_2004_Al_Azm_Mernissi_Soroush_Mernissi_cropped.tiff)
-- Rights: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- Preparation: Background removed, with AI assistance.
+- File: `entry-art/scheherazade-goes-west-cover.jpg`
+- Source and credit: [Washington Square Press / Simon & Schuster](https://www.simonandschuster.com/books/Scheherazade-Goes-West/Fatema-Mernissi/9780743422536)
+- Cover image: https://d28hgpri8am2if.cloudfront.net/tagged_assets/cvr9780743422536/scheherazade-goes-west-9780743422536_hr.jpg
+- Rights: Copyrighted book cover.
+- Preparation: Complete cover, unchanged.
 
 ## Nawal El Saadawi
 
-- File: `portraits/nawal-el-saadawi.png`
-- Source and credit: [Bengt Oberger, Göteborg Book Fair, 2010](https://commons.wikimedia.org/wiki/File:Nawal_el_Saadawi_01.JPG)
-- Rights: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
-- Preparation: Background removed, with AI assistance.
+- File: `entry-art/nawal-el-saadawi-reader-cover.jpg`
+- Source and credit: [Zed Books; cover via Open Library](https://openlibrary.org/works/OL1602162W)
+- Cover image: https://covers.openlibrary.org/b/id/2055193-L.jpg
+- Rights: Copyrighted book cover.
+- Preparation: Complete cover, unchanged.
 
 ## Friedrich Nietzsche
 
@@ -585,10 +590,11 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 ## Édouard Glissant
 
-- File: `portraits/edouard-glissant.png`
-- Source and credit: [YEHKRI.COM A.C.C](https://commons.wikimedia.org/wiki/File:EdouardGlissant.jpg)
-- Rights: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
-- Preparation: Background removed, with AI assistance.
+- File: `entry-art/poetics-of-relation-cover.jpg`
+- Source and credit: [University of Michigan Press](https://press.umich.edu/Books/P/Poetics-of-Relation2)
+- Cover image: https://press.umich.edu/var/site/storage/images/university-of-michigan-press/books/p/poetics-of-relation/9780472066292_cover/914159-1-eng-CA/9780472066292_cover1_rb_fullcover.jpg
+- Rights: Copyrighted book cover.
+- Preparation: Complete cover, unchanged.
 
 ## Gottfried Wilhelm Leibniz
 
@@ -885,7 +891,7 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 - **Han Kang** — John Sears. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Han_Kang,_2024_Nobel_Prize_Laureate_in_Literature_(cropped).jpg). `assets/portraits/han-kang-cutout.png`. Background removed with AI assistance.
 
-- **Vauhini Vara** — Rosie Stephenson-Goodknight (Rosiestep). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0). [Source](https://commons.wikimedia.org/wiki/File:Vauhini_Vara_at_2026_AWP_(cropped).jpg). `assets/portraits/vauhini-vara-cutout.png`. Background removed with AI assistance.
+- **Vauhini Vara** — Vintage / Penguin Random House. [Source and copyrighted-cover information](https://www.penguinrandomhouse.com/books/745381/searches-by-vauhini-vara/9780593687857/). `assets/entry-art/searches-cover.jpg`. Complete cover, unchanged.
 
 - **Zeyneb Hanoum** — Photographer uncredited; A Turkish Woman’s European Impressions (1913). [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). [Source](https://commons.wikimedia.org/wiki/File:Zennour_Noury-Bey.jpg). `assets/portraits/zeyneb-hanoum-cutout.png`. Background removed with AI assistance.
 

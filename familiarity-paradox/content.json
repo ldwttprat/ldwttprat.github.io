@@ -667,17 +667,16 @@
         }
       ],
       "portrait": {
-        "src": "assets/portraits/vauhini-vara-cutout.png",
-        "alt": "Vauhini Vara speaking at the 2026 AWP Conference in Baltimore.",
-        "credit": "Rosie Stephenson-Goodknight (Rosiestep)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Vauhini_Vara_at_2026_AWP_(cropped).jpg",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "modified": true,
-        "kind": "portrait",
-        "source_width": 960,
-        "source_height": 959,
-        "editing_method": "AI-assisted background removal"
+        "src": "assets/entry-art/searches-cover.jpg",
+        "alt": "Cover of Searches: Selfhood in the Digital Age by Vauhini Vara.",
+        "credit": "Vintage / Penguin Random House",
+        "source_url": "https://www.penguinrandomhouse.com/books/745381/searches-by-vauhini-vara/9780593687857/",
+        "license": "Copyrighted book cover",
+        "license_url": "https://www.penguinrandomhouse.com/books/745381/searches-by-vauhini-vara/9780593687857/",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 298,
+        "source_height": 450
       },
       "also_in": [
         "research"
@@ -716,13 +715,16 @@
       "country": "Kenya",
       "background_url": "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142",
       "portrait": {
-        "src": "assets/portraits/wangari-maathai.png",
-        "alt": "Wangari Maathai, cut out from the credited photograph.",
-        "credit": "Demosh",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Wangari_Maathai.jpg",
-        "license": "CC BY 2.0",
-        "license_url": "https://creativecommons.org/licenses/by/2.0/",
-        "modified": true
+        "src": "assets/entry-art/replenishing-the-earth-cover.jpg",
+        "alt": "Cover of Replenishing the Earth by Wangari Maathai.",
+        "credit": "Doubleday Religion / Penguin Random House",
+        "source_url": "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142",
+        "license": "Copyrighted book cover",
+        "license_url": "https://www.penguinrandomhouse.ca/books/200491/replenishing-the-earth-by-wangari-maathai/9780307591142",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 292,
+        "source_height": 450
       }
     },
     {
@@ -1526,15 +1528,16 @@
       "country": "France",
       "background_url": "https://doi.org/10.3998/mpub.10257",
       "portrait": {
-        "alt": "Édouard Glissant in profile, in a still from Au pays de Glissant.",
-        "credit": "YEHKRI.COM A.C.C",
-        "source_url": "https://commons.wikimedia.org/wiki/File:EdouardGlissant.jpg",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "src": "assets/portraits/edouard-glissant.png",
-        "modified": true,
-        "source_width": 1641,
-        "source_height": 927
+        "src": "assets/entry-art/poetics-of-relation-cover.jpg",
+        "alt": "Cover of Poetics of Relation by Édouard Glissant.",
+        "credit": "University of Michigan Press",
+        "source_url": "https://press.umich.edu/Books/P/Poetics-of-Relation2",
+        "license": "Copyrighted book cover",
+        "license_url": "https://press.umich.edu/Books/P/Poetics-of-Relation2",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 368,
+        "source_height": 569
       }
     },
     {
@@ -2714,15 +2717,16 @@
       "country": "Ghana",
       "background_url": "https://www.amaataaidoocentre.com/about.html",
       "portrait": {
-        "credit": "RUTV Journalism Rhodes University",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "src": "assets/portraits/ama-ata-aidoo.png",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Ama_Ata_Aidoo_(2016).png",
-        "modified": true,
-        "alt": "Ama Ata Aidoo in a cutout from the credited photograph.",
-        "source_width": 273,
-        "source_height": 365
+        "src": "assets/entry-art/girl-who-can-cover.jpg",
+        "alt": "Cover of The Girl Who Can and Other Stories by Ama Ata Aidoo.",
+        "credit": "Heinemann African Writers Series; cover via Open Library",
+        "source_url": "https://openlibrary.org/works/OL2335996W",
+        "license": "Copyrighted book cover",
+        "license_url": "https://openlibrary.org/works/OL2335996W",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 128,
+        "source_height": 193
       }
     },
     {
@@ -2731,7 +2735,7 @@
       "date": "1684",
       "quote": "C’est tout comme ici.",
       "translation": "“It’s just like here!” — translated by Lindsey DeWitt Prat",
-      "context": "In Arlequin, empereur dans la lune, Arlequin describes his supposed lunar empire in terms his Parisian listeners recognize. The doctor and Colombine respond with the same delighted refrain. Recognition helps the trick succeed.",
+      "context": "In Arlequin, empereur dans la lune, Arlequin describes his supposed lunar empire in terms his Parisian listeners recognize. The doctor and Colombine respond with the same delighted refrain. Familiarity helps the trick succeed.",
       "work": "Arlequin, empereur dans la lune",
       "citation": "Scene VIII, 1725 printing, p. 41.",
       "url": "https://www.theatre-classique.fr/pages/pdf/FATOUVILLE_ARLEQUINEMPEREURDANSLALUNE.pdf#page=41",
@@ -3444,15 +3448,16 @@
       "country": "United States",
       "background_url": "https://openlibrary.org/works/OL2004614W",
       "portrait": {
-        "alt": "Leslie Marmon Silko reading from an open book in 2011.",
-        "credit": "Uche Ogbuji from Superior, Colorado, USA",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Headliner_Leslie_Marmon_Silko_at_the_banquet_reading_(6233509362)_(cropped).jpg",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-        "src": "assets/portraits/leslie-marmon-silko.png",
-        "modified": true,
-        "source_width": 267,
-        "source_height": 228
+        "src": "assets/entry-art/ceremony-cover.jpg",
+        "alt": "Cover of Ceremony by Leslie Marmon Silko.",
+        "credit": "Penguin Vitae / Penguin Random House",
+        "source_url": "https://www.penguinrandomhouse.com/books/296060/ceremony-by-leslie-marmon-silko/",
+        "license": "Copyrighted book cover",
+        "license_url": "https://www.penguinrandomhouse.com/books/296060/ceremony-by-leslie-marmon-silko/",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 296,
+        "source_height": 450
       }
     },
     {
@@ -5203,15 +5208,16 @@
       "country": "Morocco",
       "background_url": "https://fatemamernissi.com/about-us",
       "portrait": {
-        "alt": "Fatema Mernissi speaking at a lectern at the 2004 Erasmus Prize ceremony.",
-        "credit": "Praemium Erasmianum Foundation",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Fatima_Mernissi_2004_Al_Azm_Mernissi_Soroush_Mernissi_cropped.tiff",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "src": "assets/portraits/fatema-mernissi.png",
-        "modified": true,
-        "source_width": 1646,
-        "source_height": 1410
+        "src": "assets/entry-art/scheherazade-goes-west-cover.jpg",
+        "alt": "Cover of Scheherazade Goes West by Fatema Mernissi.",
+        "credit": "Washington Square Press / Simon & Schuster",
+        "source_url": "https://www.simonandschuster.com/books/Scheherazade-Goes-West/Fatema-Mernissi/9780743422536",
+        "license": "Copyrighted book cover",
+        "license_url": "https://www.simonandschuster.com/books/Scheherazade-Goes-West/Fatema-Mernissi/9780743422536",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 1400,
+        "source_height": 2163
       }
     },
     {
@@ -5657,15 +5663,16 @@
       "country": "Egypt",
       "background_url": "https://openlibrary.org/works/OL1602162W",
       "portrait": {
-        "src": "assets/portraits/nawal-el-saadawi.png",
-        "alt": "Nawal El Saadawi speaking at a microphone, her hand raised.",
-        "credit": "Bengt Oberger, Göteborg Book Fair, 2010",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Nawal_el_Saadawi_01.JPG",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0/",
-        "modified": true,
-        "source_width": 960,
-        "source_height": 987
+        "src": "assets/entry-art/nawal-el-saadawi-reader-cover.jpg",
+        "alt": "Cover of The Nawal El Saadawi Reader by Nawal El Saadawi.",
+        "credit": "Zed Books; cover via Open Library",
+        "source_url": "https://openlibrary.org/works/OL1602162W",
+        "license": "Copyrighted book cover",
+        "license_url": "https://openlibrary.org/works/OL1602162W",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 294,
+        "source_height": 475
       }
     },
     {
