@@ -423,7 +423,14 @@ async function start() {
     const heading = node('div'); heading.append(node('h2', displayAuthor(c.author)));
     heading.append(node('p', `${c.country} · ${c.date}`, 'author-connections'));
     head.append(heading); article.append(head);
-    const quote = node('blockquote', undefined, 'quote'); quote.cite = c.url; quote.append(node('p', `“${c.quote}”`)); article.append(quote);
+    const excerpts = c.quote_parts || [{text:c.quote}];
+    for (const excerpt of excerpts) {
+      if (excerpt.label) article.append(node('p', excerpt.label, 'quote-attribution'));
+      const quote = node('blockquote', undefined, 'quote');
+      quote.cite = c.url;
+      quote.append(node('p', c.quote_verbatim ? excerpt.text : `“${excerpt.text}”`));
+      article.append(quote);
+    }
     if (c.translation) article.append(node('p', c.translation, 'translation'));
     article.append(node('p', c.context, 'context'));
     const tags = node('div', undefined, 'card-tags'); tags.setAttribute('aria-label', 'Browse related passages');
@@ -510,16 +517,19 @@ async function start() {
     kind = nextKind;
     itemName = kind === 'research' ? 'study' : kind === 'featured' ? 'featured entry' : 'passage';
     plural = kind === 'research' ? 'studies' : kind === 'featured' ? 'featured entries' : 'passages';
-    cards = kind === 'featured' ? [...featuredCards] : allCards.filter(card => card.collection === kind);
+    // Cross-listed machine and AI writings keep their home and entry links on Passages.
+    const onPage = card => card.collection === kind || (card.also_in || []).includes(kind);
+    cards = kind === 'featured' ? [...featuredCards] : allCards.filter(onPage);
     rendered.clear(); inputs.length = 0; groups.length = 0;
     byId('cards').replaceChildren(); byId('facets').replaceChildren();
     renderFacets();
     document.body.dataset.collection = kind;
-    document.title = `${kind === 'research' ? 'AI & related studies · ' : ''}The Familiarity Paradox · Lindsey DeWitt Prat`;
-    document.querySelector('#collection > h2').textContent = kind === 'research' ? 'AI & related studies' : kind === 'featured' ? 'Featured entries' : 'The passages';
+    document.title = `${kind === 'research' ? 'AI-related studies · ' : ''}The Familiarity Paradox · Lindsey DeWitt Prat`;
+    document.querySelector('#collection > h2').textContent = kind === 'research' ? 'AI-related studies' : kind === 'featured' ? 'Featured entries' : 'The passages';
     document.querySelector('.skip').textContent = kind === 'research' ? 'Skip to studies' : kind === 'featured' ? 'Skip to featured entries' : 'Skip to passages';
-  if (kind === 'research') cards.sort((a,b) => Number(b.research_kind === 'ai') - Number(a.research_kind === 'ai'));
-  const subsets = kind === 'research' ? [['AI studies', cards.filter(c => c.research_kind === 'ai')], ['Related research', cards.filter(c => c.research_kind !== 'ai')]] : [[null,cards]];
+  const studyGroup = c => c.research_kind === 'ai' ? 0 : c.collection !== 'research' ? 1 : 2;
+  if (kind === 'research') cards.sort((a,b) => studyGroup(a) - studyGroup(b) || (studyGroup(a) === 1 ? parseInt(a.date) - parseInt(b.date) : 0));
+  const subsets = kind === 'research' ? [['AI studies', cards.filter(c => c.research_kind === 'ai')], ['Writing on machines and AI', cards.filter(c => c.collection !== 'research')], ['Related research', cards.filter(c => c.collection === 'research' && c.research_kind !== 'ai')]] : [[null,cards]];
   for (const [title,members] of subsets) {
     if (title) { const heading = node('h2', title, 'study-group'); byId('cards').append(heading); groups.push({heading,members}); }
     for (const c of members) byId('cards').append(render(c, c === cards[0]));
@@ -527,13 +537,13 @@ async function start() {
   for (const a of document.querySelectorAll('[data-collection-link]')) {
     const isFeatured = a.dataset.collectionLink === 'featured';
     a.hidden = isFeatured && !featuredCards.length;
-    a.querySelector('span').textContent = isFeatured ? featuredCards.length : allCards.filter(c => c.collection === a.dataset.collectionLink).length;
+    a.querySelector('span').textContent = isFeatured ? featuredCards.length : allCards.filter(c => c.collection === a.dataset.collectionLink || (c.also_in || []).includes(a.dataset.collectionLink)).length;
     if (a.dataset.collectionLink === kind) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
   byId('reset').textContent = `Show all ${plural}`;
   if (kind === 'research') {
-    byId('collection').setAttribute('aria-label','AI and related studies');
+    byId('collection').setAttribute('aria-label','AI-related studies');
   } else if (kind === 'featured') {
     byId('collection').setAttribute('aria-label','Featured entries');
   } else {

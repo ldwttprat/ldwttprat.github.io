@@ -63,6 +63,13 @@
         "men": "Men",
         "nonbinary": "Nonbinary"
       }
+    },
+    {
+      "id": "thread",
+      "label": "Threads",
+      "terms": {
+        "arlequin": "Arlequin"
+      }
     }
   ],
   "cards": [
@@ -159,7 +166,7 @@
     {
       "id": "ramdass-family-religion",
       "author": "Ram Dass",
-      "date": "Date uncertain",
+      "date": "Essay published 2016",
       "quote": "the last places you end up getting conscious are with your family, and usually in your original religious tradition.",
       "context": "Spiritual discovery can feel easier far from home. Ram Dass describes people recognizing beauty in an unfamiliar tradition while rejecting comparable rituals in their own. Old obligations and emotional reactions can make the familiar difficult to see afresh. Returning becomes possible when inherited practice is approached with renewed participation.",
       "work": "Playing your Part in Family and Religion, Part One",
@@ -201,6 +208,56 @@
       }
     },
     {
+      "id": "buolamwini-white-mask",
+      "author": "Joy Buolamwini",
+      "date": "2023",
+      "country": "Ghana / United States",
+      "quote": "I took the mask off, and as my dark-skinned human face came into view, the detection box disappeared.",
+      "quote_verbatim": true,
+      "context": "At the MIT Media Lab, Buolamwini was building a mirror that would overlay images on a viewer’s reflection. The face-tracking software registered a face drawn on her palm and a white costume mask, but failed to detect her own face. The mask made the system’s limits visible. To use the tool, she had to change her appearance to fit what it could register.",
+      "work": "Unmasking AI",
+      "citation": "Random House, 2023, Introduction.",
+      "url": "https://www.penguinrandomhouse.com/books/670356/unmasking-ai-by-joy-buolamwini/",
+      "background_url": "https://www.penguinrandomhouse.com/books/670356/unmasking-ai-by-joy-buolamwini/",
+      "background_sources": [
+        "https://www.penguinrandomhouse.com/books/670356/unmasking-ai-by-joy-buolamwini/",
+        "https://commons.wikimedia.org/wiki/File:Joy_Buolamwini,_2018_(cropped).jpg"
+      ],
+      "short_background": "Ghana / United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "hci",
+          "science-technology"
+        ],
+        "geography": [
+          "africa",
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/joy-buolamwini.jpg",
+        "alt": "Joy Buolamwini at Wikimania 2018 in Cape Town.",
+        "credit": "Niccolò Caranti",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Joy_Buolamwini,_2018_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1359
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
       "id": "sangare-familiar-rhythm",
       "author": "Oumou Sangaré",
       "date": "1998",
@@ -229,7 +286,7 @@
       "background_sources": [
         "https://www.worldcircuit.co.uk/artists/oumou-sangare/"
       ],
-      "translation": "“I base it on the rhythm because I don’t want to create something that people’s ears aren’t used to.” — translation for this collection",
+      "translation": "“I base it on the rhythm because I don’t want to create something that people’s ears aren’t used to.” — translation with Claude Opus 5.5",
       "track": "fadjamou",
       "country": "Mali",
       "background_url": "https://www.worldcircuit.co.uk/artists/oumou-sangare/",
@@ -337,6 +394,51 @@
       }
     },
     {
+      "id": "han-kang-unknowable",
+      "author": "Han Kang",
+      "date": "2007",
+      "country": "South Korea",
+      "quote": "But the demure, apologetic smile which was the only reasonable response never came … In that moment, she was utterly unknowable.",
+      "quote_verbatim": true,
+      "context": "At a dinner with his company’s executives, Yeong-hye’s husband expects her to answer concern about her eating with an apologetic smile. The guests suggest health or religion as explanations; he supplies a story about gastroenteritis. When she supplies none of the responses he expects, he finds her unknowable. The familiar role of a compliant wife has organized what he thinks he knows about the person beside him.",
+      "work": "The Vegetarian",
+      "citation": "translated by Deborah Smith. Portobello, 2015, p. 25.",
+      "url": "https://thebookerprizes.com/the-booker-library/books/the-vegetarian",
+      "background_url": "https://thebookerprizes.com/the-booker-library/books/the-vegetarian",
+      "background_sources": [
+        "https://thebookerprizes.com/the-booker-library/books/the-vegetarian",
+        "https://commons.wikimedia.org/wiki/File:Han_Kang,_2024_Nobel_Prize_Laureate_in_Literature_(cropped).jpg"
+      ],
+      "short_background": "South Korea",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/han-kang.jpg",
+        "alt": "Han Kang at the 2024 Nobel literature press conference in Stockholm.",
+        "credit": "John Sears",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Han_Kang,_2024_Nobel_Prize_Laureate_in_Literature_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1291
+      }
+    },
+    {
       "id": "behn-just-as-tis-here",
       "author": "Aphra Behn",
       "date": "1687",
@@ -360,6 +462,9 @@
         ],
         "gender": [
           "women"
+        ],
+        "thread": [
+          "arlequin"
         ]
       },
       "background_sources": [
@@ -517,6 +622,65 @@
       }
     },
     {
+      "id": "vara-ghosts",
+      "author": "Vauhini Vara",
+      "date": "2021 / 2025",
+      "country": "United States",
+      "quote": "My sister was diagnosed with Ewing sarcoma …\n\nShe’s doing great now.",
+      "quote_verbatim": true,
+      "context": "Vara’s sister had died. Given a brief account of the diagnosis, GPT-3 produced a recovery story. Across successive attempts in “Ghosts,” Vara supplied more of the particulars the generated prose had replaced. She describes the early exchanges as clichéd, yet later found language that helped her write about grief. A recognizable story could misrepresent this life and still prompt her to tell it more fully.",
+      "work": "Ghosts",
+      "citation": "The Believer, August 9, 2021, section 1; collected in Searches: Selfhood in the Digital Age. Pantheon, 2025, chapter 10.",
+      "url": "https://www.thebeliever.net/ghosts/",
+      "background_url": "https://www.thebeliever.net/ghosts/",
+      "background_sources": [
+        "https://www.thebeliever.net/ghosts/",
+        "https://commons.wikimedia.org/wiki/File:Vauhini_Vara_at_2026_AWP_(cropped).jpg"
+      ],
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature",
+          "science-technology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "quote_parts": [
+        {
+          "label": "Vara’s opening",
+          "text": "My sister was diagnosed with Ewing sarcoma …"
+        },
+        {
+          "label": "GPT-3’s continuation, final sentence",
+          "text": "She’s doing great now."
+        }
+      ],
+      "portrait": {
+        "src": "assets/portraits/vauhini-vara.jpg",
+        "alt": "Vauhini Vara speaking at the 2026 AWP Conference in Baltimore.",
+        "credit": "Rosie Stephenson-Goodknight (Rosiestep)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vauhini_Vara_at_2026_AWP_(cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 959
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
       "id": "maathai-changing-perspectives",
       "author": "Wangari Maathai",
       "date": "2010",
@@ -647,11 +811,58 @@
       }
     },
     {
+      "id": "costanza-chock-scanner",
+      "author": "Sasha Costanza-Chock",
+      "date": "2020",
+      "country": "United States",
+      "quote": "the millimeter wave scanners operate according to a binary and cis-normative gender construct",
+      "quote_verbatim": true,
+      "context": "Costanza-Chock opens Design Justice in an airport security line in Detroit in June 2017. An agent selects male or female, and the scanner checks the traveler’s body against the selected model. Their body triggers an anomaly warning and a search. A familiar division of people into two genders has become an operational rule, with consequences for a traveler whose body falls outside its expectations.",
+      "work": "Design Justice: Community-Led Practices to Build the Worlds We Need",
+      "citation": "MIT Press, 2020, Introduction, p. 4.",
+      "url": "https://doi.org/10.7551/mitpress/12255.001.0001",
+      "background_url": "https://doi.org/10.7551/mitpress/12255.001.0001",
+      "background_sources": [
+        "https://doi.org/10.7551/mitpress/12255.001.0001"
+      ],
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "science-technology",
+          "society"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "nonbinary"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/sasha-costanza-chock.png",
+        "alt": "Sasha Costanza-Chock speaking into a microphone, cut out from the credited photograph.",
+        "credit": "The Berkman Klein Center for Internet & Society, 2017",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sasha_Costanza-Chock_-_2017.jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "modified": true,
+        "source_width": 1044,
+        "source_height": 1080
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
       "id": "yanshou-wonhyo-water",
       "author": "Yongming Yanshou, on Wŏnhyo",
       "date": "961",
       "quote": "故知美惡在我，實非水乎。",
-      "translation": "“So I know that sweet and foul are in me. They are surely not in the water.” — translation for this collection",
+      "translation": "“So I know that sweet and foul are in me. They are surely not in the water.” — translated by Lindsey DeWitt Prat",
       "context": "Wŏnhyo, a seventh-century Korean monk, shelters for the night on his way to Tang China. Thirsty in the dark, he scoops water from a pool beside him and finds it delicious. By daylight he sees that it was fluid from a corpse. The same taste reverses once he knows its source. Later tellings turn the pool into a skull.",
       "work": "宗鏡錄 (Zongjing lu), juan 11",
       "citation": "Taishō Tripiṭaka, vol. 48, no. 2016, p. 477a22–28. CBETA.",
@@ -780,6 +991,53 @@
       }
     },
     {
+      "id": "zeyneb-france-expectations",
+      "author": "Zeyneb Hanoum",
+      "date": "1913",
+      "country": "Ottoman Turkey / France",
+      "quote": "But I expected in France the same good honest Turks I knew in our Eastern villages",
+      "quote_verbatim": true,
+      "context": "Near the end of her European travels, Zeyneb names the people who had supplied her expectations of France. She had imagined strangers through the honesty and loyalty she associated with villagers at home. In this letter, disappointment becomes an occasion to examine her own comparison. She can identify the familiar picture precisely because Europe has failed to conform to it.",
+      "work": "A Turkish Woman’s European Impressions",
+      "citation": "edited by Grace Ellison. Seeley, Service / Lippincott, 1913, letter XX, p. 238.",
+      "url": "https://archive.org/details/turkishwomanseur00zeyn",
+      "background_url": "https://archive.org/details/turkishwomanseur00zeyn",
+      "background_sources": [
+        "https://archive.org/details/turkishwomanseur00zeyn",
+        "https://commons.wikimedia.org/wiki/File:Zennour_Noury-Bey.jpg"
+      ],
+      "short_background": "Ottoman Turkey / France",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "asia",
+          "europe"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/zeyneb-hanoum.jpg",
+        "alt": "Zeyneb Hanoum, also known as Zennour Noury-Bey, in an illustration from A Turkish Woman’s European Impressions (1913).",
+        "credit": "Photographer uncredited; A Turkish Woman’s European Impressions (1913)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zennour_Noury-Bey.jpg",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 769,
+        "source_height": 865
+      }
+    },
+    {
       "collection": "passages",
       "note": "Read in an ebook without page numbers; the print page follows standard citations.",
       "background_sources": [
@@ -822,7 +1080,10 @@
         "kind": "artwork",
         "source_width": 692,
         "source_height": 1017
-      }
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "id": "adichie-single-story",
@@ -952,6 +1213,52 @@
       }
     },
     {
+      "id": "der-ling-cixi-waltz",
+      "author": "Der Ling, recounting Cixi",
+      "date": "1911",
+      "country": "China",
+      "quote": "It is very pretty, and just like the girls used to do centuries ago in China.",
+      "quote_verbatim": true,
+      "context": "In Der Ling’s court memoir, the Empress Dowager Cixi asks what happens at European balls. Der Ling and her sister demonstrate a waltz. Cixi finds it pretty and compares it with an older Chinese dance, though she objects to a man’s hand on a woman’s waist. The comparison lets her welcome part of an unfamiliar custom while judging another part by conventions she already knows.",
+      "work": "Two Years in the Forbidden City",
+      "citation": "Moffat, Yard, 1911, chapter VIII.",
+      "url": "https://www.gutenberg.org/ebooks/889",
+      "background_url": "https://www.gutenberg.org/ebooks/889",
+      "background_sources": [
+        "https://www.gutenberg.org/ebooks/889",
+        "https://commons.wikimedia.org/wiki/File:Princess_Der_Ling_(1885-1944)_in_1900.jpg"
+      ],
+      "short_background": "China",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/der-ling.jpg",
+        "alt": "Der Ling photographed in France in 1900.",
+        "credit": "Unknown photographer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Princess_Der_Ling_(1885-1944)_in_1900.jpg",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 249,
+        "source_height": 266
+      }
+    },
+    {
       "id": "fagunwa-wrong-tree",
       "author": "D. O. Fagunwa",
       "date": "1938",
@@ -984,7 +1291,7 @@
       "country": "Nigeria",
       "background_url": "https://www.psh.ibi.uw.edu.pl/myth-survey/item/777",
       "portrait": {
-        "alt": "The City Lights cover of D. O. Fagunwa's Forest of a Thousand Daemons, translated by Wole Soyinka, with an illustration by Bruce Onobrakpeya.",
+        "alt": "The City Lights cover of D. O. Fagunwa’s Forest of a Thousand Daemons, translated by Wole Soyinka, with an illustration by Bruce Onobrakpeya.",
         "credit": "Forest of a Thousand Daemons, City Lights Books; illustrated by Bruce Onobrakpeya. Publisher cover",
         "source_url": "https://citylights.com/city-lights-published/forest-of-a-thousand-daemons-tr-soyinka/",
         "license": "Copyrighted publisher cover; no open license located",
@@ -1081,6 +1388,54 @@
         "alt": "Robert Hunter (lyricist) in a cutout from the credited photograph.",
         "source_width": 1704,
         "source_height": 2272
+      }
+    },
+    {
+      "id": "ruete-land-of-fables",
+      "author": "Emily Ruete (Sayyida Salme)",
+      "date": "1886",
+      "country": "Zanzibar / Oman / Germany",
+      "quote": "the East is still too much considered the land of fairy-tales, about which all sorts of stories may be told with impunity.",
+      "quote_verbatim": true,
+      "context": "Ruete objects to travelers who turn a short visit and secondhand stories into authoritative accounts of life in the East. Readers already expect a land of fables, and that expectation gives invention room to pass as knowledge. She also admits that she initially judged European lives by appearances. Her own correction strengthens her demand that travelers look beyond the picture they brought with them.",
+      "work": "Memoirs of an Arabian Princess: An Autobiography",
+      "citation": "anonymous translation. D. Appleton, 1888, chapter XVI, pp. 146–147; German original, 1886.",
+      "url": "https://archive.org/details/memoirsofarabian00ruet",
+      "background_url": "https://archive.org/details/memoirsofarabian00ruet",
+      "background_sources": [
+        "https://archive.org/details/memoirsofarabian00ruet",
+        "https://commons.wikimedia.org/wiki/File:Emily_Ruete_(Sayyida_Salme),_Princess_of_Zanzibar.jpg"
+      ],
+      "short_background": "Zanzibar / Oman / Germany",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "nineteenth"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "africa",
+          "asia",
+          "europe"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/emily-ruete.jpg",
+        "alt": "Emily Ruete, also known as Sayyida Salme, photographed in Omani dress.",
+        "credit": "Heinrich Friedrich Plate",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Emily_Ruete_(Sayyida_Salme),_Princess_of_Zanzibar.jpg",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 440,
+        "source_height": 525
       }
     },
     {
@@ -1217,6 +1572,53 @@
       }
     },
     {
+      "id": "sugimoto-flowers",
+      "author": "Etsu Inagaki Sugimoto",
+      "date": "1925",
+      "country": "Japan / United States",
+      "quote": "“Why do Japanese always carry flowers upside-down?”",
+      "quote_verbatim": true,
+      "context": "Sugimoto’s neighbor asks a question whose answer seems built into it. Sugimoto asks why Americans do the same. Their exchange reveals different assumptions about when flowers should be arranged for display and how they should be carried beforehand. Each woman has treated her own practice as the obvious orientation of the flowers. A small question turns the right way up into something they have to explain.",
+      "work": "A Daughter of the Samurai",
+      "citation": "Doubleday, Page, 1925; 1928 printing, chapter XX, pp. 196–197.",
+      "url": "https://archive.org/details/sugimoto-1928-a-daughter-of-the-samurai",
+      "background_url": "https://archive.org/details/sugimoto-1928-a-daughter-of-the-samurai",
+      "background_sources": [
+        "https://archive.org/details/sugimoto-1928-a-daughter-of-the-samurai",
+        "https://commons.wikimedia.org/wiki/File:Etsu_Inagaki_Sugimoto_author_potrait,_A_Daughter_of_The_Samurai.jpg"
+      ],
+      "short_background": "Japan / United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "asia",
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/etsu-inagaki-sugimoto.jpg",
+        "alt": "Etsu Inagaki Sugimoto in the author portrait from A Daughter of the Samurai.",
+        "credit": "Unknown photographer",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Etsu_Inagaki_Sugimoto_author_potrait,_A_Daughter_of_The_Samurai.jpg",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1669
+      }
+    },
+    {
       "id": "suzuki-beginners-mind",
       "author": "Shunryū Suzuki",
       "date": "1970",
@@ -1344,7 +1746,10 @@
         "kind": "artwork",
         "source_width": 2160,
         "source_height": 1440
-      }
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "id": "serres",
@@ -1372,6 +1777,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "thread": [
+          "arlequin"
         ]
       },
       "background_sources": [
@@ -1389,6 +1797,53 @@
         "modified": true,
         "source_width": 1920,
         "source_height": 1440
+      }
+    },
+    {
+      "id": "sorabji-heathen",
+      "author": "Cornelia Sorabji",
+      "date": "1934",
+      "country": "India / United Kingdom",
+      "quote": "Only once did I try to undeceive a proselytizing old lady. She regarded me reproachfully, “But you look so very heathen!”",
+      "quote_verbatim": true,
+      "context": "Sorabji, who grew up in a Christian household in India, recalls English women who addressed her as someone in need of conversion. When she tries to correct one of them, the woman appeals to how she looks. The imagined connection between appearance and religion survives the testimony of the person being classified. Sorabji gives the woman the last line and lets its absurdity stand.",
+      "work": "India Calling: The Memories of Cornelia Sorabji",
+      "citation": "Nisbet, 1934, part I, chapter II, p. 52.",
+      "url": "https://archive.org/details/dli.ministry.03046",
+      "background_url": "https://archive.org/details/dli.ministry.03046",
+      "background_sources": [
+        "https://archive.org/details/dli.ministry.03046",
+        "https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji_at_the_1924_Braemar_Gathering.jpg"
+      ],
+      "short_background": "India / United Kingdom",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "religion"
+        ],
+        "geography": [
+          "asia",
+          "europe"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/cornelia-sorabji.jpg",
+        "alt": "Cornelia Sorabji at the Braemar Highland Gathering in 1924.",
+        "credit": "Agence Rol",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cornelia_Sorabji_at_the_1924_Braemar_Gathering.jpg",
+        "license": "Public domain",
+        "license_url": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 856,
+        "source_height": 1090
       }
     },
     {
@@ -1524,6 +1979,54 @@
       }
     },
     {
+      "id": "sui-sin-far-prejudice",
+      "author": "Sui Sin Far",
+      "date": "1909",
+      "country": "China / United Kingdom / Canada / United States",
+      "quote": "“I know nothing whatever about the Chinese. It was pure prejudice. Forgive me!”",
+      "quote_verbatim": true,
+      "context": "At a boarding-house dinner, Sui Sin Far’s employer judges Chinese people’s humanity by whether their faces look expressive to him. The diners assume that she shares their position. She weighs the cost of speaking, then tells them she is Chinese. His apology follows the collapse of two confident readings—of the people he has been discussing and of the woman at his own table.",
+      "work": "Leaves from the Mental Portfolio of an Eurasian",
+      "citation": "The Independent 66, no. 3138, January 21, 1909, pp. 128–129.",
+      "url": "https://archive.org/details/sim_independent_1909-01-21_66_3138",
+      "background_url": "https://archive.org/details/sim_independent_1909-01-21_66_3138",
+      "background_sources": [
+        "https://archive.org/details/sim_independent_1909-01-21_66_3138",
+        "https://commons.wikimedia.org/wiki/File:Sui_Sin_Far.jpg"
+      ],
+      "short_background": "China / United Kingdom / Canada / United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-twentieth"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "asia",
+          "europe",
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/sui-sin-far.jpg",
+        "alt": "Sui Sin Far, the pen name of Edith Eaton.",
+        "credit": "Image from the private collection of Diana Birchall, granddaughter of Winnifred Eaton.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sui_Sin_Far.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 442,
+        "source_height": 629
+      }
+    },
+    {
       "id": "rumi-elephant-dark",
       "author": "Jalal al-Din Rumi",
       "date": "13th century",
@@ -1557,7 +2060,7 @@
       "country": "Türkiye",
       "background_url": "https://www.loc.gov/exhibits/thousand-years-of-the-persian-book/classical-persian-poetry.html",
       "portrait": {
-        "alt": "A 1663 manuscript illustration of townspeople touching an elephant under a dark, starry sky, above lines of Rumi's Mathnawi.",
+        "alt": "A 1663 manuscript illustration of townspeople touching an elephant under a dark, starry sky, above lines of Rumi’s Mathnawi.",
         "credit": "Townspeople Examine an Elephant in the Dark, 1663. Walters Art Museum, manuscript W.626, fol. 117b",
         "source_url": "https://art.thewalters.org/detail/83750",
         "license": "Public domain",
@@ -1652,6 +2155,55 @@
       }
     },
     {
+      "id": "bender-stochastic-parrots",
+      "author": "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell",
+      "date": "2021",
+      "country": "United States",
+      "quote": "we build a partial model of who they are and what common ground we think they share with us",
+      "quote_verbatim": true,
+      "context": "We interpret an unfamiliar speaker partly by imagining what we share with them. Bender and her coauthors argue that readers carry this practice into encounters with generated text, supplying a speaker and communicative intentions that the language model’s output does not establish. Fluency invites the ordinary work of interpretation. Their concern is what follows when readers treat the meaning they construct as evidence of understanding on the other side.",
+      "work": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? 🦜",
+      "citation": "FAccT ’21, 2021, §6.1, p. 616.",
+      "url": "https://doi.org/10.1145/3442188.3445922",
+      "background_url": "https://doi.org/10.1145/3442188.3445922",
+      "background_sources": [
+        "https://doi.org/10.1145/3442188.3445922",
+        "https://commons.wikimedia.org/wiki/File:Emily_M_Bender_CHM_Mountain_View_March_2025.jpg"
+      ],
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "hci",
+          "science-technology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/emily-m-bender.jpg",
+        "alt": "Emily M. Bender, first-listed author of On the Dangers of Stochastic Parrots, at the Computer History Museum in 2025.",
+        "credit": "King of Hearts",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Emily_M_Bender_CHM_Mountain_View_March_2025.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1200
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
       "id": "lispector-amor",
       "author": "Clarice Lispector",
       "date": "1952",
@@ -1720,6 +2272,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "thread": [
+          "arlequin"
         ]
       },
       "background_sources": [
@@ -1796,7 +2351,7 @@
       "author": "Gabriela Mistral",
       "date": "1938",
       "quote": "Vivirá entre nosotros ochenta años,\npero siempre será como si llega,",
-      "translation": "“She’ll live among us eighty years,\nyet always seem newly arrived.” — translation for this collection",
+      "translation": "“She’ll live among us eighty years,\nyet always seem newly arrived.” — translation with Claude Opus 5.5",
       "context": "The neighbors describe a woman whose speech, prayers, and plants unsettle their familiar world. They imagine her living among them for eighty years without ceasing to seem foreign. Mistral gives their judgment a collective voice. Long acquaintance need not produce belonging when people keep interpreting a neighbor through the category of the stranger.",
       "work": "La extranjera, in Tala",
       "citation": "Lines 11–12. Biblioteca Virtual Miguel de Cervantes digital edition (2000), based on the undated Andrés Bello edition, p. 97. First collection published by Sur, Buenos Aires, 1938.",
@@ -1833,6 +2388,56 @@
         "license_url": "https://commons.wikimedia.org/wiki/Template:PD-Chile",
         "modified": true
       }
+    },
+    {
+      "id": "xia-jia-christopher",
+      "author": "Xia Jia",
+      "date": "2015",
+      "country": "China",
+      "quote": "he can treat a machine conversation partner just like a human one",
+      "quote_verbatim": true,
+      "context": "Xia Jia invents conversations between Turing and a program called Christopher. Her fictional Turing observes that willingness to believe can make a machine into a companion, while suspicion can make people seem mechanical. Christopher’s replies follow simple rules, yet Turing confides in it. The story places the technical account beside the emotional encounter and asks what either can establish about the other.",
+      "work": "Goodnight, Melancholy” / 晚安忧郁",
+      "citation": "translated by Ken Liu. Clarkesworld 126, March 2017, “Alan (4)”; Chinese original, 2015.",
+      "url": "https://writingchinese.leeds.ac.uk/book-club/october-2019-xia-jia-%E5%A4%8F%E7%AC%B3/goodnight-melancholy/",
+      "background_url": "https://writingchinese.leeds.ac.uk/book-club/october-2019-xia-jia-%E5%A4%8F%E7%AC%B3/goodnight-melancholy/",
+      "background_sources": [
+        "https://writingchinese.leeds.ac.uk/book-club/october-2019-xia-jia-%E5%A4%8F%E7%AC%B3/goodnight-melancholy/",
+        "https://commons.wikimedia.org/wiki/File:Xia_Jia_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki_(cropped).jpg"
+      ],
+      "short_background": "China",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature",
+          "science-technology"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "translation": "— Alan Turing as imagined by Xia Jia; translated by Ken Liu",
+      "portrait": {
+        "src": "assets/portraits/xia-jia.jpg",
+        "alt": "Xia Jia at the 2017 Hugo Awards in Helsinki.",
+        "credit": "Henry Söderlund",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Xia_Jia_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki_(cropped).jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1200
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "collection": "passages",
@@ -1971,6 +2576,55 @@
       }
     },
     {
+      "id": "benjamin-trained-eye",
+      "author": "Ruha Benjamin",
+      "date": "2019",
+      "country": "United States",
+      "quote": "Beauty, in short, is in the trained eye of the algorithm.",
+      "quote_verbatim": true,
+      "context": "Benjamin describes a beauty contest in which software judged faces submitted from around the world against criteria learned from labeled images. The winners were overwhelmingly white. The international reach of the contest did not make its standard universal. In Benjamin’s analysis, judgments already built into the training material returned as apparently impersonal scores applied to new faces.",
+      "work": "Race After Technology: Abolitionist Tools for the New Jim Code",
+      "citation": "Polity, 2019, chapter 1, p. 50.",
+      "url": "https://www.wiley.com/en-us/race-after-technology-abolitionist-tools-for-the-new-jim-code-p-9781509526437",
+      "background_url": "https://www.wiley.com/en-us/race-after-technology-abolitionist-tools-for-the-new-jim-code-p-9781509526437",
+      "background_sources": [
+        "https://www.wiley.com/en-us/race-after-technology-abolitionist-tools-for-the-new-jim-code-p-9781509526437",
+        "https://commons.wikimedia.org/wiki/File:Ruha_Benjamin,_Databite_124,_2019_(cropped).jpg"
+      ],
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "society",
+          "science-technology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/ruha-benjamin.jpg",
+        "alt": "Ruha Benjamin speaking at Data & Society’s Databites series in 2019.",
+        "credit": "Data & Society Research Institute",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ruha_Benjamin,_Databite_124,_2019_(cropped).jpg",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 704,
+        "source_height": 916
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
       "id": "longfellow-nearby-romance",
       "author": "Henry Wadsworth Longfellow",
       "date": "1849",
@@ -2063,7 +2717,7 @@
       "author": "Anne Mauduit de Fatouville",
       "date": "1684",
       "quote": "C’est tout comme ici.",
-      "translation": "“It’s just like here!” — translation for this collection",
+      "translation": "“It’s just like here!” — translation with Claude Opus 5.5",
       "context": "In Arlequin, empereur dans la lune, Arlequin describes his supposed lunar empire in terms his Parisian listeners recognize. The doctor and Colombine respond with the same delighted refrain. Recognition helps the trick succeed.",
       "work": "Arlequin, empereur dans la lune",
       "citation": "Scene VIII, 1725 printing, p. 41.",
@@ -2083,6 +2737,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "thread": [
+          "arlequin"
         ]
       },
       "background_sources": [
@@ -2103,6 +2760,56 @@
         "source_width": 1584,
         "source_height": 993
       }
+    },
+    {
+      "id": "crawford-posed-emotions",
+      "author": "Kate Crawford",
+      "date": "2021",
+      "country": "Australia / United States",
+      "quote": "Even when images are gathered in naturalistic settings, they are commonly classified according to a scheme derived from posed images.",
+      "quote_verbatim": true,
+      "context": "In Atlas of AI, Crawford traces how staged facial expressions became templates for classifying emotion. New photographs could be taken outside the laboratory while still being labeled through the earlier scheme. The resulting datasets carried those categories into automated systems. Her criticism concerns the step from matching a face to a familiar expression to claiming knowledge of what a person feels, across circumstances the template leaves out.",
+      "work": "Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence",
+      "citation": "Yale University Press, 2021, chapter 5, p. 170.",
+      "url": "https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/",
+      "background_url": "https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/",
+      "background_sources": [
+        "https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/",
+        "https://commons.wikimedia.org/wiki/File:Kate_Crawford_by_flickr_user_andresmh.jpg"
+      ],
+      "short_background": "Australia / United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "society",
+          "science-technology"
+        ],
+        "geography": [
+          "oceania",
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/kate-crawford.jpg",
+        "alt": "Kate Crawford, photographed by andresmh.",
+        "credit": "andresmh",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kate_Crawford_by_flickr_user_andresmh.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 960
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "id": "yijing-xici-changing-rule",
@@ -2281,6 +2988,55 @@
       }
     },
     {
+      "id": "noble-best-information",
+      "author": "Safiya Umoja Noble",
+      "date": "2018",
+      "country": "United States",
+      "quote": "This best information, as listed by rank in the search results, was certainly not the best information for me or for the children I love. For whom, then, was this the best information, and who decides?",
+      "quote_verbatim": true,
+      "context": "Noble searched for information for her young stepdaughter and nieces and encountered pornography in results for “black girls.” A commercial representation of Black women and girls had been returned where she sought material for particular children. She traces the institutions and incentives that make such rankings possible. The familiar stereotype gains another kind of authority when it appears as the search engine’s answer to a broad category.",
+      "work": "Algorithms of Oppression: How Search Engines Reinforce Racism",
+      "citation": "New York University Press, 2018, chapter 1, p. 18.",
+      "url": "https://nyupress.org/9781479849949/algorithms-of-oppression/",
+      "background_url": "https://nyupress.org/9781479849949/algorithms-of-oppression/",
+      "background_sources": [
+        "https://nyupress.org/9781479849949/algorithms-of-oppression/",
+        "https://commons.wikimedia.org/wiki/File:Re_publica_18_-_Day_1_(26984263637)_(cropped).jpg"
+      ],
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "society",
+          "science-technology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/safiya-umoja-noble.jpg",
+        "alt": "Safiya Umoja Noble speaking about Algorithms of Oppression at re:publica in Berlin, 2018.",
+        "credit": "Jan Michalko / re:publica",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Re_publica_18_-_Day_1_(26984263637)_(cropped).jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1235
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
       "id": "garcia-improvisation",
       "author": "Jerry Garcia",
       "date": "1992",
@@ -2409,11 +3165,61 @@
       }
     },
     {
+      "id": "birhane-relational-ethics",
+      "author": "Abeba Birhane",
+      "date": "2021",
+      "country": "Ethiopia / Ireland",
+      "quote": "The reality of the Western straight white male then masquerades as the invisible background",
+      "quote_verbatim": true,
+      "context": "Birhane asks how a particular social position comes to count as the neutral starting point for everyone. Drawing on Sara Ahmed, she describes the experience of the Western straight white man being treated as universal. People outside that position then appear as deviations to be explained or corrected. Her proposal for algorithmic ethics begins with relationships and situated lives, including those a supposedly neutral standard pushes to the margins.",
+      "work": "Algorithmic Injustice: A Relational Ethics Approach",
+      "citation": "Patterns 2, no. 2, 2021, 100205, p. 3.",
+      "url": "https://doi.org/10.1016/j.patter.2021.100205",
+      "background_url": "https://doi.org/10.1016/j.patter.2021.100205",
+      "background_sources": [
+        "https://doi.org/10.1016/j.patter.2021.100205",
+        "https://commons.wikimedia.org/wiki/File:UN_AI_for_Good_Summit_2025_-_Abeba_Birhane_02.jpg"
+      ],
+      "short_background": "Ethiopia / Ireland",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "philosophy",
+          "science-technology"
+        ],
+        "geography": [
+          "africa",
+          "europe"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/abeba-birhane.jpg",
+        "alt": "Abeba Birhane at the 2025 UN AI for Good Summit in Geneva.",
+        "credit": "Xuthoria",
+        "source_url": "https://commons.wikimedia.org/wiki/File:UN_AI_for_Good_Summit_2025_-_Abeba_Birhane_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1440
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
       "id": "zeami-yesterdays-flower",
       "author": "Zeami Motokiyo",
       "date": "Early 15th century",
       "quote": "昨日面白かりつる心慣らい、今日はめづらしからぬによりて、悪しと見るなり。",
-      "translation": "“What delighted yesterday has become habit, and today, no longer novel, it looks poor.” — translation for this collection",
+      "translation": "“What delighted yesterday has become habit, and today, no longer novel, it looks poor.” — translated by Lindsey DeWitt Prat",
       "context": "Zeami tells actors that the flower, the interesting, and the novel are one and the same in an audience’s mind. A performance that charmed yesterday disappoints today for no fault in the playing. The audience has grown used to it. He treats familiarity as something an actor must plan around across a whole career.",
       "work": "風姿花伝 · 別紙口伝",
       "citation": "Besshi kuden (the separate secret teaching). Japanese from the Hosei University Noh Research Institute text.",
@@ -2503,7 +3309,7 @@
       "author": "Max Richter",
       "date": "2017",
       "quote": "All music is just a collision of sounds until you know its internal conventions and understand the nuances.",
-      "context": "Listening can be learned. Richter connects musical understanding to exposure and contrasts audiences' responses in concert halls and on screen.",
+      "context": "Listening can be learned. Richter connects musical understanding to exposure and contrasts audiences’ responses in concert halls and on screen.",
       "work": "It’s time Britain embraced classical heritage, says Taboo composer",
       "citation": "Interview reported by Vanessa Thorpe, The Observer, January 22, 2017.",
       "url": "https://www.theguardian.com/music/2017/jan/22/britain-must-embrace-classical-music-says-taboo-composer",
@@ -2540,6 +3346,54 @@
         "source_width": 1920,
         "source_height": 2560
       }
+    },
+    {
+      "id": "arai-exam-essay",
+      "author": "Noriko Arai",
+      "date": "2017",
+      "country": "Japan",
+      "quote": "But surprisingly, it wrote a better essay than most of the students.",
+      "quote_verbatim": true,
+      "context": "In her 2017 talk, Arai describes an exam-taking program that assembled an essay from textbook and Wikipedia sentences. She reports that it outperformed most students on the essay task while operating without the understanding readers might associate with a successful answer. The demonstration unsettles that association. A good score establishes performance on the task; the familiar image of a student who understands the material supplies a further inference.",
+      "work": "Can a Robot Pass a University Entrance Exam?",
+      "citation": "TED2017, 08:43–09:16.",
+      "url": "https://www.ted.com/talks/noriko_arai_can_a_robot_pass_a_university_entrance_exam",
+      "background_url": "https://www.ted.com/talks/noriko_arai_can_a_robot_pass_a_university_entrance_exam",
+      "background_sources": [
+        "https://www.ted.com/talks/noriko_arai_can_a_robot_pass_a_university_entrance_exam",
+        "https://str.toyokeizai.net/books/9784492762394/"
+      ],
+      "short_background": "Japan",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "science-technology"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/noriko-arai-ai-textbooks.jpg",
+        "alt": "Cover of AI vs. 教科書が読めない子どもたち by Noriko Arai.",
+        "credit": "Toyo Keizai Inc.",
+        "source_url": "https://str.toyokeizai.net/books/9784492762394/",
+        "license": "Copyrighted book cover; used for identification and commentary",
+        "license_url": "https://str.toyokeizai.net/books/9784492762394/",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 800,
+        "source_height": 1157
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "id": "silko-deceptive-moonlight",
@@ -2679,7 +3533,7 @@
       "author": "Tom Wolfe",
       "date": "1968",
       "quote": "this is nothing special, just the usual, the usual in the head world of San Francisco",
-      "context": "What looks outrageous from the pavement is routine inside the Pranksters' truck. Wolfe’s own smart New York clothes fare differently in San Francisco: his polished shoes mark him as an outsider. The opening keeps shifting the observer, showing how quickly the ordinary becomes strange when its social setting changes.",
+      "context": "What looks outrageous from the pavement is routine inside the Pranksters’ truck. Wolfe’s own smart New York clothes fare differently in San Francisco: his polished shoes mark him as an outsider. The opening keeps shifting the observer, showing how quickly the ordinary becomes strange when its social setting changes.",
       "work": "The Electric Kool-Aid Acid Test",
       "citation": "Chapter I, “Black Shiny FBI Shoes.” First published 1968; 2008 ebook edition.",
       "url": "https://us.macmillan.com/books/9781429961141/theelectrickoolaidacidtest/",
@@ -2717,6 +3571,56 @@
         "source_width": 1198,
         "source_height": 1414
       }
+    },
+    {
+      "id": "newitz-robot-crow",
+      "author": "Annalee Newitz",
+      "date": "2018",
+      "country": "United States",
+      "quote": "Humans are not a group. They can’t speak. They reject food.",
+      "quote_verbatim": true,
+      "context": "In Newitz’s story, the crow 3cry dismisses humans because they cannot speak crow and throw away things crows eat. Her own species’ practices become her criteria for recognizing language and social life in another species. Robot answers that humans use different sounds and eat different food. The joke turns an ordinary human judgment of animals around; the story later brings crow, human, and robot into cooperation without requiring them to understand one another completely.",
+      "work": "When Robot and Crow Saved East St. Louis",
+      "citation": "Slate, December 2018; reprinted in Issues in Science and Technology, Future Tense Fiction, March 14, 2025.",
+      "url": "https://issues.org/futuretensefiction/fiction-archives-when-robot-and-crow-saved-east-st-louis-annalee-newitz/",
+      "background_url": "https://issues.org/futuretensefiction/fiction-archives-when-robot-and-crow-saved-east-st-louis-annalee-newitz/",
+      "background_sources": [
+        "https://issues.org/futuretensefiction/fiction-archives-when-robot-and-crow-saved-east-st-louis-annalee-newitz/",
+        "https://www.altaonline.com/books/fiction/a69503254/annalee-newitz-automatic-noodle-robot-identity/",
+        "https://commons.wikimedia.org/wiki/File:Annalee_Newitz_by_Gage_Skidmore.jpg"
+      ],
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature",
+          "science-technology"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "nonbinary"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/annalee-newitz.jpg",
+        "alt": "Annalee Newitz speaking at the 2023 WonderCon in Anaheim, California.",
+        "credit": "Gage Skidmore",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Annalee_Newitz_by_Gage_Skidmore.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1319
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "id": "dangarembga-happy-surface",
@@ -2766,12 +3670,12 @@
       "author": "Violeta Parra",
       "date": "1962",
       "quote": "sin ser sabio competente",
-      "translation": "“without being a learned expert” — translation for this collection",
+      "translation": "“without being a learned expert” — translation with Claude Opus 5.5",
       "context": "In Volver a los diecisiete, Parra’s speaker has lived long enough to know better, yet love makes her a beginner again. She tries to read its signs without an expert’s command. The song returns her to the vulnerability and possibility of youth. Experience does not settle what something means; an encounter can change how a familiar life feels.",
       "work": "Volver a los diecisiete",
       "citation": "Composed 1962; released on Las últimas composiciones (1966). Text in Poesía, p. 48, reproduced by the Universidad de Valparaíso in its second Guía de ejercicios de medicina narrativa, p. 37.",
       "url": "https://medicina.uv.cl/images/segundaguiamedicinanarrativa.pdf#page=37",
-      "note": "Spanish original. Translation for this collection. Parra wrote both words and music; this reading concerns the song’s speaker, without treating it as a literal account of the songwriter’s life.",
+      "note": "Spanish original. Parra wrote both words and music; this reading concerns the song’s speaker, without treating it as a literal account of the songwriter’s life.",
       "short_background": "Chile",
       "collection": "passages",
       "tags": {
@@ -2796,7 +3700,7 @@
       "country": "Chile",
       "background_url": "https://www.cclm.cl/exposicion/violeta-canto-al-alma/",
       "portrait": {
-        "credit": "Revista Argentina \"Panorama\"",
+        "credit": "Revista Argentina “Panorama”",
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "src": "assets/portraits/violeta-parra.png",
@@ -2848,6 +3752,52 @@
         "alt": "Jeff Kinney in a cutout from the credited photograph.",
         "source_width": 1440,
         "source_height": 1844
+      }
+    },
+    {
+      "id": "gailey-fairy-picture",
+      "author": "Sarah Gailey",
+      "date": "2018",
+      "country": "United States",
+      "quote": "“You look like that,” he whispered. The page he’d set me upon featured a watercolor of a child with butterfly wings and fat, smiling cheeks.",
+      "quote_verbatim": true,
+      "context": "Gailey’s predatory fairy appears in many animal forms, but Peter insists that it must really resemble the winged child in his book. The picture carries more authority for him than the creature’s account of itself. He later mutilates and confines the fairy, treating its changing forms as pretense and its enforced human form as something it wanted. His familiar image of what a fairy is becomes a claim to decide what this one should be.",
+      "work": "Bread and Milk and Salt",
+      "citation": "in Robots vs. Fairies, edited by Dominik Parisien and Navah Wolfe. Saga Press, 2018; reprinted on Tor.com, November 7, 2018.",
+      "url": "https://reactormag.com/reprints-bread-and-milk-and-salt-sarah-gailey/",
+      "background_url": "https://reactormag.com/reprints-bread-and-milk-and-salt-sarah-gailey/",
+      "background_sources": [
+        "https://reactormag.com/reprints-bread-and-milk-and-salt-sarah-gailey/",
+        "https://lgbtqreads.com/2020/03/05/better-know-an-author-sarah-gailey/",
+        "https://commons.wikimedia.org/wiki/File:Portrait_photoshoot_at_Worldcon_75,_Helsinki,_before_the_Hugo_Awards_%E2%80%93_Sarah_Gailey.jpg"
+      ],
+      "short_background": "United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "nonbinary"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/sarah-gailey.jpg",
+        "alt": "Sarah Gailey at a portrait session before the 2017 Hugo Awards.",
+        "credit": "Henry Söderlund",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_photoshoot_at_Worldcon_75,_Helsinki,_before_the_Hugo_Awards_%E2%80%93_Sarah_Gailey.jpg",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 960,
+        "source_height": 1200
       }
     },
     {
@@ -2943,7 +3893,7 @@
       "author": "Novalis",
       "date": "1798",
       "quote": "Indem ich dem Gemeinen einen hohen Sinn, dem Gewöhnlichen ein geheimnisvolles Ansehn, dem Bekannten die Würde des Unbekannten, dem Endlichen einen unendlichen Schein gebe, so romantisiere ich es.",
-      "translation": "“By giving the commonplace a high meaning, the ordinary a mysterious appearance, the familiar the dignity of the unknown, the finite an infinite semblance, I romanticize it.” — translation for this collection",
+      "translation": "“By giving the commonplace a high meaning, the ordinary a mysterious appearance, the familiar the dignity of the unknown, the finite an infinite semblance, I romanticize it.” — translated by Lindsey DeWitt Prat",
       "context": "In this 1798 fragment, collected in Aphorismen, the German poet and philosopher describes romanticizing as giving the ordinary a mysterious significance. He pairs this with a reverse movement, giving the higher, unknown, or infinite a familiar expression. Familiarity works in both directions here. Everyday things can acquire the dignity of the unknown, while familiar language can bring what seems beyond us into reach.",
       "work": "Aphorismen",
       "citation": "Aphorismen, “V. Aphorismen und Fragmente,” no. 20. Insel Verlag, 1992.",
@@ -2979,6 +3929,52 @@
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "modified": true
+      }
+    },
+    {
+      "id": "hildegard-nurse-vision",
+      "author": "Hildegard of Bingen",
+      "date": "late twelfth-century account",
+      "country": "Rhineland",
+      "quote": "a quadam nutrice mea quaesivi, si aliqua, exceptis exterioribus, videret",
+      "quote_verbatim": true,
+      "context": "In the autobiographical passages preserved in her Life, Hildegard recalls speaking freely as a child about what she saw. She then asks a nurse whether she sees anything beyond outward things. The nurse sees nothing of the kind, and Hildegard becomes afraid to tell others. Read in sequence, the episode records a discovery that an experience familiar to her is not necessarily shared by the person beside her.",
+      "work": "Vita sanctae Hildegardis",
+      "citation": "book II, chapter 1, §16, in Patrologia Latina 197 (1855), columns 103–104.",
+      "url": "https://archive.org/details/patrologiaecursu0197mign",
+      "background_url": "https://archive.org/details/patrologiaecursu0197mign",
+      "background_sources": [
+        "https://archive.org/details/patrologiaecursu0197mign",
+        "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg"
+      ],
+      "short_background": "Rhineland",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "middle-period"
+        ],
+        "domain": [
+          "religion"
+        ],
+        "geography": [
+          "europe"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "translation": "I asked a nurse of mine whether she saw anything besides outward things. — translated by GPT-6 (gpt-6-astra)",
+      "portrait": {
+        "src": "assets/portraits/hildegard-bingen.jpg",
+        "alt": "Hildegard receiving a vision and dictating to her scribe in a medieval Scivias illumination.",
+        "credit": "Unknown illuminator; Rupertsberg Scivias manuscript, c. 1175",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 960,
+        "source_height": 1404
       }
     },
     {
@@ -3145,14 +4141,61 @@
       "country": "Greece",
       "background_url": "https://web.archive.org/web/2023/http://mythfolklore.net/aesopica/perry/10.htm",
       "portrait": {
-        "alt": "Harrison Weir's engraving of a fox standing calmly beside a lion, from The Fox and the Lion, circa 1867.",
-        "credit": "Harrison Weir, The Fox and the Lion, in Three Hundred Æsop's Fables, c. 1867, p. 135",
+        "alt": "Harrison Weir’s engraving of a fox standing calmly beside a lion, from The Fox and the Lion, circa 1867.",
+        "credit": "Harrison Weir, The Fox and the Lion, in Three Hundred Æsop’s Fables, c. 1867, p. 135",
         "source_url": "https://commons.wikimedia.org/wiki/File:Page_135_illustration_to_Three_hundred_Aesop%27s_fables_(Townshend).png",
         "license": "Public domain",
         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
         "src": "assets/entry-art/aesop-fox-lion.png",
         "modified": false,
         "kind": "artwork"
+      }
+    },
+    {
+      "id": "wheatley-scornful-eye",
+      "author": "Phillis Wheatley",
+      "date": "1773",
+      "country": "West Africa / colonial Massachusetts",
+      "quote": "Some view our sable race with scornful eye,\n“Their colour is a diabolic die.”",
+      "quote_verbatim": true,
+      "context": "Wheatley gives voice to readers who turn skin color into a judgment about the soul, then addresses them as Christians. Her answer uses a religious vocabulary they recognize to challenge the exclusion they practice. The poem’s turn depends on that shared language. She makes the people who claim it answer for the connection they have drawn between a visible body and a moral condition.",
+      "work": "On Being Brought from Africa to America",
+      "citation": "Poems on Various Subjects, Religious and Moral. A. Bell, 1773, p. 18.",
+      "url": "https://www.poetryfoundation.org/poems/45465/on-being-brought-from-africa-to-america",
+      "background_url": "https://www.poetryfoundation.org/poems/45465/on-being-brought-from-africa-to-america",
+      "background_sources": [
+        "https://www.poetryfoundation.org/poems/45465/on-being-brought-from-africa-to-america",
+        "https://commons.wikimedia.org/wiki/File:Phillis_Wheatley_frontispiece.jpg"
+      ],
+      "short_background": "West Africa / colonial Massachusetts",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-modern"
+        ],
+        "domain": [
+          "poetry",
+          "religion"
+        ],
+        "geography": [
+          "africa",
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/phillis-wheatley.jpg",
+        "alt": "Frontispiece portrait of Phillis Wheatley from her 1773 collection of poems.",
+        "credit": "Attributed to Scipio Moorhead, 1773",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phillis_Wheatley_frontispiece.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 806,
+        "source_height": 1024
       }
     },
     {
@@ -3250,7 +4293,7 @@
       "author": "Kongzi jiayu (compiled text)",
       "date": "Han dynasty or earlier",
       "quote": "與善人居，如入芝蘭之室，久而不聞其香；即與之化矣。",
-      "translation": "“Live with good people and it is like entering a room of orchids. After a while you no longer smell the fragrance, for you have been changed along with it.” — translation for this collection",
+      "translation": "“Live with good people and it is like entering a room of orchids. After a while you no longer smell the fragrance, for you have been changed along with it.” — translated by Lindsey DeWitt Prat",
       "context": "Confucius predicts that one disciple will improve and another decline because of the company each keeps. The saying comes in a pair. Its second half sends the reader into a salt-fish shop, where the stench also fades. A person stops noticing a surrounding at the moment it has finished changing them.",
       "work": "孔子家語 · School Sayings of Confucius",
       "citation": "Juan 4, “Liu ben” 六本 (chapter 15). Chinese text, Wikisource.",
@@ -3285,6 +4328,53 @@
         "src": "assets/entry-art/jiayu-orchid-room.jpg",
         "modified": false,
         "kind": "artwork"
+      }
+    },
+    {
+      "id": "subha-painted-figure",
+      "author": "Subhā of Jīvaka’s Mango Grove — traditional attribution",
+      "date": "date uncertain",
+      "country": "Ancient India",
+      "quote": "and your vision was deceived by that—\nthe perception ‘human’ is pointless.",
+      "quote_verbatim": true,
+      "context": "A man stops the nun Subhā and praises her eyes. She answers with comparisons to puppets and a figure painted on a wall, challenging the desire he attaches to a recognizable human form. The painted figure belongs to her religious argument about the body’s parts and the attachments formed around them. She asks him to examine what he has supplied to the form he finds so compelling.",
+      "work": "Therīgāthā 14.1",
+      "citation": "translated by Bhikkhu Sujato. Verse 28 of the poem, PTS verse 393.",
+      "url": "https://suttacentral.net/thig14.1/en/sujato",
+      "background_url": "https://suttacentral.net/thig14.1/en/sujato",
+      "background_sources": [
+        "https://suttacentral.net/thig14.1/en/sujato",
+        "https://static.sirimangalo.org/pdf/therigatha.pdf"
+      ],
+      "short_background": "Ancient India",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "ancient"
+        ],
+        "domain": [
+          "poetry",
+          "religion"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "translation": "— translated by Bhikkhu Sujato",
+      "portrait": {
+        "src": "assets/portraits/theri-page-005.png",
+        "alt": "Title page of the Therī-Gāthā edition edited by Richard Pischel.",
+        "credit": "Richard Pischel (editor); Google Books scan",
+        "source_url": "https://static.sirimangalo.org/pdf/therigatha.pdf",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": false,
+        "kind": "book-page",
+        "source_width": 652,
+        "source_height": 1000
       }
     },
     {
@@ -3378,7 +4468,7 @@
       "id": "wainaina-reader-familiarity",
       "author": "Binyavanga Wainaina",
       "date": "2011",
-      "quote": "I like the idea of readers feeling a familiarity, whether it's with Africa or childhood....",
+      "quote": "I like the idea of readers feeling a familiarity, whether it’s with Africa or childhood....",
       "context": "Wainaina welcomes a reader’s sense of recognition while resisting expectations that his writing represent an entire continent. The interview connects these pressures to publishing and funding.",
       "work": "Talking About Writing About Africa",
       "citation": "Interview report by Sasha Watson, Publishers Weekly, July 22, 2011; July 25 print issue.",
@@ -3419,6 +4509,52 @@
       }
     },
     {
+      "id": "chughtai-quilt",
+      "author": "Ismat Chughtai",
+      "date": "1942",
+      "country": "India",
+      "quote": "The sound of someone smacking his lips as if savoring a delicious sauce. Now I understood.",
+      "quote_verbatim": true,
+      "context": "In “The Quilt,” a child hears sounds and watches movements beneath Begum Jan’s quilt. She explains them through food and animals, reaching for experiences she can name. Her confident declaration that she understands opens a gap between her explanation and the reader’s inference about the women beneath the quilt. Chughtai draws comedy and unease from the child’s account of an adult world she cannot yet interpret.",
+      "work": "Lihaaf” / “The Quilt",
+      "citation": "translated by Surjit Singh Dulai and Carlo Coppola. Mahfil 8, nos. 2–3, 1972, p. 202; Urdu original, 1942.",
+      "url": "https://www.franpritchett.com/00urdu/ismat/txt_quilt_dulai_coppola.html",
+      "background_url": "https://www.franpritchett.com/00urdu/ismat/txt_quilt_dulai_coppola.html",
+      "background_sources": [
+        "https://www.franpritchett.com/00urdu/ismat/txt_quilt_dulai_coppola.html",
+        "https://commons.wikimedia.org/wiki/File:Ismat_Chughtai.jpg"
+      ],
+      "short_background": "India",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "early-twentieth"
+        ],
+        "domain": [
+          "literature"
+        ],
+        "geography": [
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "translation": "— translated by Surjit Singh Dulai and Carlo Coppola",
+      "portrait": {
+        "src": "assets/portraits/ismat-chughtai.jpg",
+        "alt": "Ismat Chughtai in a portrait from the 1940s.",
+        "credit": "Unknown photographer, c. 1940s",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ismat_Chughtai.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 791,
+        "source_height": 954
+      }
+    },
+    {
       "collection": "passages",
       "note": "Hozumi Ikan recorded the conversation in his commentary on jōruri.",
       "background_sources": [
@@ -3430,7 +4566,7 @@
       "country": "Japan",
       "short_background": "Japan",
       "quote": "藝といふものハ実と虚との皮膜の間にあるもの也",
-      "translation": "“Art lies in the skin-thin space between the real and the make-believe.” — translation for this collection",
+      "translation": "“Art lies in the skin-thin space between the real and the make-believe.” — translated by Lindsey DeWitt Prat",
       "context": "Asked whether actors should copy real life exactly, the playwright points to stage makeup. A real chief retainer does not paint his face, yet no one would enjoy an actor who walked on unshaven and balding to match him. Pleasure, Chikamatsu says, lies between the real and the made-up.",
       "work": "難波土産 (Naniwa miyage), opening section",
       "citation": "Hozumi Ikan, Naniwa miyage (Osaka, 1738); University of Tokyo, Katei Bunko copy.",
@@ -3509,13 +4645,13 @@
       "id": "app",
       "author": "Urs App",
       "date": "2012",
-      "quote": "the Jesuits appear as representatives of Buddhism who inherit a Buddhist temple in order to promote the Buddhist religion.",
-      "context": "App calls this two-way misrecognition the Arlecchino mechanism. A 1551 Japanese deed authorized the Jesuits to occupy a Buddhist temple and teach Buddhist law; their Portuguese version recast its Buddhist vocabulary in terms suited to their Christian mission.",
+      "quote": "It is entirely fitting that the story of the Western discovery of Buddhism and the invention of a single ‘Oriental philosophy’ should begin with a fiasco involving the Arlecchino mechanism. Arlecchino is a main character of the Italian commedia dell’arte who thinks that the whole world is exactly like his family and acts accordingly. The comic as well as tragic potential of such projection of the familiar on the realm of the unknown…",
+      "context": "App’s first case is Anjirō, a Japanese fugitive who met Francis Xavier in Malacca in 1547 and then lived among Jesuit novices in Goa. In App’s account, each side described the other in its own familiar terms, and the misunderstanding shaped early European writing on Buddhism.",
       "work": "The Cult of Emptiness",
-      "citation": "First published 2012. Chapter 1, “Translation Hazards,” p. 16.",
+      "citation": "First published 2012. Chapter 1, “Translation Hazards,” opening paragraph.",
       "url": "https://universitymedia.org/the-cult-of-emptiness/",
       "linkLabel": "About the book",
-      "note": "App applies the mechanism to the Yamaguchi temple deed and its Portuguese rendering. The excerpt reports his historical interpretation.",
+      "note": "The excerpt is the chapter’s opening paragraph, stopping before App’s modern example. App later applies the mechanism to a 1551 Yamaguchi temple deed and its Portuguese rendering.",
       "short_background": "Rorschach, Switzerland",
       "collection": "passages",
       "tags": {
@@ -3530,6 +4666,9 @@
         ],
         "gender": [
           "men"
+        ],
+        "thread": [
+          "arlequin"
         ]
       },
       "background_sources": [
@@ -3593,6 +4732,56 @@
         "kind": "diagram",
         "source_width": 960,
         "source_height": 750
+      },
+      "also_in": [
+        "research"
+      ]
+    },
+    {
+      "id": "de-sousa-billie-holiday",
+      "author": "Noémia de Sousa",
+      "date": "c. 1949–1951",
+      "country": "Mozambique",
+      "quote": "your voice, my American sister,\ncame from the air, from nothing, born from the darkness itself . . .\nStrange, profound, sultry,",
+      "quote_verbatim": true,
+      "context": "Alone at night, the speaker hears Billie Holiday on the radio and addresses the singer as her sister. She brings her own solitude to this distant voice and finds a relation through it. By the poem’s end, her loneliness has lifted. The imagined kinship offers company without requiring the two women’s lives to be the same or turning the song into evidence of what Holiday herself feels.",
+      "work": "A Billie Holiday, cantora” / “To Billie Holiday, Singer",
+      "citation": "translated by Frederick G. Williams, Poets of Mozambique: A Bilingual Selection. BYU Studies, 2006.",
+      "url": "https://kennedy.byu.edu/alumni/bridges/features/african-lusophone-poet-in-translation",
+      "background_url": "https://kennedy.byu.edu/alumni/bridges/features/african-lusophone-poet-in-translation",
+      "background_sources": [
+        "https://kennedy.byu.edu/alumni/bridges/features/african-lusophone-poet-in-translation",
+        "https://www.kapulana.com.br/produto/sangue-negro/"
+      ],
+      "short_background": "Mozambique",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "poetry",
+          "music"
+        ],
+        "geography": [
+          "africa"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "translation": "— translated by Frederick G. Williams",
+      "portrait": {
+        "src": "assets/portraits/noemia-sousa-sangue-negro.jpg",
+        "alt": "Cover of Sangue Negro by Noémia de Sousa, Kapulana edition.",
+        "credit": "Amanda de Azevedo (cover art); Kapulana, 2016",
+        "source_url": "https://www.kapulana.com.br/produto/sangue-negro/",
+        "license": "Copyrighted book cover; used for identification and commentary",
+        "license_url": "https://www.kapulana.com.br/produto/sangue-negro/",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 719,
+        "source_height": 1024
       }
     },
     {
@@ -3728,6 +4917,51 @@
       }
     },
     {
+      "id": "teaiwa-bikini",
+      "author": "Teresia K. Teaiwa",
+      "date": "1994",
+      "country": "Fiji / New Zealand",
+      "quote": "What does the word bikini evoke for you? A woman in a two-piece bathing suit, or a site for nuclear-weapons testing?",
+      "quote_verbatim": true,
+      "context": "Teaiwa asks the reader to notice which image arrives first. The swimsuit borrows its name from Bikini Atoll, where nuclear testing displaced islanders and transformed their home. Through a feminist and anticolonial reading of the garment’s history, she argues that its sexualized visibility helps obscure the people and violence behind the name. The familiar image can occupy the word before that history enters the encounter.",
+      "work": "bikinis and other s/pacific n/oceans",
+      "citation": "The Contemporary Pacific 6, no. 1, 1994, pp. 87–109, at p. 87.",
+      "url": "https://hdl.handle.net/10125/12958",
+      "background_url": "https://hdl.handle.net/10125/12958",
+      "background_sources": [
+        "https://hdl.handle.net/10125/12958",
+        "https://uhpress.hawaii.edu/title/sweat-and-salt-water-selected-works/"
+      ],
+      "short_background": "Fiji / New Zealand",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "society"
+        ],
+        "geography": [
+          "oceania"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/teresia-teaiwa-sweat-salt-water.jpg",
+        "alt": "Cover of Sweat and Salt Water: Selected Works by Teresia K. Teaiwa.",
+        "credit": "University of Hawaiʻi Press; image supplied by UBC Press",
+        "source_url": "https://uhpress.hawaii.edu/title/sweat-and-salt-water-selected-works/",
+        "license": "Copyrighted book cover; used for identification and commentary",
+        "license_url": "https://uhpress.hawaii.edu/title/sweat-and-salt-water-selected-works/",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 526,
+        "source_height": 800
+      }
+    },
+    {
       "id": "watts-fixed-intelligible",
       "author": "Alan Watts",
       "date": "1951",
@@ -3859,6 +5093,52 @@
         "modified": true,
         "source_width": 1245,
         "source_height": 1700
+      }
+    },
+    {
+      "id": "winnemucca-white-brothers",
+      "author": "Sarah Winnemucca Hopkins",
+      "date": "1883",
+      "country": "Northern Paiute / United States",
+      "quote": "Now, the white people we saw a few days ago must certainly be our white brothers, and I want to welcome them.",
+      "quote_verbatim": true,
+      "context": "Winnemucca recalls her grandfather explaining newcomers through a story of separated siblings who would meet again. The story gives him a way to recognize strangers as kin and a reason to welcome them. She writes with knowledge of the violence that followed, but preserves the generosity of his expectation. Familiarity here makes hospitality possible, even when the people being welcomed do not share its terms.",
+      "work": "Life Among the Piutes: Their Wrongs and Claims",
+      "citation": "edited by Mary Peabody Mann. Cupples, Upham, 1883, chapter I, pp. 5–7.",
+      "url": "https://archive.org/details/lifeamongpiutes00manngoog",
+      "background_url": "https://archive.org/details/lifeamongpiutes00manngoog",
+      "background_sources": [
+        "https://archive.org/details/lifeamongpiutes00manngoog",
+        "https://commons.wikimedia.org/wiki/File:Sarah_Winnemucca_Hopkins.jpg"
+      ],
+      "short_background": "Northern Paiute / United States",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "nineteenth"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "north-america"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/sarah-winnemucca.jpg",
+        "alt": "Sarah Winnemucca Hopkins in a studio portrait, c. 1883.",
+        "credit": "Elmer Chickering, c. 1883",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sarah_Winnemucca_Hopkins.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": false,
+        "kind": "portrait",
+        "source_width": 683,
+        "source_height": 1288
       }
     },
     {
@@ -4000,7 +5280,7 @@
       "author": "Raden Adjeng Kartini",
       "date": "1900",
       "quote": "Ze zijn er al zoo aan gewend, dat zij er niets meer in vinden, maar dat neemt niet weg, dat die vrouwen er ontzettend onder lijden.",
-      "translation": "“They are already so used to it that they see nothing in it any more, but that does not change the fact that those women suffer terribly under it.” — translation for this collection",
+      "translation": "“They are already so used to it that they see nothing in it any more, but that does not change the fact that those women suffer terribly under it.” — translation with Claude Opus 5.5",
       "context": "Kartini, writing from Java to a Dutch friend, describes polygamy in the households of the Javanese nobility. People around her have stopped seeing anything in it. She insists that the women’s suffering has not stopped with the noticing.",
       "work": "Door duisternis tot licht",
       "citation": "Letter to Stella Zeehandelaar, August 23, 1900. Dutch edition, 1912.",
@@ -4039,6 +5319,51 @@
         "modified": true,
         "source_width": 534,
         "source_height": 700
+      }
+    },
+    {
+      "id": "senior-colonial-school",
+      "author": "Olive Senior",
+      "date": "1985",
+      "country": "Jamaica",
+      "quote": "Borrowed images\nwilled our skins pale\nmuffled our laughter\nlowered our voices",
+      "quote_verbatim": true,
+      "context": "Senior’s schoolgirls learn to see themselves through images and standards imported into their classroom. The lessons reach beyond distant landscapes and English history into their bodies, voices, and laughter. The poem follows the damage of becoming legible to that gaze, then asks when its authority began to break. What once appeared to be the measure of the girls becomes a particular way of looking at them.",
+      "work": "Colonial Girls’ School",
+      "citation": "Talking of Trees. Calabash, 1985.",
+      "url": "https://poetryarchive.org/poem/colonial-girls-school/",
+      "background_url": "https://poetryarchive.org/poem/colonial-girls-school/",
+      "background_sources": [
+        "https://poetryarchive.org/poem/colonial-girls-school/",
+        "https://www.carcanet.co.uk/9781800172166/hurricane-watch/"
+      ],
+      "short_background": "Jamaica",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "poetry"
+        ],
+        "geography": [
+          "latin-america-caribbean"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/olive-senior-hurricane-watch.jpg",
+        "alt": "Cover of Hurricane Watch: New and Collected Poems by Olive Senior.",
+        "credit": "Carcanet Press",
+        "source_url": "https://www.carcanet.co.uk/9781800172166/hurricane-watch/",
+        "license": "Copyrighted book cover; used for identification and commentary",
+        "license_url": "https://www.carcanet.co.uk/9781800172166/hurricane-watch/",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 800,
+        "source_height": 1280
       }
     },
     {
@@ -4095,8 +5420,8 @@
       "work": "Meditación en el umbral",
       "citation": "“Meditación en el umbral” (1972), collected in Meditación en el umbral: antología poética (Fondo de Cultura Económica, 1985).",
       "url": "https://ideasfem.wordpress.com/textos/l/l04/",
-      "note": "Spanish poem in Ideas feministas de Nuestra América’s transcription. Translation for this collection.",
-      "translation": "“Another way to be human and free.” — translation for this collection",
+      "note": "Spanish poem in Ideas feministas de Nuestra América’s transcription.",
+      "translation": "“Another way to be human and free.” — translation with Claude Opus 5.5",
       "short_background": "Mexico",
       "collection": "passages",
       "tags": {
@@ -4177,6 +5502,52 @@
       }
     },
     {
+      "id": "bennett-colonization-reverse",
+      "author": "Louise Bennett",
+      "date": "1966",
+      "country": "Jamaica",
+      "quote": "Wat a joyful news, Miss Mattie,\nI feel like me heart gwine burs’\nJamaica people colonizin\nEnglan in reverse.",
+      "quote_verbatim": true,
+      "context": "Bennett deliberately applies the language of empire to Jamaicans moving to England. The reversal gives migration a different historical frame, with the former imperial center cast as the destination of colonization. Her speaker’s delight invites the listener to enjoy the comparison and reconsider who gets to travel, settle, and name the movement. Its force comes from the analogy’s provocation, not from making migration identical to colonial conquest.",
+      "work": "Colonization in Reverse",
+      "citation": "Jamaica Labrish. Sangsters, 1966.",
+      "url": "https://poemsontheunderground.org/colonization-in-reverse",
+      "background_url": "https://poemsontheunderground.org/colonization-in-reverse",
+      "background_sources": [
+        "https://poemsontheunderground.org/colonization-in-reverse",
+        "https://bookshop.mona.uwi.edu/bookshop/product_info.php?cPath=71_86&products_id=4962",
+        "https://sweetjamaicashopping.com/products/copy-of-aunty-roachy-seh"
+      ],
+      "short_background": "Jamaica",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "late-twentieth"
+        ],
+        "domain": [
+          "poetry"
+        ],
+        "geography": [
+          "latin-america-caribbean"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/louise-bennett-jamaica-labrish.webp",
+        "alt": "Cover of Jamaica Labrish by Louise Bennett.",
+        "credit": "Sangster’s Book Stores; cover image via Sweet Jamaica Shopping",
+        "source_url": "https://sweetjamaicashopping.com/products/copy-of-aunty-roachy-seh",
+        "license": "Copyrighted book cover; used for identification and commentary",
+        "license_url": "https://sweetjamaicashopping.com/products/copy-of-aunty-roachy-seh",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 720,
+        "source_height": 720
+      }
+    },
+    {
       "id": "ishiguro-klara-inside-those",
       "author": "Kazuo Ishiguro",
       "date": "2021",
@@ -4218,7 +5589,10 @@
         "kind": "artwork",
         "source_width": 1219,
         "source_height": 1500
-      }
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "id": "saadawi-tropical-forest",
@@ -4309,6 +5683,56 @@
         "source_width": 960,
         "source_height": 1290
       }
+    },
+    {
+      "id": "robertson-asimo-family",
+      "author": "Jennifer Robertson",
+      "date": "2018",
+      "country": "United States / Japan",
+      "quote": "mainstream Americans would also embrace the humanoid just as they would the golden retriever in the photograph—as part of the family.",
+      "quote_verbatim": true,
+      "context": "Robertson describes a Honda advertisement that placed ASIMO beside the people and dog in a family portrait. She reads the advertisement as an expectation that viewers would welcome the robot through the familiar household scene. In her account, some readers instead saw a threat to human jobs. The robot’s placement did not secure the relation the advertisers offered; viewers supplied a different story about its arrival.",
+      "work": "Robo Sapiens Japanicus: Robots, Gender, Family, and the Japanese Nation",
+      "citation": "University of California Press, 2018, chapter 5, p. 135.",
+      "url": "https://www.ucpress.edu/books/robo-sapiens-japanicus/hardcover",
+      "background_url": "https://www.ucpress.edu/books/robo-sapiens-japanicus/hardcover",
+      "background_sources": [
+        "https://www.ucpress.edu/books/robo-sapiens-japanicus/hardcover",
+        "https://www.ucpress.edu/books/robo-sapiens-japanicus/paper"
+      ],
+      "short_background": "United States / Japan",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "society",
+          "science-technology"
+        ],
+        "geography": [
+          "north-america",
+          "asia"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "portrait": {
+        "src": "assets/portraits/jennifer-robertson-robo-sapiens.jpg",
+        "alt": "Cover of Robo sapiens japanicus by Jennifer Robertson.",
+        "credit": "University of California Press",
+        "source_url": "https://www.ucpress.edu/books/robo-sapiens-japanicus/paper",
+        "license": "Copyrighted book cover; used for identification and commentary",
+        "license_url": "https://www.ucpress.edu/books/robo-sapiens-japanicus/paper",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 667,
+        "source_height": 1000
+      },
+      "also_in": [
+        "research"
+      ]
     },
     {
       "id": "kringelbach",
@@ -5497,6 +6921,62 @@
         "modified": true,
         "source_width": 1600,
         "source_height": 2000
+      }
+    },
+    {
+      "id": "samoyault-assimilation",
+      "author": "Tiphaine Samoyault",
+      "date": "2020 / English translation 2026",
+      "country": "France",
+      "quote": "The goal of assimilation is to erase the foreignness of the foreigner\n\nencounter, if possible, a perfect image of their homeland.",
+      "quote_verbatim": true,
+      "context": "In her discussion of colonial Algeria, Samoyault connects the colonists’ familiar homeland to changes imposed on places, languages, and names. The image supplies a program for making another place resemble home. Translation becomes one means of enforcing that resemblance. The passage follows projection into political action, where people with power can alter what does not fit their expectations.",
+      "work": "Translation and Violence",
+      "citation": "translated by Alexander Hertich. Princeton University Press, 2026, chapter 2, p. 25.",
+      "url": "https://press.princeton.edu/books/ebook/9780691294216/translation-and-violence",
+      "background_url": "https://press.princeton.edu/books/ebook/9780691294216/translation-and-violence",
+      "background_sources": [
+        "https://press.princeton.edu/books/ebook/9780691294216/translation-and-violence",
+        "https://press.princeton.edu/books/hardcover/9780691270227/translation-and-violence"
+      ],
+      "short_background": "France",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "europe"
+        ],
+        "gender": [
+          "women"
+        ]
+      },
+      "quote_parts": [
+        {
+          "label": "Samoyault’s framing",
+          "text": "The goal of assimilation is to erase the foreignness of the foreigner"
+        },
+        {
+          "label": "Tocqueville’s wish for the colonists, quoted by Samoyault",
+          "text": "encounter, if possible, a perfect image of their homeland."
+        }
+      ],
+      "portrait": {
+        "src": "assets/portraits/tiphaine-samoyault-translation-violence.jpg",
+        "alt": "Cover of Translation and Violence by Tiphaine Samoyault.",
+        "credit": "Princeton University Press",
+        "source_url": "https://press.princeton.edu/books/hardcover/9780691270227/translation-and-violence",
+        "license": "Copyrighted book cover; used for identification and commentary",
+        "license_url": "https://press.princeton.edu/books/hardcover/9780691270227/translation-and-violence",
+        "modified": false,
+        "kind": "book-cover",
+        "source_width": 1838,
+        "source_height": 2775
       }
     },
     {

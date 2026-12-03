@@ -29,12 +29,19 @@ for card in cards:
     assert re.fullmatch(r'[a-z0-9-]+', card['id']), card['id']
     assert card['collection'] in ('passages', 'research'), card['id']
     assert card['url'].startswith('https://'), card['id']
+    if 'quote_parts' in card:
+        parts = card['quote_parts']
+        assert isinstance(parts, list) and len(parts) > 1, f'{card["id"]}: invalid paired quotations'
+        assert all(p.get('label') and p.get('text') for p in parts), f'{card["id"]}: missing quotation attribution'
+        assert '\n\n'.join(p['text'] for p in parts) == card['quote'], f'{card["id"]}: paired quotations differ from excerpt'
     assert card.get('background_sources'), f'{card["id"]}: missing author source'
     for facet, terms in card['tags'].items():
         assert facet in vocabulary, f'Unknown facet {facet}'
         assert all(t in vocabulary[facet] for t in terms), f'{card["id"]}: unknown tag'
     assert all(card['tags'].get(f) for f in ('era', 'domain', 'geography')), f'{card["id"]}: unpopulated facet'
     if card.get('track'): assert card['track'] in track_ids, card['id']
+    # also_in lists extra pages where an entry appears; its home page (and #id links) stay with `collection`.
+    assert all(x in ('passages', 'research') and x != card['collection'] for x in card.get('also_in', [])), f'{card["id"]}: bad also_in'
     assert card.get('portrait'), f'{card["id"]}: every entry needs an image'
     if portrait := card.get('portrait'):
         assert (ROOT / portrait['src']).is_file(), f'{card["id"]}: missing portrait file'
