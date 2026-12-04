@@ -17,6 +17,11 @@ assert isinstance(featured, list) and all(isinstance(ident, str) for ident in fe
 assert len(featured) == len(set(featured)), 'Duplicate featured IDs'
 assert all(ident in ids for ident in featured), 'Unknown featured entry'
 assert len(track_ids) == len(music), 'Duplicate recording IDs'
+harlequin = data.get('harlequin', [])
+assert harlequin and len(harlequin) == len(set(harlequin)), 'Missing or duplicate Harlequin entries'
+assert all(ident in ids for ident in harlequin), 'Unknown Harlequin entry'
+assert set(harlequin) == {c['id'] for c in cards if 'arlequin' in c['tags'].get('thread', [])}, 'Harlequin membership and tags differ'
+assert harlequin[0] == 'crick-mask-social-information', 'Crick must lead Harlequin'
 # The Inclusive AI Lab blog post (published December 2026) links to these entries
 # by #id. Never rename or remove them, or the post's links land on the wrong page.
 BLOG_LINKED = {'lugones', 'nietzsche', 'eco', 'tawada', 'mahmood', 'lewis',

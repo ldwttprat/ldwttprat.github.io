@@ -456,3 +456,6 @@ body { background:var(--paper); font-family:var(--serif); font-size:17px; -webki
 @media screen and (max-width:520px) {
   .hero-figure img.hero-animation { top:-3%; bottom:auto; height:88%; left:50%; right:auto; transform:translateX(-47.4%); animation:none }
 }
+
+/* Keep four collection tabs readable on narrow screens. */
+@media(max-width:600px){.collection>.collection-nav{flex-wrap:wrap}.collection>.collection-nav a{min-height:44px}}

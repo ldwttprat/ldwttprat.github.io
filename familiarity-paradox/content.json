@@ -7227,6 +7227,154 @@
       },
       "author_country": "Argentina / United States",
       "lead_institution": "Cornell Tech, US"
+    },
+    {
+      "id": "crick-mask-social-information",
+      "author": "Olly Crick",
+      "date": "2018",
+      "quote": "an immediate transfer of the complex matrix of social, political and attitudinal information from a performer to the perception of the audience",
+      "context": "An audience can recognize a whole social position before a character says a word. In his account of commedia and its modern practice, Crick describes how posture, gesture, costume, and mask make class, attitude, and relationships visible together. Harlequin belongs to a world of masters and servants that spectators recognize. That recognition lets the comedy begin without an explanation of who everyone is.",
+      "work": "Approaching Aesthetic Positions for Neo-Commedia (1946–2016): A Dramaturgical Investigation, Mindful of the Potential for Local, Social and Political Relevance",
+      "citation": "Oliver Harold Crick, doctoral thesis, Edge Hill University, November 2018, §6.5, “Commedia and Gestus,” pp. 240–242; quotation p. 241.",
+      "url": "https://research.edgehill.ac.uk/ws/portalfiles/portal/20749211/Olly_Crick_final_agreed_thesis_version_III_without_appendices.pdf#page=241",
+      "country": "United Kingdom",
+      "short_background": "United Kingdom",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "europe"
+        ],
+        "gender": [
+          "men"
+        ],
+        "thread": [
+          "arlequin"
+        ]
+      },
+      "background_sources": [
+        "https://oldspottheatre.org.uk/page27a.html",
+        "https://research.edgehill.ac.uk/ws/portalfiles/portal/20749211/Olly_Crick_final_agreed_thesis_version_III_without_appendices.pdf"
+      ],
+      "background_url": "https://research.edgehill.ac.uk/ws/portalfiles/portal/20749211/Olly_Crick_final_agreed_thesis_version_III_without_appendices.pdf#page=241",
+      "portrait": {
+        "src": "assets/arlequin-fokine.png",
+        "alt": "Michel Fokine performing Harlequin, photographed in 1914; an example of the character’s bodily presentation.",
+        "credit": "Atelier Jaeger, Michel Fokine as Harlequin, 1914 · Bibliothèque nationale de France, via Wikimedia Commons. Existing cutout; illustrative artwork, not a portrait of Crick.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Michel_Fokine,_Arlequin.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true,
+        "kind": "artwork",
+        "source_width": 1061,
+        "source_height": 1482
+      },
+      "note": "Crick compares commedia and modern Neo-Commedia with Brecht’s gestic acting. This is a dramaturgical interpretation, not an experimental finding."
+    },
+    {
+      "id": "salzberg-zanni-migrant",
+      "author": "Rosa Salzberg",
+      "date": "2023",
+      "quote": "his rustic dialect marks him out immediately as a poor migrant from the rural periphery.",
+      "context": "The servant’s voice gives his origins away. Salzberg follows the early Zanni figure from the hunger of the Bergamasco mountains into the city, where he finds work as a porter or a merchant’s servant. Migration, labor, and low social standing become recognizable features of a comic character. Arlecchino developed from this servant tradition; the image shows him on the road with children in a basket on his back.",
+      "work": "The Renaissance on the Road: Mobility, Migration and Cultural Exchange",
+      "citation": "Cambridge University Press, 2023, introduction, pp. 1–8; quotation p. 1. DOI: 10.1017/9781108963886.",
+      "url": "https://assets.cambridge.org/97811089/65668/excerpt/9781108965668_excerpt.pdf#page=1",
+      "country": "Australia · Italy",
+      "short_background": "Australia · Italy",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "contemporary"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "oceania",
+          "europe"
+        ],
+        "gender": [
+          "women"
+        ],
+        "thread": [
+          "arlequin"
+        ]
+      },
+      "background_sources": [
+        "https://www.mondotrentino.net/Iniziative/Interviste/Rosa-Salzberg-e-Massimo-Rospocher",
+        "https://www.cambridge.org/core/books/renaissance-on-the-road/4D29125269B17B29B8D55E83B118C402"
+      ],
+      "background_url": "https://assets.cambridge.org/97811089/65668/excerpt/9781108965668_excerpt.pdf#page=1",
+      "portrait": {
+        "src": "assets/entry-art/harlequin-on-the-road-1601.jpg",
+        "alt": "Arlecchino on the road with children carried in a basket on his back, from Tristano Martinelli’s 1601 book.",
+        "credit": "Tristano Martinelli, Compositions de rhetorique, Lyon, 1601, p. 48 · Bibliothèque nationale de France. Reproduced as figure 1 in Rosa Salzberg, The Renaissance on the Road, p. 2; historical image extracted intact from the publisher’s PDF.",
+        "source_url": "https://assets.cambridge.org/97811089/65668/excerpt/9781108965668_excerpt.pdf#page=2",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": false,
+        "kind": "artwork",
+        "source_width": 472,
+        "source_height": 697
+      },
+      "note": "The opening describes early Zanni and distinguishes the later development of Arlecchino. The image is figure 1 on p. 2."
+    },
+    {
+      "id": "sand-harlequin-court-dress",
+      "author": "Maurice Sand",
+      "date": "1860",
+      "quote": "Si bien que je vais maintenant à la cour … De grâce, mon maître, je vous rendrai vos habits",
+      "context": "In Sand’s imagined autobiography of Harlequin, a servant from Bergamo wears his employer’s discarded scraps, moves through poorly paid occupations, and replaces his rags with bright cloth for court. He declares himself a marquis and courts a lady above his station. A beating exposes the borrowed clothes, and he takes up his rags, slapstick, and mask again. Poverty, ingenuity, and the performance of rank coexist in the same recognizable figure.",
+      "work": "Masques et bouffons (comédie italienne)",
+      "citation": "First published 1860; vol. I, Paris: Michel Lévy frères, 1862 edition, “Arlequin,” pp. 67–69; excerpts p. 69.",
+      "url": "https://archive.org/details/masquesetbouffon01sanduoft/page/68/mode/2up",
+      "country": "France",
+      "short_background": "France",
+      "collection": "passages",
+      "tags": {
+        "era": [
+          "nineteenth"
+        ],
+        "domain": [
+          "literature",
+          "society"
+        ],
+        "geography": [
+          "europe"
+        ],
+        "gender": [
+          "men"
+        ],
+        "thread": [
+          "arlequin"
+        ]
+      },
+      "background_sources": [
+        "https://archive.org/details/masquesetbouffon01sanduoft"
+      ],
+      "background_url": "https://archive.org/details/masquesetbouffon01sanduoft/page/68/mode/2up",
+      "portrait": {
+        "src": "assets/arlequin-sand.png",
+        "alt": "Maurice Sand’s illustration of Harlequin in a multicolored costume and black mask.",
+        "credit": "Maurice Sand, Harlequin (costume dated 1671), Masques et bouffons, 1860 · Wikimedia Commons. Existing cutout.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SAND_Maurice_Masques_et_bouffons_01.jpg",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "modified": true,
+        "kind": "artwork",
+        "source_width": 939,
+        "source_height": 1676
+      },
+      "translation": "“I now go to court … Please, master, I’ll give you back your clothes.” — translated by Lindsey DeWitt Prat",
+      "note": "The opening is Sand’s imagined character monologue, not an actor’s autobiography. Ellipsis joins two excerpts on p. 69 of the 1862 edition."
     }
   ],
   "featured": [
@@ -7240,5 +7388,15 @@
     "zhuangzi-well-frog",
     "smith-insider-research",
     "vara-ghosts"
+  ],
+  "harlequin": [
+    "crick-mask-social-information",
+    "salzberg-zanni-migrant",
+    "sand-harlequin-court-dress",
+    "behn-just-as-tis-here",
+    "serres",
+    "leibniz",
+    "fatouville",
+    "app"
   ]
 }

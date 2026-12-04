@@ -194,13 +194,14 @@ function sizePortrait(image) {
 window.addEventListener('resize', () => document.querySelectorAll('.author-portrait').forEach(sizePortrait), {passive:true});
 const musicData = readJSON('music.json');
 async function start() {
-  const [{facets, cards: allCards, featured = []}, recordings] = await Promise.all([readJSON('content.json'), musicData.catch(() => [])]);
+  const [{facets, cards: allCards, featured = [], harlequin = []}, recordings] = await Promise.all([readJSON('content.json'), musicData.catch(() => [])]);
   let kind, itemName, plural;
   let cards = [];
   const indexed = new Map(allCards.map(card => [card.id, card]));
   byId('collection-size').textContent = String(allCards.length);
   startThinkerCloud(allCards);
   const featuredCards = [...new Set(featured)].map(id => indexed.get(id)).filter(Boolean);
+  const harlequinCards = [...new Set(harlequin)].map(id => indexed.get(id)).filter(Boolean);
   const entryIndex = byId('entry-index');
   const indexMenu = byId('entry-index-menu');
   const indexItems = [];
@@ -282,9 +283,9 @@ async function start() {
   const rendered = new Map();
   const inputs = [];
   const groups = [];
-  const pageSize = () => kind === 'featured' ? Math.max(1, cards.length) : 6;
+  const pageSize = () => ['featured', 'harlequin'].includes(kind) ? Math.max(1, cards.length) : 6;
   let currentPage = 1;
-  const passageURL = c => `${c.collection === 'research' ? 'research.html' : './'}#${c.id}`;
+  const passageURL = c => `${kind === 'harlequin' && harlequinCards.includes(c) ? './?view=harlequin' : c.collection === 'research' ? 'research.html' : './'}#${c.id}`;
   const tagsFor = (c, id) => c.tags[id] || [];
   function matches(c, ignore) {
     return facets.every(f => f.id === ignore || !selected[f.id].size || tagsFor(c, f.id).some(t => selected[f.id].has(t)));
@@ -292,7 +293,7 @@ async function start() {
   function writeURL(hash = '', replace = false) {
     const url = new URL(location.href);
     url.search = '';
-    if (kind === 'featured') url.searchParams.set('view', 'featured');
+    if (['featured', 'harlequin'].includes(kind)) url.searchParams.set('view', kind);
     else if (kind === 'passages' && featuredCards.length) url.searchParams.set('view', 'passages');
     for (const [facet, terms] of Object.entries(selected)) {
       if (terms.size) url.searchParams.set(facet, [...terms].join(','));
@@ -383,6 +384,7 @@ async function start() {
   }
   function renderFacets() {
   for (const f of facets) {
+    if (f.id === 'thread') continue; // Harlequin has its own collection tab.
     const detail = node('details', undefined, 'facet');
     // On the studies page, places are where each study was done (Lindsey, 2 December).
     const onStudies = document.body.dataset.collection === 'research';
@@ -434,7 +436,7 @@ async function start() {
     if (c.translation) article.append(node('p', c.translation, 'translation'));
     article.append(node('p', c.context, 'context'));
     const tags = node('div', undefined, 'card-tags'); tags.setAttribute('aria-label', 'Browse related passages');
-    for (const f of facets) for (const term of tagsFor(c, f.id)) {
+    for (const f of facets.filter(f => f.id !== 'thread')) for (const term of tagsFor(c, f.id)) {
       const b = button(f.terms[term], 'tag', () => filter(f.id, term)); b.setAttribute('aria-label', `Filter by ${f.terms[term]}`); tags.append(b);
     }
     article.append(tags);
@@ -522,14 +524,14 @@ async function start() {
     plural = kind === 'research' ? 'studies' : kind === 'featured' ? 'featured entries' : 'passages';
     // Cross-listed machine and AI writings keep their home and entry links on Passages.
     const onPage = card => card.collection === kind || (card.also_in || []).includes(kind);
-    cards = kind === 'featured' ? [...featuredCards] : allCards.filter(onPage);
+    cards = kind === 'featured' ? [...featuredCards] : kind === 'harlequin' ? [...harlequinCards] : allCards.filter(onPage);
     rendered.clear(); inputs.length = 0; groups.length = 0;
     byId('cards').replaceChildren(); byId('facets').replaceChildren();
-    renderFacets();
     document.body.dataset.collection = kind;
-    document.title = `${kind === 'research' ? 'AI-related studies · ' : ''}The Familiarity Paradox · Lindsey DeWitt Prat`;
-    document.querySelector('#collection > h2').textContent = kind === 'research' ? 'AI-related studies' : kind === 'featured' ? 'Featured entries' : 'The passages';
-    document.querySelector('.skip').textContent = kind === 'research' ? 'Skip to studies' : kind === 'featured' ? 'Skip to featured entries' : 'Skip to passages';
+    renderFacets();
+    document.title = `${kind === 'research' ? 'AI-related studies · ' : kind === 'harlequin' ? 'Harlequin · ' : ''}The Familiarity Paradox · Lindsey DeWitt Prat`;
+    document.querySelector('#collection > h2').textContent = kind === 'research' ? 'AI-related studies' : kind === 'featured' ? 'Featured entries' : kind === 'harlequin' ? 'Harlequin' : 'The passages';
+    document.querySelector('.skip').textContent = kind === 'research' ? 'Skip to studies' : kind === 'featured' ? 'Skip to featured entries' : kind === 'harlequin' ? 'Skip to Harlequin' : 'Skip to passages';
   const studyGroup = c => c.research_kind === 'ai' ? 0 : c.collection !== 'research' ? 1 : 2;
   if (kind === 'research') cards.sort((a,b) => studyGroup(a) - studyGroup(b) || (studyGroup(a) === 1 ? parseInt(a.date) - parseInt(b.date) : 0));
   const subsets = kind === 'research' ? [['AI studies', cards.filter(c => c.research_kind === 'ai')], ['Writing on machines and AI', cards.filter(c => c.collection !== 'research')], ['Related research', cards.filter(c => c.collection === 'research' && c.research_kind !== 'ai')]] : [[null,cards]];
@@ -540,7 +542,7 @@ async function start() {
   for (const a of document.querySelectorAll('[data-collection-link]')) {
     const isFeatured = a.dataset.collectionLink === 'featured';
     a.hidden = isFeatured && !featuredCards.length;
-    a.querySelector('span').textContent = isFeatured ? featuredCards.length : allCards.filter(c => c.collection === a.dataset.collectionLink || (c.also_in || []).includes(a.dataset.collectionLink)).length;
+    a.querySelector('span').textContent = isFeatured ? featuredCards.length : a.dataset.collectionLink === 'harlequin' ? harlequinCards.length : allCards.filter(c => c.collection === a.dataset.collectionLink || (c.also_in || []).includes(a.dataset.collectionLink)).length;
     if (a.dataset.collectionLink === kind) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
@@ -549,6 +551,8 @@ async function start() {
     byId('collection').setAttribute('aria-label','AI-related studies');
   } else if (kind === 'featured') {
     byId('collection').setAttribute('aria-label','Featured entries');
+  } else if (kind === 'harlequin') {
+    byId('collection').setAttribute('aria-label','Harlequin');
   } else {
     byId('collection').setAttribute('aria-label','Passages');
   }
@@ -588,9 +592,11 @@ async function start() {
     const isResearch = location.pathname.endsWith('/research.html');
     const isBrowsing = params.has('page') || facets.some(f => params.has(f.id));
     const wantsFeatured = featuredCards.length && !isResearch && !facets.some(f => params.has(f.id)) && (params.get('view') === 'featured' || (!params.has('view') && !isBrowsing && !target));
-    const nextKind = wantsFeatured && (!target || featuredCards.includes(target)) ? 'featured' : target?.collection || (isResearch ? 'research' : 'passages');
+    const wantsHarlequin = params.get('view') === 'harlequin' || params.get('thread') === 'arlequin';
+    const nextKind = wantsHarlequin && (!target || harlequinCards.includes(target)) ? 'harlequin' : wantsFeatured && (!target || featuredCards.includes(target)) ? 'featured' : target?.collection || (isResearch ? 'research' : 'passages');
     if (nextKind !== kind) renderCollection(nextKind);
     for (const f of facets) selected[f.id] = new Set((params.get(f.id) || '').split(',').filter(term => term in f.terms));
+    if (wantsHarlequin) selected.thread.clear(); // Keep earlier Arlequin filter links working.
     const page = Number(params.get('page'));
     currentPage = Number.isSafeInteger(page) && page > 0 ? page : 1;
     apply();

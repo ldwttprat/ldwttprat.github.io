@@ -945,3 +945,21 @@ Every entry has an image: portraits, related artwork, covers, or article opening
 
 - **Tiphaine Samoyault** — Princeton University Press. [Copyrighted book cover; used for identification and commentary](https://press.princeton.edu/books/hardcover/9780691270227/translation-and-violence). [Source](https://press.princeton.edu/books/hardcover/9780691270227/translation-and-violence). `assets/portraits/tiphaine-samoyault-translation-violence.jpg`. Source image used intact; no generative edits.
 
+
+## Olly Crick — Harlequin section
+
+- File: `arlequin-fokine.png`
+- Source and credit: [Atelier Jaeger, Michel Fokine as Harlequin, 1914 · Bibliothèque nationale de France, via Wikimedia Commons. Existing cutout; illustrative artwork, not a portrait of Crick.](https://commons.wikimedia.org/wiki/File:Michel_Fokine,_Arlequin.jpg)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+
+## Rosa Salzberg — Harlequin section
+
+- File: `entry-art/harlequin-on-the-road-1601.jpg`
+- Source and credit: [Tristano Martinelli, Compositions de rhetorique, Lyon, 1601, p. 48 · Bibliothèque nationale de France. Reproduced as figure 1 in Rosa Salzberg, The Renaissance on the Road, p. 2; historical image extracted intact from the publisher’s PDF.](https://assets.cambridge.org/97811089/65668/excerpt/9781108965668_excerpt.pdf#page=2)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
+
+## Maurice Sand — Harlequin section
+
+- File: `arlequin-sand.png`
+- Source and credit: [Maurice Sand, Harlequin (costume dated 1671), Masques et bouffons, 1860 · Wikimedia Commons. Existing cutout.](https://commons.wikimedia.org/wiki/File:SAND_Maurice_Masques_et_bouffons_01.jpg)
+- Rights: [Public domain](https://creativecommons.org/publicdomain/mark/1.0/)
