@@ -469,6 +469,8 @@ addEventListener('DOMContentLoaded',()=>{
 .mp :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .listen[aria-expanded=true]{background:#fff;color:#000;border-color:#000}
 @media(max-width:700px){.mp{max-height:calc(100svh - 128px)}.intro-toc .pill{gap:4px 8px}}
+/* Align hero copy with the centered essay columns while the artwork spans the page. */
+.hero{padding-inline:calc(var(--gutter) + max(0px,(100% - 1320px)/2));text-align:left}
 /* Explicit artwork sizing survives changes to the hero's text height. */
 .hero-figure img{height:auto;width:clamp(600px,65vw,1050px);right:-3vw;top:50%;transform:translateY(-42%) rotate(4deg)}
 .sitemap{grid-template-columns:1.2fr 1fr;gap:12px 30px;align-items:start}
