@@ -330,7 +330,7 @@ addEventListener('DOMContentLoaded',()=>{
    if(t.scrollLeft>0&&t.scrollWidth-t.clientWidth-t.scrollLeft<2)active=tiles.length-1;render();
   };
   const step=d=>{active=Math.max(0,Math.min(tiles.length-1,active+d));const el=tiles[active];render();t.scrollBy({left:el.getBoundingClientRect().left-t.getBoundingClientRect().left-parseFloat(getComputedStyle(t).paddingLeft),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
-  t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);render();tiles.forEach((f,i)=>{f.addEventListener('focusin',()=>{active=i;render()});f.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!down){active=i;render()}})});
+  t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);render();tiles.forEach((f,i)=>{f.addEventListener('focusin',()=>{active=i;render()});f.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&!down){active=i;render()}})});
   $('.prev',s).onclick=()=>step(-1);$('.next',s).onclick=()=>step(1);
   t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}});
   let down=false,x0=0,s0=0,moved=0;
