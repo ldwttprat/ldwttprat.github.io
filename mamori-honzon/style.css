@@ -32,3 +32,14 @@ dialog{border:0;padding:0;width:min(1250px,96vw);max-height:94svh;background:#ff
 
 .related>a+a{grid-column:2}
 @media(max-width:700px){.related>a{display:block}.related>a+a{margin-top:28px}}
+
+/* The historical trail continues horizontally without compressing its cards. */
+.timeline{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:32%;gap:30px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:0 0 22px;margin-bottom:0;scrollbar-color:var(--red) #333;scrollbar-width:thin}
+.timeline article{min-width:0;scroll-snap-align:start;padding-right:24px;border-right:1px solid #fff4}
+.timeline-controls{display:flex;align-items:center;justify-content:flex-end;gap:18px;margin:20px 0 45px}
+.timeline-controls button{background:transparent;color:#fff;border:1px solid #fff;padding:11px 18px;font:500 .9rem/1.4 var(--sans);min-height:44px}
+.timeline-controls button:hover:not(:disabled){background:var(--red);color:#000;border-color:var(--red)}
+.timeline-controls button:disabled{opacity:.35;cursor:default}.timeline-position{font:400 .85rem/1.5 var(--mono);color:#ddd}
+@media(max-width:1000px){.timeline{grid-auto-columns:46%;gap:26px}}
+@media(max-width:700px){.timeline{grid-auto-columns:88%;gap:22px}.timeline article{padding-right:20px}.timeline-controls{justify-content:space-between;margin:18px 0 32px;gap:10px}}
+@media print{.timeline{display:block;overflow:visible}.timeline article{border:0;break-inside:avoid}.timeline-controls{display:none}}

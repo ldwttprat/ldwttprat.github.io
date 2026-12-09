@@ -10,12 +10,6 @@ const trigrams = [
   {bits:0, name:'Earth', chinese:'Kūn 坤'}
 ];
 const byBits = new Map(trigrams.map(t => [t.bits, t]));
-const notes = {
-  63:'Qián 乾, hexagram 1. Six solid lines. The line statements include the dragon in hiding, in the field, and in flight. One figure, different moments for action.',
-  0:'Kūn 坤, hexagram 2. Six broken lines. The imagery includes a mare; later commentators developed associations with earth and receptivity.',
-  21:'Jìjì 既濟, hexagram 63, often translated as “After Completion.” Water above, fire below. Even an apparently settled arrangement can change.',
-  42:'Wèijì 未濟, hexagram 64, often translated as “Before Completion.” Fire above, water below. The received sequence ends here, with things still unfinished.'
-};
 let pattern = 63;
 const lineButtons = [];
 const patternButtons = [];
@@ -47,7 +41,7 @@ trigrams.forEach(upper => trigrams.forEach(lower => {
   button.type = 'button';
   button.className = 'pattern-choice';
   button.dataset.pattern = value;
-  button.setAttribute('aria-label', `${upper.name} over ${lower.name}`);
+  button.setAttribute('aria-label', `${upper.name} over ${lower.name}, ${hexagramReadings[value].number}, ${hexagramReadings[value].name}`);
   button.title = `${upper.name} over ${lower.name}`;
   button.innerHTML = lineSvg(value);
   button.addEventListener('click', () => showPattern(value));
@@ -80,10 +74,10 @@ function showPattern(value) {
   document.getElementById('upper-chinese').textContent = upper.chinese;
   document.getElementById('lower-name').textContent = lower.name;
   document.getElementById('lower-chinese').textContent = lower.chinese;
-  document.getElementById('pattern-title').textContent = `${upper.name} over ${lower.name}`;
+  const reading = hexagramReadings[value];
+  document.getElementById('pattern-title').textContent = `${reading.number} · ${reading.name}`;
   document.getElementById('grid-selection').textContent = `${upper.name} over ${lower.name}`;
-  document.getElementById('pattern-note').textContent = notes[value] || '';
-  document.getElementById('pattern-note').hidden = !notes[value];
+  document.getElementById('pattern-note').textContent = reading.reading;
   lineButtons.forEach((button, index) => {
     const solid = Boolean(value & (1 << index));
     button.setAttribute('aria-label', `Line ${index + 1}${index === 0 ? ', bottom' : index === 5 ? ', top' : ''}, ${solid ? 'yang, solid' : 'yin, broken'}. Change to ${solid ? 'yin' : 'yang'}`);
@@ -122,7 +116,7 @@ document.querySelectorAll('[data-polarity]').forEach(button => {
 
 const taijiMark = '<circle cx="50" cy="50" r="49" fill="#000"/><path d="M50 1 A49 49 0 0 1 50 99 A24.5 24.5 0 0 1 50 50 A24.5 24.5 0 0 0 50 1Z" fill="#fff"/><circle cx="50" cy="25.5" r="7" fill="#fff"/><circle cx="50" cy="74.5" r="7" fill="#000"/><circle cx="50" cy="50" r="49" fill="none" stroke="#000"/>';
 const stages = [
-  ['One whole','Taiji names the whole before yin and yang are distinguished. The black-and-white symbol pictures their relationship within it.'],
+  ['One whole','Taiji 太極 names the underlying unity of yin and yang. The black-and-white symbol pictures their relationship.'],
   ['Two forms','One solid line, one broken line. These are the two possibilities from which every pattern is built.'],
   ['Four images','Add a line above each of the first two. Each branches into two possibilities, making four. These can picture the seasons: growing yang in spring, full yang in summer, growing yin in autumn, and full yin in winter.'],
   ['Eight trigrams','Add another line and four becomes eight. Each three-line figure is a trigram. The eight are associated with images of the natural world, from heaven and earth to water and fire.'],
@@ -147,25 +141,33 @@ function smallPattern(bits, count, colorTop = false) {
   return `<svg viewBox="0 0 48 ${count * 10 - 4}" aria-hidden="true">${content}</svg>`;
 }
 function branchingTree(count) {
-  let content = `<g transform="translate(465,5) scale(.7)">${taijiMark}</g>`;
+  const width = 1280;
+  let content = `<g transform="translate(${width / 2 - 30},0) scale(.6)">${taijiMark}</g>`;
   for (let row = 1; row <= count; row++) {
     const values = orderedPatterns(row);
-    const y = 110 + (row - 1) * 125;
+    const y = 90 + (row - 1) * 90;
+    const spacing = width / values.length;
+    const barWidth = Math.min(64, spacing * .72);
+    const step = row <= 3 ? 10 : 6;
     values.forEach((value, index) => {
-      const x = (index + .5) * 1000 / values.length;
-      const parentX = (Math.floor(index / 2) + .5) * 1000 / (values.length / 2);
-      const parentY = row === 1 ? 75 : 110 + (row - 2) * 125 + (row - 1) * 15;
-      content += `<path d="M${parentX} ${parentY}V${y - 28}H${x}V${y - 9}" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="2"/>`;
+      const x = (index + .5) * spacing;
+      const parentX = (Math.floor(index / 2) + .5) * width / (values.length / 2);
+      const parentStep = row - 1 <= 3 ? 10 : 6;
+      const parentY = row === 1 ? 60 : 90 + (row - 2) * 90 + (row - 2) * parentStep + 5;
+      content += `<path d="M${parentX} ${parentY}V${y - 22}H${x}V${y - 7}" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="1.5"/>`;
+      let figure = '';
       for (let line = 0; line < row; line++) {
-        const lineY = y + (row - 1 - line) * 15;
+        const lineY = y + (row - 1 - line) * step;
         const color = row === count && line === row - 1 ? '#e34234' : '#000';
-        content += value & (1 << line)
-          ? `<rect x="${x - 37}" y="${lineY}" width="74" height="9" fill="${color}"/>`
-          : `<path d="M${x - 37} ${lineY}h31v9h-31z M${x + 6} ${lineY}h31v9h-31z" fill="${color}"/>`;
+        const part = barWidth * .42;
+        figure += value & (1 << line)
+          ? `<rect x="${x - barWidth / 2}" y="${lineY}" width="${barWidth}" height="4" fill="${color}"/>`
+          : `<rect x="${x - barWidth / 2}" y="${lineY}" width="${part}" height="4" fill="${color}"/><rect x="${x + barWidth * .08}" y="${lineY}" width="${part}" height="4" fill="${color}"/>`;
       }
+      content += `<g data-tree-row="${row}" data-tree-pattern="${value}">${figure}</g>`;
     });
   }
-  return `<svg class="branch-tree" viewBox="0 0 1000 ${110 + count * 125}" aria-hidden="true">${content}</svg>`;
+  return `<svg class="branch-tree" viewBox="0 0 ${width} ${90 + (count - 1) * 90 + 45}" aria-hidden="true">${content}</svg>`;
 }
 let stage = 0;
 function showStage(value) {
@@ -177,45 +179,40 @@ function showStage(value) {
   const key = document.getElementById('stage-key');
   key.innerHTML = '';
   if (value === 0) diagram.innerHTML = `<svg class="one-whole" viewBox="0 0 100 100">${taijiMark}</svg>`;
-  else if (value <= 3) diagram.innerHTML = branchingTree(value);
-  else {
-    const patterns = orderedPatterns(value);
-    diagram.innerHTML = '<div class="doubling-grid">' + Array.from({length:patterns.length / 2},(_, index) => `<div class="branch-pair">${smallPattern(patterns[index * 2],value,true)}${smallPattern(patterns[index * 2 + 1],value,true)}</div>`).join('') + '</div>';
-  }
+  else diagram.innerHTML = branchingTree(value);
+  const scroll = diagram.closest('.tree-scroll');
+  scroll.classList.toggle('wide-tree', value > 3);
+  document.querySelector('.tree-hint').hidden = value < 4;
+  scroll.scrollLeft = Math.max(0, (scroll.scrollWidth - scroll.clientWidth) / 2);
   if (value === 2) {
     key.innerHTML = '<div class="season-key">' + [[3,'Summer','Old yang'],[1,'Autumn','Young yin'],[2,'Spring','Young yang'],[0,'Winter','Old yin']].map(([bits,season,name]) => `<div>${smallPattern(bits,2)}<strong>${season}</strong><span>${name}</span></div>`).join('') + '</div>';
   }
   if (value === 3) key.innerHTML = '<div class="trigram-key">' + trigrams.map(t => `<div>${smallPattern(t.bits,3)}<strong>${t.name}</strong><small>${t.chinese}</small></div>`).join('') + '</div>';
-  document.getElementById('previous-stage').disabled = value === 0;
-  document.getElementById('next-stage').hidden = value === 6;
-  document.getElementById('next-stage').textContent = value === 0 ? 'Show the two forms' : 'Add a line';
-  document.getElementById('explore-patterns').hidden = value !== 6;
 }
 document.querySelectorAll('[data-stage]').forEach(button => button.addEventListener('click', () => showStage(Number(button.dataset.stage))));
-document.getElementById('previous-stage').addEventListener('click', () => showStage(Math.max(0,stage - 1)));
-document.getElementById('next-stage').addEventListener('click', () => {
-  showStage(Math.min(6,stage + 1));
-  if (stage === 6) document.getElementById('explore-patterns').focus();
+showStage(6);
+window.addEventListener('resize', () => {
+  const scroll = document.querySelector('.tree-scroll');
+  scroll.scrollLeft = Math.max(0, (scroll.scrollWidth - scroll.clientWidth) / 2);
 });
-showStage(0);
 
 let changed = false;
 function showChangingExample() {
-  const bits = changed ? 33 : 13; // Lai’s 55 (Feng) becomes 27 (Yi).
+  const bits = changed ? 54 : 52; // Original illustration: 53 (Development), line 2, becomes 57 (The Gentle).
   let content = '';
   for (let line = 0; line < 6; line++) {
     const y = 20 + (5 - line) * 46;
-    const color = [2,3,5].includes(line) ? '#e34234' : '#000';
+    const color = line === 1 ? '#e34234' : '#000';
     content += `<text x="12" y="${y + 13}" font-family="monospace" font-size="13" fill="#555">${line + 1}</text>`;
     content += bits & (1 << line)
       ? `<rect x="44" y="${y}" width="240" height="17" fill="${color}"/>`
       : `<path d="M44 ${y}h100v17H44z M184 ${y}h100v17H184z" fill="${color}"/>`;
   }
-  const title = changed ? '27 · Nourishment' : '55 · Abundance';
+  const title = changed ? '57 · The Gentle' : '53 · Development';
   document.getElementById('change-diagram').innerHTML = `<svg viewBox="0 0 300 285" aria-hidden="true">${content}</svg>`;
-  document.getElementById('change-diagram').setAttribute('aria-label',`${title}. Lines 3, 4, and 6 ${changed ? 'have changed' : 'are changing'}.`);
+  document.getElementById('change-diagram').setAttribute('aria-label',`${title}. Line 2 ${changed ? 'has changed from yin to yang' : 'is changing from yin to yang'}.`);
   document.getElementById('change-title').textContent = title;
-  document.getElementById('change-description').textContent = changed ? 'Lines 3 and 4 have become yin; line 6 has become yang. The other lines have stayed the same.' : 'The vermilion lines are changing. The other three stay as they are.';
+  document.getElementById('change-description').textContent = changed ? 'The second line has become solid. Wind above wind suggests a gentle influence sustained through repetition and a clear direction.' : 'A tree grows on a mountain. The changing second line pictures a wild goose reaching a rock, with food and companionship. Gradual growth gains a secure foothold.';
   const button = document.getElementById('change-example');
   button.textContent = changed ? 'Show the original' : 'Show the change';
   button.setAttribute('aria-pressed',String(changed));
