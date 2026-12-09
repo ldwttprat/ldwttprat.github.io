@@ -18,3 +18,14 @@ dialog{border:0;padding:0;width:min(1250px,96vw);max-height:94svh;background:#ff
 /* Keep the result near the animal choices on small screens. */
 .animal{font-size:.875rem}.top{font-size:.875rem}.figure-actions{font-size:.875rem}
 @media(max-width:700px){.top{font-size:.8rem}.animal{font-size:.875rem}.guardian-detail{order:-1}.timeline article{display:block}.timeline .date{margin-bottom:14px}.timeline h3{margin-bottom:14px}.tidbit{grid-template-columns:1fr}.tidbit figure{max-width:250px}.tidbit figure svg{max-height:300px}.big-glyph{height:200px;max-width:250px}.portrait figcaption,.tidbit figcaption{font-size:.75rem}.hero-art figcaption{font-size:.75rem}.figure-actions{font-size:.875rem}}
+
+/* Larger introduction and quieter supporting controls. */
+.intro h2{font-size:clamp(3.6rem,7.3vw,7.2rem);line-height:.98;max-width:10ch;letter-spacing:-.055em}
+.selector-heading{display:block}.selector-heading h2{max-width:none}.selector-hint{display:inline-block;font:400 1rem/1.5 var(--serif);letter-spacing:0;vertical-align:baseline;margin-left:.65em}
+.history-intro{max-width:58em;font-size:1.13rem;line-height:1.65;margin-top:30px}.timeline article>p:not(.date){font-size:1.02rem;line-height:1.6}.date{font-size:clamp(2.9rem,4.7vw,4.7rem)}
+.glyph-figure .big-glyph{margin-bottom:0}.glyph-figure figcaption{margin-top:15px}.tidbit .glyph-figure{margin-bottom:25px}
+.related{display:grid;grid-template-columns:1fr 1.12fr;gap:7vw;margin-top:25px}.related h2{font-size:clamp(1.7rem,2.4vw,2.4rem);max-width:none;margin:0}.related>a{font:900 clamp(2rem,3vw,3rem)/1 var(--sans);letter-spacing:-.035em;text-decoration:none}.related:hover{color:inherit}.related>a:hover{color:var(--red-link)}.related-arrow{font-weight:400}.sources{padding-bottom:85px}
+.back-to-top{position:fixed;right:14px;bottom:14px;z-index:35;width:48px;height:48px;border-radius:50%;border:1px solid #fff8;background:#000;color:#fff;font:400 1.2rem/1 var(--sans);display:grid;place-items:center;box-shadow:0 4px 18px #0006;text-decoration:none;visibility:hidden;opacity:0;transform:translateY(10px);transition:transform .3s,opacity .3s,background .2s,color .2s}.back-to-top.on{visibility:visible;opacity:1;transform:none}.back-to-top:hover{background:#fff;color:#000;border-color:#000}
+@media(max-width:700px){.intro h2{font-size:clamp(3.6rem,13.8vw,5.6rem);max-width:10ch}.selector-hint{display:block;margin:12px 0 0;font-size:1rem}.history-intro{font-size:1.05rem}.timeline article>p:not(.date){font-size:1rem}.related{display:block}.related h2{margin-bottom:24px}.related>a{font-size:2rem}.back-to-top{width:42px;height:42px;font-size:1.05rem}.glyph-figure .big-glyph{height:200px}}
+@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+@media print{.back-to-top{display:none}}

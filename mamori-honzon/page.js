@@ -49,3 +49,13 @@ function revealSource(hash) {
 document.querySelectorAll('a.ref').forEach(link => link.addEventListener('click', () => revealSource(link.hash)));
 window.addEventListener('hashchange', () => revealSource(location.hash));
 revealSource(location.hash);
+
+// Match the Benzaiten page’s floating return control after the hero.
+const backToTop = document.querySelector('.back-to-top');
+const hero = document.querySelector('.hero');
+function updateBackToTop() {
+  backToTop.classList.toggle('on', hero.getBoundingClientRect().bottom < 90);
+}
+window.addEventListener('scroll', updateBackToTop, { passive: true });
+window.addEventListener('resize', updateBackToTop);
+updateBackToTop();
