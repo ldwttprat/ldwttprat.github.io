@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I Ching (The Book of Changes) | Lindsey DeWitt Prat</title>
+<meta name="description" content="Six lines, sixty-four possibilities. Explore the I Ching through an interactive hexagram, a Song-dynasty print, and a short history of an unusually well-traveled oracle.">
+<link rel="canonical" href="https://lindseydewittprat.com/i-ching/">
+<meta property="og:type" content="article"><meta property="og:title" content="I Ching (The Book of Changes)">
+<meta property="og:description" content="Six lines, sixty-four possibilities. An illustrated introduction to the Chinese Book of Changes.">
+<meta property="og:url" content="https://lindseydewittprat.com/i-ching/">
+<meta property="og:image" content="https://lindseydewittprat.com/i-ching/assets/song-edition.jpg">
+<meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/img/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;900&family=Inter+Tight:wght@200;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/mamori-honzon/style.css"><link rel="stylesheet" href="style.css"><script src="page.js" defer></script>
+</head><body id="top">
+<a class="skip" href="#intro">Skip to the introduction</a>
+<header class="top"><a class="wordmark" href="/">Lindsey DeWitt Prat<span>, PhD</span></a><nav aria-label="On this page"><a href="#lines">The lines</a><a href="#history">The history</a><a href="#sources">Sources</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="page-title">
+ <div class="hero-type"><p class="hero-ja" lang="zh-Hant">易經</p><h1 id="page-title">I<br><span>CHING</span></h1><p class="hero-deck">The Book of Changes<br>An oracle made of lines</p></div>
+ <figure class="hero-pattern"><img src="assets/sixty-four.svg" width="640" height="640" alt="The sixty-four possible arrangements of six solid or broken lines"><figcaption>Two kinds of line · Sixty-four hexagrams</figcaption></figure>
+ <p class="hero-byline">Lindsey DeWitt Prat <span>December 2026</span></p>
+</section>
+
+<section class="intro wrap" id="intro" aria-labelledby="intro-title">
+ <h2 id="intro-title">A book you can consult</h2>
+ <div class="prose"><p>Should you go ahead? Wait? Change course? The <em>I Ching</em> took shape in China roughly three thousand years ago. Readers have consulted it there and, over time, far beyond. The title means <em>Classic of Changes</em>, often translated as <em>Book of Changes</em>. <em>Yijing</em> is the modern pinyin spelling of the same Chinese name. <a class="ref" href="#source-origins" aria-label="Source for the book’s early history">[1]</a></p>
+ <p>The book pairs sixty-four figures made of solid and broken lines with short, sometimes bewildering texts. A dragon appears in a field. Someone crosses a river. A cart carries ghosts. Readers work out how these images bear on the situation at hand. Over centuries, commentators developed elaborate ways of reading the figures, and used them to think about everything from the workings of the cosmos to the conduct of a ruler. <a class="ref" href="#source-origins" aria-label="Source for the oracle’s images">[1]</a> <a class="ref" href="#source-hon" aria-label="Source for philosophical interpretation">[2]</a></p></div>
+</section>
+
+<section class="explore wrap" id="lines" aria-labelledby="lines-title">
+ <div class="section-heading selector-heading"><h2 id="lines-title">Make a little change <span class="selector-hint">(tap a line, or choose a pattern)</span></h2></div>
+ <p class="explainer-lead">A solid line is <em>yang</em>; a broken line is <em>yin</em>. Stack three and you have a <strong>trigram</strong>. Stack two trigrams and you have a six-line <strong>hexagram</strong>. Eight times eight gives sixty-four possibilities. The lines are counted from the bottom up.</p>
+ <div class="line-key"><span><i class="key-solid" aria-hidden="true"></i>Yang · solid</span><span><i class="key-broken" aria-hidden="true"></i>Yin · broken</span></div>
+ <noscript><p>The interactive diagram needs JavaScript. The sixty-four patterns are pictured above; the explanation below works without it.</p></noscript>
+ <div class="line-lab" hidden>
+  <div class="current-pattern">
+   <div class="hex-editor"><div id="line-buttons" class="line-buttons" role="group" aria-label="Change the six lines, starting at the bottom"></div><div class="trigram-labels"><p><span>Upper trigram</span><strong id="upper-name">Water</strong><small id="upper-chinese">Kǎn 坎</small></p><p><span>Lower trigram</span><strong id="lower-name">Fire</strong><small id="lower-chinese">Lí 離</small></p></div></div>
+   <div class="pattern-reading" aria-live="polite" aria-atomic="true"><h3 id="pattern-title">Water over Fire</h3><p id="pattern-note"></p></div>
+   <div class="presets" role="group" aria-label="Explore four examples"><button type="button" data-pattern="63">All yang</button><button type="button" data-pattern="0">All yin</button><button type="button" data-pattern="21">After completion</button><button type="button" data-pattern="42">Before completion</button></div>
+  </div>
+  <div class="pattern-map"><h3>All sixty-four</h3><p class="map-instruction">Each square is a different hexagram<br><strong id="grid-selection">Water over Fire</strong></p><div id="pattern-grid" class="pattern-grid" role="group" aria-label="All sixty-four hexagram patterns. Use arrow keys to move and Enter or Space to select."></div><p class="map-caption">This grid groups the figures by their upper and lower trigrams. It is a map of combinations; the book follows a different sequence.</p></div>
+ </div>
+ <div class="trigram-key" aria-label="The eight trigrams" id="trigram-key"></div>
+ <div class="consultation"><h3>The lines can move</h3><div><p>In a consultation, a person forms a hexagram through a procedure such as counting yarrow stalks or tossing three coins six times. The numbers also identify <em>changing lines</em>, which turn into their opposites. A solid line becomes broken; a broken line becomes solid. When lines change, a second hexagram takes shape.</p><p>The reader then consults the book’s statements about the figures and their lines. Different traditions have different rules for choosing and interpreting those passages. The controls above let you explore the structure; an actual consultation starts with a question. <a class="ref" href="#source-hayek" aria-label="Source for casting and changing lines">[4]</a> <a class="ref" href="#source-buckingham" aria-label="Source for the structure of the text">[7]</a></p></div></div>
+</section>
+
+<section class="history" id="history" aria-labelledby="history-title"><div class="wrap">
+ <h2 id="history-title">A short historical trail</h2>
+ <div class="timeline">
+  <article><p class="date">Early<br>China<span>First millennium BCE</span></p><h3>An oracle takes shape</h3><p>The core text, called the <em>Zhouyi</em>, took shape during the first millennium BCE. Much of its language belongs to an unfamiliar world of sacrifice, marriage alliances, and warfare. Scholars disagree about the dates of particular layers. Later accounts attributed the diagrams to the culture hero Fuxi and the texts to ancient sages. Those origin stories helped give the book its authority. <a class="ref" href="#source-origins" aria-label="Source for the Zhouyi’s formation">[1]</a></p></article>
+  <article><p class="date">Han<br><span>206 BCE–220 CE</span></p><h3>The oracle becomes a classic</h3><p>Later writings called the “Ten Wings” explained the figures and developed their philosophical possibilities. By the Han dynasty, the book held a place among the Confucian classics. Scholars connected its lines with broader systems of correspondences, including the calendar. The same figures could help someone read an omen or describe how the world changes. <a class="ref" href="#source-hon" aria-label="Source for the Ten Wings and canonization">[2]</a> <a class="ref" href="#source-hayek" aria-label="Source for calendrical correspondences">[4]</a></p></article>
+  <article><p class="date">Song<br><span>960–1279 CE</span></p><h3>How should a ruler act?</h3><p>During the Song dynasty, scholars read the <em>Changes</em> amid arguments about government and reform. Cheng Yi, who briefly taught an emperor and later suffered political persecution, worked on a commentary that joined interpretation to questions of public life. An old oracle could provide a language for debating the responsibilities of people in power. Printing carried the text and its commentaries to new readers. <a class="ref" href="#source-politics" aria-label="Source for Song political readings">[3]</a> <a class="ref" href="#source-print" aria-label="Source for the Song printed edition">[8]</a></p></article>
+ </div>
+ <div class="old-book"><figure><button class="image-button" type="button" data-zoom="assets/song-edition.jpg" aria-label="Enlarge the Song-dynasty page"><img src="assets/song-edition.jpg" width="1299" height="2148" loading="lazy" alt="A page of the Zhouyi with the six solid lines of Qian, large text, smaller commentary, and red collectors’ seals"><span class="image-hint">Look closer</span></button><figcaption><em>Zhouyi</em> with commentary, Southern Song edition, 1127–1279<br>National Central Library, Taipei · Public domain via Wikimedia Commons</figcaption></figure>
+ <div class="book-reading"><h3>A book inside a book</h3><p>Find the six solid lines near the top. That is <em>Qián</em>, the first hexagram in the received sequence. The large characters give the old text; smaller characters crowd around it with explanations. Centuries of reading are visible on one page.</p><p>The opening line describes a hidden dragon and advises against acting. Farther up the hexagram, a dragon flies in the sky. A line’s position matters. The same strength can be premature at one moment and appropriate at another. <a class="ref" href="#source-hon" aria-label="Source for the dragon and line positions">[2]</a></p><p class="book-detail">The red impressions are collectors’ seals, part of the later life of this particular copy.</p></div></div>
+</div></section>
+
+<section class="detours wrap" aria-labelledby="detours-title"><h2 id="detours-title">Look a little closer…</h2>
+ <div class="detour-grid">
+ <article><div class="detour-art earth-art" aria-hidden="true"><span>☷</span><small>EARTH / A POT / A CART</small></div><h3>A trigram can also be a cooking pot</h3><p>The images attached to a trigram multiply. In the <em>Shuogua</em>, one of the commentaries, <em>Kūn</em> is associated with earth, a cooking vessel, a large cart, and much else. The figures gave readers many ways to connect a pattern to a situation. Context made some associations useful and others less so. <a class="ref" href="#source-buckingham" aria-label="Source for Kun’s associations">[7]</a></p></article>
+ <article><div class="detour-art binary-art" aria-hidden="true"><span>☰ ☷</span><small>111 / 000</small></div><h3>Leibniz saw zeros and ones</h3><p>In 1701, the Jesuit Joachim Bouvet sent Gottfried Wilhelm Leibniz a hexagram diagram from a tradition associated with the Chinese thinker Shao Yong. Bouvet recognized a match with the binary arithmetic Leibniz had sent him. Leibniz had already developed his arithmetic; the diagram gave him a startling parallel. He claimed to have recovered the figures’ lost meaning, even though Chinese scholars had been interpreting them for centuries. <a class="ref" href="#source-leibniz" aria-label="Source for Leibniz’s account">[5]</a> <a class="ref" href="#source-ryan" aria-label="Source for Shao Yong and binary arithmetic">[6]</a></p></article>
+ <article><a class="guardian-picture" href="/mamori-honzon/" aria-label="Explore Mamori Honzon"><img src="/mamori-honzon/assets/lotus.svg" width="1200" height="1200" loading="lazy" alt="The eight Buddhist guardians arranged in a vermilion and white lotus"></a><h3>The trigrams acquire guardians</h3><p>In early modern Japan, printed divination manuals placed Buddhist figures alongside the eight trigrams. Some techniques worked from a person’s birth year and the calendar. They shared a symbolic vocabulary with the <em>I Ching</em>, while following a different procedure from casting stalks or coins. This is the world behind the <a href="/mamori-honzon/">Mamori Honzon guardian chart</a>. <a class="ref" href="#source-hayek" aria-label="Source for Japanese trigram divination">[4]</a></p></article>
+ </div>
+</section>
+
+<section class="sources wrap" id="sources" aria-label="Sources and further reading">
+ <details><summary>Sources and image credits</summary><ol class="source-list">
+ <li id="source-origins">Edward L. Shaughnessy, <a href="https://www.degruyterbrill.com/document/isbn/9789004513945/html"><em>The Origin and Early Development of the Zhou Changes</em></a> (Brill, 2022), especially chapters 1 and 9. On the layered early text, dating debates, and the imagery of its line statements.</li>
+ <li id="source-hon">Tze-ki Hon, <a href="https://plato.stanford.edu/entries/chinese-change/">“Chinese Philosophy of Change (Yijing)”</a>, <em>Stanford Encyclopedia of Philosophy</em>, revised 2023. A freely available introduction, with <a href="https://plato.stanford.edu/entries/chinese-change/appendix.html">diagrams and hexagram names</a>. English renderings vary between translations.</li>
+ <li id="source-politics">Tze-ki Hon, <em>The Yijing and Chinese Politics: Classical Commentary and Literati Activism in the Northern Song Period, 960–1127</em> (SUNY Press, 2005), introduction, especially pp. 10–11. On commentary and debates about government.</li>
+ <li id="source-hayek">Matthias Hayek, <a href="https://nirc.nanzan-u.ac.jp/journal/6/article/1342/pdf/download">“The Eight Trigrams and Their Changes: An Inquiry into Japanese Early Modern Divination”</a>, <em>Japanese Journal of Religious Studies</em> 38/2 (2011), 329–368, especially 331–341. On casting, calendrical techniques, and Japanese printed manuals.</li>
+ <li id="source-leibniz">Gottfried Wilhelm Leibniz, <a href="https://leibniz-translations.com/binary">“Explanation of Binary Arithmetic”</a> (1703), translated by Lloyd Strickland. This is Leibniz’s account of the correspondence and of what he thought the figures meant.</li>
+ <li id="source-ryan">James A. Ryan, <a href="https://www.jstor.org/stable/1399337">“Leibniz’ Binary System and Shao Yong’s Yijing”</a>, <em>Philosophy East and West</em> 46/1 (1996), 59–90. On the different intellectual settings of the diagram and binary arithmetic.</li>
+ <li id="source-buckingham">Will Buckingham, <a href="https://doi.org/10.1080/14790726.2011.630090">“Storytelling the Yijing: Tales and Reflections on a Chinese Literature Machine”</a>, <em>New Writing</em> 9/2 (2012), 135–146, especially 136–139. On the structure of the text, changing lines, and the trigrams’ many associations.</li>
+ <li id="source-print"><em lang="zh-Hant">纂圖互註周易</em>, Southern Song edition printed in Jianyang, National Central Library, Taipei. <a href="https://catalog.digitalarchives.tw/item/00/08/73/99.html">Collection record</a>; <a href="https://commons.wikimedia.org/wiki/File:I_Ching_Song_Dynasty_print.jpg">public-domain image and provenance</a>. Shown without alteration. The hexagram diagrams on this page are newly drawn; the lotus diagram links to its <a href="/mamori-honzon/#sources">sources and credits</a>.</li>
+ </ol></details>
+ <div class="related"><h2>More like this</h2><a href="/mamori-honzon/">Mamori Honzon<br><em>Your Buddhist guardian for a lifetime</em><span class="related-arrow" aria-hidden="true"> ↗</span></a></div>
+</section>
+</main>
+<a class="back-to-top" href="#top" aria-label="Back to the top">↑</a>
+<dialog id="image-dialog" aria-labelledby="dialog-title"><div class="dialog-bar"><h2 id="dialog-title">A Song-dynasty edition of the Zhouyi</h2><button id="close-dialog" type="button">Close</button></div><div class="dialog-image"><img src="assets/song-edition.jpg" alt="The full historical page showing Qian and its commentary" width="1299" height="2148"></div><p id="zoom-caption">National Central Library, Taipei · Southern Song, 1127–1279 · Public domain via Wikimedia Commons</p></dialog>
+</body></html>

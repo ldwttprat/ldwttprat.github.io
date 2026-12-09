@@ -29,3 +29,6 @@ dialog{border:0;padding:0;width:min(1250px,96vw);max-height:94svh;background:#ff
 @media(max-width:700px){.intro h2{font-size:clamp(3.6rem,13.8vw,5.6rem);max-width:10ch}.selector-hint{display:block;margin:12px 0 0;font-size:1rem}.history-intro{font-size:1.05rem}.timeline article>p:not(.date){font-size:1rem}.related{display:block}.related h2{margin-bottom:24px}.related>a{font-size:2rem}.back-to-top{width:42px;height:42px;font-size:1.05rem}.glyph-figure .big-glyph{height:200px}}
 @media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
 @media print{.back-to-top{display:none}}
+
+.related>a+a{grid-column:2}
+@media(max-width:700px){.related>a{display:block}.related>a+a{margin-top:28px}}
