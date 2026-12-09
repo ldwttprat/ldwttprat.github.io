@@ -220,23 +220,6 @@ function showChangingExample() {
 document.getElementById('change-example').addEventListener('click', () => { changed = !changed; showChangingExample(); });
 showChangingExample();
 
-const dialog = document.getElementById('image-dialog');
-const opener = document.querySelector('[data-zoom]');
-opener.addEventListener('click', () => { dialog.showModal(); document.body.style.overflow = 'hidden'; });
-document.getElementById('close-dialog').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-dialog.addEventListener('close', () => { document.body.style.overflow = ''; opener.focus(); });
-
-function revealSource(hash) {
-  if (!hash.startsWith('#source-')) return;
-  const item = document.getElementById(hash.slice(1));
-  if (!item) return;
-  item.closest('details').open = true;
-  requestAnimationFrame(() => item.scrollIntoView({block:'center'}));
-}
-document.querySelectorAll('a.ref').forEach(link => link.addEventListener('click', () => revealSource(link.hash)));
-window.addEventListener('hashchange', () => revealSource(location.hash));
-revealSource(location.hash);
 const topButton = document.querySelector('.back-to-top');
 function updateTopButton() { topButton.classList.toggle('on', document.querySelector('.hero').getBoundingClientRect().bottom < 90); }
 window.addEventListener('scroll', updateTopButton, {passive:true});
