@@ -16,7 +16,7 @@ const notes = {
   21:'Jìjì 既濟, hexagram 63, often translated as “After Completion.” Water above, fire below. Even an apparently settled arrangement can change.',
   42:'Wèijì 未濟, hexagram 64, often translated as “Before Completion.” Fire above, water below. The received sequence ends here, with things still unfinished.'
 };
-let pattern = 21;
+let pattern = 63;
 const lineButtons = [];
 const patternButtons = [];
 const grid = document.getElementById('pattern-grid');
@@ -69,12 +69,6 @@ grid.addEventListener('keydown', event => {
   patternButtons[next].focus();
 });
 
-trigrams.forEach(trigram => {
-  const item = document.createElement('div');
-  item.innerHTML = `${lineSvg(trigram.bits, 3)}<strong>${trigram.name}</strong><small>${trigram.chinese}</small>`;
-  document.getElementById('trigram-key').append(item);
-});
-
 const presets = [...document.querySelectorAll('.presets button')];
 presets.forEach(button => button.addEventListener('click', () => showPattern(Number(button.dataset.pattern))));
 
@@ -88,7 +82,8 @@ function showPattern(value) {
   document.getElementById('lower-chinese').textContent = lower.chinese;
   document.getElementById('pattern-title').textContent = `${upper.name} over ${lower.name}`;
   document.getElementById('grid-selection').textContent = `${upper.name} over ${lower.name}`;
-  document.getElementById('pattern-note').textContent = notes[value] || 'These two trigrams form one of the book’s sixty-four hexagrams. Each has its own name, a statement about the whole figure, and statements for its individual lines.';
+  document.getElementById('pattern-note').textContent = notes[value] || '';
+  document.getElementById('pattern-note').hidden = !notes[value];
   lineButtons.forEach((button, index) => {
     const solid = Boolean(value & (1 << index));
     button.setAttribute('aria-label', `Line ${index + 1}${index === 0 ? ', bottom' : index === 5 ? ', top' : ''}, ${solid ? 'yang, solid' : 'yin, broken'}. Change to ${solid ? 'yin' : 'yang'}`);
@@ -104,6 +99,129 @@ function showPattern(value) {
 }
 showPattern(pattern);
 document.querySelector('.line-lab').hidden = false;
+
+// A black-and-white introduction to the two forms.
+const polarities = {
+  yin: {name:'Yin 陰', traits:'Shade · coolness · rest · receptivity', text:'Yin names the shady, cooler, more receptive side of a relationship. In the Changes, it is represented by a broken line.'},
+  yang: {name:'Yang 陽', traits:'Light · warmth · movement · activity', text:'Yang names the sunny, warmer, more active side of a relationship. In the Changes, it is represented by a solid line.'}
+};
+function showPolarity(name) {
+  const item = polarities[name];
+  document.getElementById('polarity-name').textContent = item.name;
+  document.getElementById('polarity-traits').textContent = item.traits;
+  document.getElementById('polarity-description').textContent = item.text;
+  document.getElementById('polarity-line').classList.toggle('broken', name === 'yin');
+  document.querySelectorAll('[data-polarity]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.polarity === name)));
+}
+document.querySelectorAll('[data-polarity]').forEach(button => {
+  button.addEventListener('click', () => showPolarity(button.dataset.polarity));
+  button.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); showPolarity(button.dataset.polarity); }
+  });
+});
+
+const taijiMark = '<circle cx="50" cy="50" r="49" fill="#000"/><path d="M50 1 A49 49 0 0 1 50 99 A24.5 24.5 0 0 1 50 50 A24.5 24.5 0 0 0 50 1Z" fill="#fff"/><circle cx="50" cy="25.5" r="7" fill="#fff"/><circle cx="50" cy="74.5" r="7" fill="#000"/><circle cx="50" cy="50" r="49" fill="none" stroke="#000"/>';
+const stages = [
+  ['One whole','Taiji names the whole before yin and yang are distinguished. The black-and-white symbol pictures their relationship within it.'],
+  ['Two forms','One solid line, one broken line. These are the two possibilities from which every pattern is built.'],
+  ['Four images','Add a line above each of the first two. Each branches into two possibilities, making four. These can picture the seasons: growing yang in spring, full yang in summer, growing yin in autumn, and full yin in winter.'],
+  ['Eight trigrams','Add another line and four becomes eight. Each three-line figure is a trigram. The eight are associated with images of the natural world, from heaven and earth to water and fire.'],
+  ['Sixteen patterns','Add a fourth line. Each of the eight trigrams can take a solid or a broken line above it, producing sixteen patterns. In each pair, the lower three lines stay the same.'],
+  ['Thirty-two patterns','A fifth line doubles the possibilities again. Sixteen becomes thirty-two. Each pair differs only in the new line at the top.'],
+  ['Sixty-four hexagrams','A sixth line brings us to sixty-four. Each figure is now a hexagram: two trigrams stacked together. Eight possible lower trigrams times eight possible upper trigrams gives the same total.']
+];
+function orderedPatterns(count) {
+  let values = [0];
+  for (let level = 0; level < count; level++) values = values.flatMap(value => [value | (1 << level), value]);
+  return values;
+}
+function smallPattern(bits, count, colorTop = false) {
+  let content = '';
+  for (let line = 0; line < count; line++) {
+    const y = (count - 1 - line) * 10;
+    const color = colorTop && line === count - 1 ? '#e34234' : '#000';
+    content += `<g fill="${color}">` + (bits & (1 << line)
+      ? `<rect x="0" y="${y}" width="48" height="6"/>`
+      : `<rect x="0" y="${y}" width="20" height="6"/><rect x="28" y="${y}" width="20" height="6"/>`) + '</g>';
+  }
+  return `<svg viewBox="0 0 48 ${count * 10 - 4}" aria-hidden="true">${content}</svg>`;
+}
+function branchingTree(count) {
+  let content = `<g transform="translate(465,5) scale(.7)">${taijiMark}</g>`;
+  for (let row = 1; row <= count; row++) {
+    const values = orderedPatterns(row);
+    const y = 110 + (row - 1) * 125;
+    values.forEach((value, index) => {
+      const x = (index + .5) * 1000 / values.length;
+      const parentX = (Math.floor(index / 2) + .5) * 1000 / (values.length / 2);
+      const parentY = row === 1 ? 75 : 110 + (row - 2) * 125 + (row - 1) * 15;
+      content += `<path d="M${parentX} ${parentY}V${y - 28}H${x}V${y - 9}" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="2"/>`;
+      for (let line = 0; line < row; line++) {
+        const lineY = y + (row - 1 - line) * 15;
+        const color = row === count && line === row - 1 ? '#e34234' : '#000';
+        content += value & (1 << line)
+          ? `<rect x="${x - 37}" y="${lineY}" width="74" height="9" fill="${color}"/>`
+          : `<path d="M${x - 37} ${lineY}h31v9h-31z M${x + 6} ${lineY}h31v9h-31z" fill="${color}"/>`;
+      }
+    });
+  }
+  return `<svg class="branch-tree" viewBox="0 0 1000 ${110 + count * 125}" aria-hidden="true">${content}</svg>`;
+}
+let stage = 0;
+function showStage(value) {
+  stage = value;
+  document.getElementById('stage-title').textContent = stages[value][0];
+  document.getElementById('stage-description').textContent = stages[value][1];
+  document.querySelectorAll('[data-stage]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.stage) === value)));
+  const diagram = document.getElementById('unfold-diagram');
+  const key = document.getElementById('stage-key');
+  key.innerHTML = '';
+  if (value === 0) diagram.innerHTML = `<svg class="one-whole" viewBox="0 0 100 100">${taijiMark}</svg>`;
+  else if (value <= 3) diagram.innerHTML = branchingTree(value);
+  else {
+    const patterns = orderedPatterns(value);
+    diagram.innerHTML = '<div class="doubling-grid">' + Array.from({length:patterns.length / 2},(_, index) => `<div class="branch-pair">${smallPattern(patterns[index * 2],value,true)}${smallPattern(patterns[index * 2 + 1],value,true)}</div>`).join('') + '</div>';
+  }
+  if (value === 2) {
+    key.innerHTML = '<div class="season-key">' + [[3,'Summer','Old yang'],[1,'Autumn','Young yin'],[2,'Spring','Young yang'],[0,'Winter','Old yin']].map(([bits,season,name]) => `<div>${smallPattern(bits,2)}<strong>${season}</strong><span>${name}</span></div>`).join('') + '</div>';
+  }
+  if (value === 3) key.innerHTML = '<div class="trigram-key">' + trigrams.map(t => `<div>${smallPattern(t.bits,3)}<strong>${t.name}</strong><small>${t.chinese}</small></div>`).join('') + '</div>';
+  document.getElementById('previous-stage').disabled = value === 0;
+  document.getElementById('next-stage').hidden = value === 6;
+  document.getElementById('next-stage').textContent = value === 0 ? 'Show the two forms' : 'Add a line';
+  document.getElementById('explore-patterns').hidden = value !== 6;
+}
+document.querySelectorAll('[data-stage]').forEach(button => button.addEventListener('click', () => showStage(Number(button.dataset.stage))));
+document.getElementById('previous-stage').addEventListener('click', () => showStage(Math.max(0,stage - 1)));
+document.getElementById('next-stage').addEventListener('click', () => {
+  showStage(Math.min(6,stage + 1));
+  if (stage === 6) document.getElementById('explore-patterns').focus();
+});
+showStage(0);
+
+let changed = false;
+function showChangingExample() {
+  const bits = changed ? 33 : 13; // Lai’s 55 (Feng) becomes 27 (Yi).
+  let content = '';
+  for (let line = 0; line < 6; line++) {
+    const y = 20 + (5 - line) * 46;
+    const color = [2,3,5].includes(line) ? '#e34234' : '#000';
+    content += `<text x="12" y="${y + 13}" font-family="monospace" font-size="13" fill="#555">${line + 1}</text>`;
+    content += bits & (1 << line)
+      ? `<rect x="44" y="${y}" width="240" height="17" fill="${color}"/>`
+      : `<path d="M44 ${y}h100v17H44z M184 ${y}h100v17H184z" fill="${color}"/>`;
+  }
+  const title = changed ? '27 · Nourishment' : '55 · Abundance';
+  document.getElementById('change-diagram').innerHTML = `<svg viewBox="0 0 300 285" aria-hidden="true">${content}</svg>`;
+  document.getElementById('change-diagram').setAttribute('aria-label',`${title}. Lines 3, 4, and 6 ${changed ? 'have changed' : 'are changing'}.`);
+  document.getElementById('change-title').textContent = title;
+  document.getElementById('change-description').textContent = changed ? 'Lines 3 and 4 have become yin; line 6 has become yang. The other lines have stayed the same.' : 'The vermilion lines are changing. The other three stay as they are.';
+  const button = document.getElementById('change-example');
+  button.textContent = changed ? 'Show the original' : 'Show the change';
+  button.setAttribute('aria-pressed',String(changed));
+}
+document.getElementById('change-example').addEventListener('click', () => { changed = !changed; showChangingExample(); });
+showChangingExample();
 
 const dialog = document.getElementById('image-dialog');
 const opener = document.querySelector('[data-zoom]');
