@@ -1,11 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
 <title id="title">Toh seal</title>
-<desc id="desc">The character 戸, door, in a vermilion square seal</desc>
-<defs><mask id="wear"><rect width="100" height="100" fill="white"/><path d="M4 28l5-1-1 3-4 1zM39 4l3 1-1 3-3-1zM89 66l5-1 1 3-5 1zM61 91l2-4 2 4zM25 47l3-1-1 2zM69 21l2 1-1 2z" fill="black"/></mask></defs>
+<desc id="desc">The character 戸, door, in a round vermilion seal with uneven ink</desc>
+<defs>
+  <mask id="wear">
+    <rect width="100" height="100" fill="white"/>
+    <g fill="black">
+      <path d="M23 10l3-1 1 2-3 1zM57 4l3 1-1 2-2-1zM87 22l3 2-2 2-1-2zM94 61l2-1 1 4-2 1zM71 90l3-1 1 2-3 2zM11 70l3 1-1 2-2-1zM4 40l3-1 1 2-3 1zM31 90l2 1-1 2-2-1z"/>
+      <path d="M39 24l3-1 1 1-3 1zM62 23l2-1 1 2-2 1zM44 37l4-1-1 2-3 1zM70 42l2-1 1 3-2 1zM43 56l3-1 1 1-3 1zM26 70l2 1-2 2-1-1z"/>
+      <circle cx="19" cy="17" r=".65"/><circle cx="81" cy="82" r=".8"/>
+      <circle cx="59" cy="58" r=".65"/><circle cx="34" cy="47" r=".65"/>
+    </g>
+  </mask>
+</defs>
 <g fill="#e34234" mask="url(#wear)">
-<path fill-rule="evenodd" d="M10 5L47 4 89 6Q95 6 95 13L96 48 94 89Q94 95 87 95L48 96 10 94Q5 94 5 87L4 48 5 12Q5 6 10 5ZM12 12L11 48 12 86Q12 88 15 88L48 89 85 88Q88 88 88 85L89 48 88 15Q88 13 85 13L48 11Z"/>
-<path d="M23 23L76 21 78 28 24 30Z"/>
-<path d="M29 36L77 35 78 60 69 61 69 44 29 45Z"/>
-<path d="M30 54L74 53 73 62 29 63Z"/>
-<path d="M27 37L36 38 35 56Q34 73 22 82L16 76Q27 65 27 52Z"/>
-</g></svg>
+  <path fill-rule="evenodd" d="M50 4C63 3 76 9 84 19C94 29 98 43 96 55C95 70 87 83 75 90C63 97 48 98 35 94C21 90 10 80 6 67C1 53 3 38 9 26C17 12 33 4 50 4ZM50 8C36 7 21 15 13 28C6 40 6 54 10 66C14 78 24 87 36 90C49 94 62 93 73 87C85 80 92 69 92 55C94 42 90 30 81 22C73 12 62 8 50 8Z"/>
+  <path d="M27 25C40 25 54 22 68 23L73 24Q76 26 72 28C57 27 42 30 28 30Q25 28 27 25Z"/>
+  <path d="M33 37C44 37 58 34 71 35Q75 36 75 40L74 57Q74 61 70 61L67 59C70 53 70 47 69 41C57 40 45 42 34 42Q31 40 33 37Z"/>
+  <path d="M34 54C45 56 58 53 70 54L72 58C61 60 47 61 33 59Z"/>
+  <path d="M32 38Q35 36 38 39C38 53 36 66 29 76L23 82Q20 83 19 79C29 70 32 59 32 47Z"/>
+</g>
+</svg>
