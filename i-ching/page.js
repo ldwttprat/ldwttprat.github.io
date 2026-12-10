@@ -142,10 +142,12 @@ function smallPattern(bits, count, colorTop = false) {
 }
 function branchingTree(count) {
   const width = 1280;
+  const firstRowY = 84;
+  const rowGap = 64;
   let content = `<g transform="translate(${width / 2 - 30},0) scale(.6)">${taijiMark}</g>`;
   for (let row = 1; row <= count; row++) {
     const values = orderedPatterns(row);
-    const y = 90 + (row - 1) * 90;
+    const y = firstRowY + (row - 1) * rowGap;
     const spacing = width / values.length;
     const barWidth = Math.min(64, spacing * .72);
     const step = row <= 3 ? 10 : 6;
@@ -153,7 +155,7 @@ function branchingTree(count) {
       const x = (index + .5) * spacing;
       const parentX = (Math.floor(index / 2) + .5) * width / (values.length / 2);
       const parentStep = row - 1 <= 3 ? 10 : 6;
-      const parentY = row === 1 ? 60 : 90 + (row - 2) * 90 + (row - 2) * parentStep + 5;
+      const parentY = row === 1 ? 60 : firstRowY + (row - 2) * rowGap + (row - 2) * parentStep + 5;
       content += `<path d="M${parentX} ${parentY}V${y - 22}H${x}V${y - 7}" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="1.5"/>`;
       let figure = '';
       for (let line = 0; line < row; line++) {
@@ -167,7 +169,7 @@ function branchingTree(count) {
       content += `<g data-tree-row="${row}" data-tree-pattern="${value}">${figure}</g>`;
     });
   }
-  return `<svg class="branch-tree" viewBox="0 0 ${width} ${90 + (count - 1) * 90 + 45}" aria-hidden="true">${content}</svg>`;
+  return `<svg class="branch-tree" viewBox="0 0 ${width} ${firstRowY + (count - 1) * rowGap + 45}" aria-hidden="true">${content}</svg>`;
 }
 let stage = 0;
 function showStage(value) {
