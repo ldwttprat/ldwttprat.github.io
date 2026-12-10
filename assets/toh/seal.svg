@@ -1,22 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
 <title id="title">Toh seal</title>
-<desc id="desc">The character 戸, door, in a round vermilion seal with uneven ink</desc>
+<desc id="desc">The character 戸, door, in a round vermilion seal with worn, grainy ink and softly broken edges</desc>
 <defs>
-  <mask id="wear">
-    <rect width="100" height="100" fill="white"/>
+  <filter id="paper-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="23"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncR type="linear" slope="5" intercept="-1.6"/>
+      <feFuncG type="linear" slope="5" intercept="-1.6"/>
+      <feFuncB type="linear" slope="5" intercept="-1.6"/>
+      <feFuncA type="table" tableValues="1 1"/>
+    </feComponentTransfer>
+  </filter>
+  <filter id="ink-pressure" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".075" numOctaves="2" seed="8"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncR type="linear" slope="4" intercept="-1"/>
+      <feFuncG type="linear" slope="4" intercept="-1"/>
+      <feFuncB type="linear" slope="4" intercept="-1"/>
+      <feFuncA type="table" tableValues="1 1"/>
+    </feComponentTransfer>
+  </filter>
+  <filter id="rough-edge" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".38" numOctaves="2" seed="17" result="edge"/>
+    <feDisplacementMap in="SourceGraphic" in2="edge" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <mask id="pressure" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100" style="mask-type:luminance">
+    <rect width="100" height="100" filter="url(#ink-pressure)"/>
+  </mask>
+  <mask id="wear" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100" style="mask-type:luminance">
+    <rect width="100" height="100" filter="url(#paper-grain)"/>
     <g fill="black">
-      <path d="M23 10l3-1 1 2-3 1zM57 4l3 1-1 2-2-1zM87 22l3 2-2 2-1-2zM94 61l2-1 1 4-2 1zM71 90l3-1 1 2-3 2zM11 70l3 1-1 2-2-1zM4 40l3-1 1 2-3 1zM31 90l2 1-1 2-2-1z"/>
-      <path d="M39 24l3-1 1 1-3 1zM62 23l2-1 1 2-2 1zM44 37l4-1-1 2-3 1zM70 42l2-1 1 3-2 1zM43 56l3-1 1 1-3 1zM26 70l2 1-2 2-1-1z"/>
-      <circle cx="19" cy="17" r=".65"/><circle cx="81" cy="82" r=".8"/>
-      <circle cx="59" cy="58" r=".65"/><circle cx="34" cy="47" r=".65"/>
+      <path d="M39 25q2-2 4-1l1 1-3 1-2 1zM58 25q2-1 3 0l-1 2-3-1zM47 36q2-1 4 0l-2 2-3-1zM68 40q2-1 3 1l-1 2-2-1zM43 56q2-2 4-1l-1 2-2 1zM24 72q2-2 3 0l-2 2-1-1z"/>
+      <ellipse cx="25" cy="10" rx="2.3" ry=".8" transform="rotate(-25 25 10)"/>
+      <ellipse cx="61" cy="6" rx="2" ry=".9"/>
+      <ellipse cx="91" cy="30" rx="1" ry="2.4" transform="rotate(-25 91 30)"/>
+      <ellipse cx="93" cy="61" rx="1.2" ry="2.7"/>
+      <ellipse cx="69" cy="91" rx="2.1" ry=".7" transform="rotate(-20 69 91)"/>
+      <ellipse cx="10" cy="71" rx="1.5" ry=".8"/>
+      <ellipse cx="5" cy="42" rx=".8" ry="2"/>
     </g>
   </mask>
 </defs>
-<g fill="#e34234" mask="url(#wear)">
+<g mask="url(#wear)"><g mask="url(#pressure)"><g fill="#e34234" filter="url(#rough-edge)">
   <path fill-rule="evenodd" d="M50 4C63 3 76 9 84 19C94 29 98 43 96 55C95 70 87 83 75 90C63 97 48 98 35 94C21 90 10 80 6 67C1 53 3 38 9 26C17 12 33 4 50 4ZM50 8C36 7 21 15 13 28C6 40 6 54 10 66C14 78 24 87 36 90C49 94 62 93 73 87C85 80 92 69 92 55C94 42 90 30 81 22C73 12 62 8 50 8Z"/>
   <path d="M27 25C40 25 54 22 68 23L73 24Q76 26 72 28C57 27 42 30 28 30Q25 28 27 25Z"/>
   <path d="M33 37C44 37 58 34 71 35Q75 36 75 40L74 57Q74 61 70 61L67 59C70 53 70 47 69 41C57 40 45 42 34 42Q31 40 33 37Z"/>
   <path d="M34 54C45 56 58 53 70 54L72 58C61 60 47 61 33 59Z"/>
   <path d="M32 38Q35 36 38 39C38 53 36 66 29 76L23 82Q20 83 19 79C29 70 32 59 32 47Z"/>
-</g>
+</g></g></g>
 </svg>
