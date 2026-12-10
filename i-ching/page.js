@@ -41,9 +41,9 @@ trigrams.forEach(upper => trigrams.forEach(lower => {
   button.type = 'button';
   button.className = 'pattern-choice';
   button.dataset.pattern = value;
-  button.setAttribute('aria-label', `${upper.name} over ${lower.name}, ${hexagramReadings[value].number}, ${hexagramReadings[value].name}`);
+  button.setAttribute('aria-label', `${upper.name} over ${lower.name}, ${hexagramReadings[value].number}, ${hexagramReadings[value].name}, ${hexagramReadings[value].chinese}`);
   button.title = `${upper.name} over ${lower.name}`;
-  button.innerHTML = lineSvg(value);
+  button.innerHTML = lineSvg(value) + `<span lang="zh-Hant">${hexagramReadings[value].chinese}</span>`;
   button.addEventListener('click', () => showPattern(value));
   grid.append(button);
   patternButtons.push(button);
@@ -75,7 +75,7 @@ function showPattern(value) {
   document.getElementById('lower-name').textContent = lower.name;
   document.getElementById('lower-chinese').textContent = lower.chinese;
   const reading = hexagramReadings[value];
-  document.getElementById('pattern-title').textContent = `${reading.number} · ${reading.name}`;
+  document.getElementById('pattern-title').innerHTML = `${reading.number} · ${reading.name} <span class="hex-name" lang="zh-Hant">${reading.chinese}</span>`;
   document.getElementById('grid-selection').textContent = `${upper.name} over ${lower.name}`;
   document.getElementById('pattern-note').textContent = reading.reading;
   lineButtons.forEach((button, index) => {
@@ -208,7 +208,7 @@ function showChangingExample() {
       ? `<rect x="44" y="${y}" width="240" height="17" fill="${color}"/>`
       : `<path d="M44 ${y}h100v17H44z M184 ${y}h100v17H184z" fill="${color}"/>`;
   }
-  const title = changed ? '57 · The Gentle' : '53 · Development';
+  const title = changed ? '57 · The Gentle 巽' : '53 · Development 漸';
   document.getElementById('change-diagram').innerHTML = `<svg viewBox="0 0 300 285" aria-hidden="true">${content}</svg>`;
   document.getElementById('change-diagram').setAttribute('aria-label',`${title}. Line 2 ${changed ? 'has changed from yin to yang' : 'is changing from yin to yang'}.`);
   document.getElementById('change-title').textContent = title;
