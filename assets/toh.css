@@ -1,0 +1,22 @@
+/* Toh: Doorways into Asian religions */
+.toh-brand{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;text-align:left;letter-spacing:0;font-family:var(--sans,'Avenir Next',Arial,sans-serif);line-height:1.2}
+.toh-brand img{display:block;width:40px;height:40px;flex:none;transform:rotate(-2deg)}
+.toh-brand strong{display:block;font:900 1.4rem/1.05 var(--sans,'Avenir Next',Arial,sans-serif);letter-spacing:-.03em}
+.toh-brand small{display:block;margin-top:5px;font:400 .75rem/1.35 var(--sans,'Avenir Next',Arial,sans-serif);letter-spacing:0}
+.toh-brand:hover strong{text-decoration:underline;text-decoration-color:#e34234;text-underline-offset:4px}
+.toh-brand:focus-visible{outline:2px solid #e34234;outline-offset:6px}
+.toh-hero-meta{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px 36px;border-top:1px solid #fff5;padding-top:18px;margin-top:20px;position:relative;z-index:2}
+.toh-hero-meta .hero-byline{border:0;padding:0;margin:0;gap:24px;flex-wrap:wrap}
+.hero>.toh-brand{margin-top:24px;align-self:flex-start;position:relative;z-index:2}
+.toh-series{scroll-margin-top:85px}
+.toh-series .toh-series-heading{display:flex;align-items:center;gap:16px;max-width:none;letter-spacing:0;align-self:start;margin:0}
+.toh-series-heading img{display:block;width:56px;height:56px;flex:none;transform:rotate(-2deg)}
+.toh-series-heading strong{display:block;font:900 2.2rem/1.1 var(--sans,'Avenir Next',Arial,sans-serif);letter-spacing:-.04em}
+.toh-series-heading small{display:block;font:400 .9rem/1.4 var(--sans,'Avenir Next',Arial,sans-serif);letter-spacing:0;margin-top:6px}
+.pov .toh-brand{margin:4px 0 14px;gap:9px;color:var(--ink)}
+.pov .toh-brand img{width:28px;height:28px}
+.pov .toh-brand strong{font-size:.95rem}
+.pov .toh-brand small{font-size:.7rem;margin-top:3px}
+.pov .toh-thumb{background:#000}
+.pov .toh-thumb img{padding:14px;background:#000}
+@media(max-width:700px){.toh-hero-meta{flex-direction:column;align-items:flex-start;margin-top:0;gap:18px}.toh-hero-meta .hero-byline{justify-content:flex-start;gap:18px}.toh-series .toh-series-heading{margin-bottom:26px}.hero>.toh-brand{margin-top:20px}.toh-series-heading img{width:48px;height:48px}.toh-series-heading strong{font-size:2rem}}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+<title id="title">Toh seal</title>
+<desc id="desc">The character 戸, door, in a vermilion square seal</desc>
+<defs><mask id="wear"><rect width="100" height="100" fill="white"/><path d="M4 28l5-1-1 3-4 1zM39 4l3 1-1 3-3-1zM89 66l5-1 1 3-5 1zM61 91l2-4 2 4zM25 47l3-1-1 2zM69 21l2 1-1 2z" fill="black"/></mask></defs>
+<g fill="#e34234" mask="url(#wear)">
+<path fill-rule="evenodd" d="M10 5L47 4 89 6Q95 6 95 13L96 48 94 89Q94 95 87 95L48 96 10 94Q5 94 5 87L4 48 5 12Q5 6 10 5ZM12 12L11 48 12 86Q12 88 15 88L48 89 85 88Q88 88 88 85L89 48 88 15Q88 13 85 13L48 11Z"/>
+<path d="M23 23L76 21 78 28 24 30Z"/>
+<path d="M29 36L77 35 78 60 69 61 69 44 29 45Z"/>
+<path d="M30 54L74 53 73 62 29 63Z"/>
+<path d="M27 37L36 38 35 56Q34 73 22 82L16 76Q27 65 27 52Z"/>
+</g></svg>
