@@ -1,53 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
-<title id="title">Toh seal</title>
-<desc id="desc">The character 戸, door, in a round vermilion seal with worn, grainy ink and softly broken edges</desc>
+<title id="title">Toh mark</title>
+<desc id="desc">A bold vermilion 戸 with a curled upper stroke and a stonewashed coral texture</desc>
 <defs>
-  <filter id="paper-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="23"/>
+  <g id="mark">
+    <path d="M18 28L64 23C80 21 86 15 80 10C76 6 69 9 70 14C71 17 75 17 77 14C80 20 73 24 67 20C57 13 64 1 77 2C90 2 97 14 90 24C85 32 74 35 64 35L19 39Z"/>
+    <path d="M29 46L79 41L80 70L70 72L69 52L30 56Z"/>
+    <path d="M28 67L74 62L75 73L26 77Z"/>
+    <path d="M25 47L36 46C36 66 30 83 18 96L9 89C20 76 26 62 25 47Z"/>
+  </g>
+  <filter id="wash" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".095" numOctaves="3" seed="11"/>
     <feColorMatrix type="saturate" values="0"/>
     <feComponentTransfer>
-      <feFuncR type="linear" slope="5" intercept="-1.6"/>
-      <feFuncG type="linear" slope="5" intercept="-1.6"/>
-      <feFuncB type="linear" slope="5" intercept="-1.6"/>
+      <feFuncR type="linear" slope="5" intercept="-2"/>
+      <feFuncG type="linear" slope="5" intercept="-2"/>
+      <feFuncB type="linear" slope="5" intercept="-2"/>
       <feFuncA type="table" tableValues="1 1"/>
     </feComponentTransfer>
   </filter>
-  <filter id="ink-pressure" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency=".075" numOctaves="2" seed="8"/>
+  <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="2" seed="23"/>
     <feColorMatrix type="saturate" values="0"/>
     <feComponentTransfer>
-      <feFuncR type="linear" slope="4" intercept="-1"/>
-      <feFuncG type="linear" slope="4" intercept="-1"/>
-      <feFuncB type="linear" slope="4" intercept="-1"/>
+      <feFuncR type="linear" slope="6" intercept="-2.8"/>
+      <feFuncG type="linear" slope="6" intercept="-2.8"/>
+      <feFuncB type="linear" slope="6" intercept="-2.8"/>
       <feFuncA type="table" tableValues="1 1"/>
     </feComponentTransfer>
   </filter>
-  <filter id="rough-edge" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
-    <feTurbulence type="fractalNoise" baseFrequency=".38" numOctaves="2" seed="17" result="edge"/>
-    <feDisplacementMap in="SourceGraphic" in2="edge" scale="1.7" xChannelSelector="R" yChannelSelector="G"/>
-  </filter>
-  <mask id="pressure" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100" style="mask-type:luminance">
-    <rect width="100" height="100" filter="url(#ink-pressure)"/>
-  </mask>
-  <mask id="wear" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100" style="mask-type:luminance">
-    <rect width="100" height="100" filter="url(#paper-grain)"/>
-    <g fill="black">
-      <path d="M39 25q2-2 4-1l1 1-3 1-2 1zM58 25q2-1 3 0l-1 2-3-1zM47 36q2-1 4 0l-2 2-3-1zM68 40q2-1 3 1l-1 2-2-1zM43 56q2-2 4-1l-1 2-2 1zM24 72q2-2 3 0l-2 2-1-1z"/>
-      <ellipse cx="25" cy="10" rx="2.3" ry=".8" transform="rotate(-25 25 10)"/>
-      <ellipse cx="61" cy="6" rx="2" ry=".9"/>
-      <ellipse cx="91" cy="30" rx="1" ry="2.4" transform="rotate(-25 91 30)"/>
-      <ellipse cx="93" cy="61" rx="1.2" ry="2.7"/>
-      <ellipse cx="69" cy="91" rx="2.1" ry=".7" transform="rotate(-20 69 91)"/>
-      <ellipse cx="10" cy="71" rx="1.5" ry=".8"/>
-      <ellipse cx="5" cy="42" rx=".8" ry="2"/>
-    </g>
-  </mask>
+  <mask id="stonewash" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100" style="mask-type:luminance"><rect width="100" height="100" filter="url(#wash)"/></mask>
+  <mask id="speckle" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100" style="mask-type:luminance"><rect width="100" height="100" filter="url(#grain)"/></mask>
 </defs>
-<g mask="url(#wear)"><g mask="url(#pressure)"><g fill="#e34234" filter="url(#rough-edge)">
-  <path fill-rule="evenodd" d="M50 4C63 3 76 9 84 19C94 29 98 43 96 55C95 70 87 83 75 90C63 97 48 98 35 94C21 90 10 80 6 67C1 53 3 38 9 26C17 12 33 4 50 4ZM50 8C36 7 21 15 13 28C6 40 6 54 10 66C14 78 24 87 36 90C49 94 62 93 73 87C85 80 92 69 92 55C94 42 90 30 81 22C73 12 62 8 50 8Z"/>
-  <path d="M27 25C40 25 54 22 68 23L73 24Q76 26 72 28C57 27 42 30 28 30Q25 28 27 25Z"/>
-  <path d="M33 37C44 37 58 34 71 35Q75 36 75 40L74 57Q74 61 70 61L67 59C70 53 70 47 69 41C57 40 45 42 34 42Q31 40 33 37Z"/>
-  <path d="M34 54C45 56 58 53 70 54L72 58C61 60 47 61 33 59Z"/>
-  <path d="M32 38Q35 36 38 39C38 53 36 66 29 76L23 82Q20 83 19 79C29 70 32 59 32 47Z"/>
-</g></g></g>
+<use href="#mark" fill="#e34234"/>
+<use href="#mark" fill="#f49b88" mask="url(#stonewash)" opacity=".8"/>
+<use href="#mark" fill="#ffb5a3" mask="url(#speckle)" opacity=".48"/>
 </svg>
