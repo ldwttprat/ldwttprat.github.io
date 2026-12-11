@@ -16,18 +16,21 @@
 <meta name="description" content="I bring people and ideas together through research and storytelling. Talks, moderation, and program organization.">
 <link rel="icon" href="/assets/img/favicon.ico">
 <style>
-:root{--paper:#FCFBF8;--ink:#211E1A;--muted:#6E675C;--accent:#E60415;--line:#DDD7CC;--wash:#F5F1EA}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Charter,'Iowan Old Style',Georgia,serif;font-size:16.5px;line-height:1.8}img{max-width:100%;display:block}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.shell{max-width:1140px;margin:0 auto;padding:0 24px}.site-head{border-bottom:1px solid var(--line)}.site-head .shell{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:22px}.wordmark{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}.site-nav{display:flex;flex-wrap:wrap;gap:4px 22px}.site-nav a{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;padding:2px 0}.site-nav a:hover{color:var(--accent)}.site-nav a[aria-current]{color:var(--accent);font-weight:600;box-shadow:0 2px 0 var(--accent)}
+:root{--paper:#fff;--ink:#000;--muted:#444;--accent:#e34234;--line:#0003;--wash:#f1f1f1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16.5px;line-height:1.8}img{max-width:100%;display:block}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.shell{max-width:1140px;margin:0 auto;padding:0 24px}.site-head{border-bottom:1px solid var(--line)}.site-head .shell{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:22px}.wordmark{font-family:var(--sans);font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}.site-nav{display:flex;flex-wrap:wrap;gap:4px 22px}.site-nav a{font-family:var(--sans);font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;padding:2px 0}.site-nav a:hover{color:var(--accent)}.site-nav a[aria-current]{color:var(--accent);font-weight:600;box-shadow:0 2px 0 var(--accent)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .hero{margin:0}.hero img{width:100%;aspect-ratio:3/2;max-height:760px;object-fit:cover;object-position:center 55%}.hero figcaption{max-width:1140px;margin:12px auto 0;padding:0 24px}
-figcaption{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-size:.84rem;line-height:1.6;color:var(--muted)}
+figcaption{font-family:var(--sans);font-size:.84rem;line-height:1.6;color:var(--muted)}
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 26px;margin:36px 0 42px}.gallery figure{margin:0;min-width:0}.gallery figure>img,.gallery figure>a>img{width:100%;aspect-ratio:16/10;object-fit:cover}.gallery figcaption{margin-top:11px}.gallery .epic img{aspect-ratio:1477/830;object-fit:contain}.gallery .room img{aspect-ratio:1477/830;object-fit:cover}.gallery .feedback img{object-fit:contain;background:var(--wash)}
 .clip video,.clip iframe{width:100%;aspect-ratio:16/10;display:block;border:0;background:#111}.clip .yt{position:relative;display:block;width:100%;padding:0;border:0;background:#111;cursor:pointer}.clip .yt img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.clip .yt::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.500z'/%3E%3C/svg%3E") center/34px no-repeat}
-.page-links{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-size:.86rem;margin:0 0 48px}.site-foot{border-top:1px solid var(--line)}.site-foot .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-top:26px;padding-bottom:34px;font-size:.84rem;color:var(--muted)}.foot-hanko{width:24px;vertical-align:-7px;margin-right:8px}.site-foot a{color:var(--muted)}.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Avenir Next',Avenir,sans-serif;font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(33,30,26,.14);z-index:20}.to-top:hover{background:var(--accent);color:var(--paper)}
+.page-links{font-family:var(--sans);font-size:.86rem;margin:0 0 48px}.site-foot{border-top:1px solid var(--line)}.site-foot .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-top:26px;padding-bottom:34px;font-size:.84rem;color:var(--muted)}.foot-hanko{width:24px;vertical-align:-7px;margin-right:8px}.site-foot a{color:var(--muted)}.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.14);z-index:20}.to-top:hover{background:var(--accent);color:var(--paper)}
 @media(max-width:680px){.gallery{grid-template-columns:1fr;gap:30px;margin-top:28px}.hero figcaption{font-size:.77rem}}
 .gallery img[src$="spk-panel-mic.jpg"]{object-position:center 15%}.gallery img[src$="spk-slide-meaning.jpg"]{object-fit:contain;background:#111}.gallery .epfl img{object-position:right center}</style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-theme.css?v=20261211">
 <script src="/assets/site-header.js?v=20261202" defer></script>
 </head>
 <body>
@@ -43,6 +46,7 @@ figcaption{font-family:'Avenir Next',Avenir,Arial,sans-serif;font-size:.84rem;li
 <a href="/translation/">Translation</a>
 <a href="/teaching/">Teaching</a>
 <a href="/press/">Press</a>
+<a href="/media-kit/">Media Kit</a>
 </nav>
 </div>
 </header>

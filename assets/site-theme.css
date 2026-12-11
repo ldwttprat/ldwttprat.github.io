@@ -1,0 +1,62 @@
+/* Site theme for the standard pages: the palette and type of the Toh series
+   (/mamori-honzon/style.css). White paper, black ink, one vermilion, a black top bar.
+   Each page links this file last, after its own <style> and site-header.css, so the
+   rules here decide the look; a page's own <style> keeps its layout.
+   The CV links it with media="screen" so its print rules (the CV PDF) stay as they are. */
+@font-face{font-family:Plex;src:url('/mamori-honzon/assets/ibm-plex-mono-regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url('/mamori-honzon/assets/ibm-plex-mono-bold.woff2') format('woff2');font-weight:700;font-display:swap}
+:root{--paper:#fff;--ink:#000;--muted:#444;--accent:#e34234;--red:#e34234;--red-link:#b52c21;--line:#0003;--wash:#f1f1f1;
+--serif:'Source Serif 4',Charter,Georgia,'Hiragino Mincho ProN','Yu Mincho',serif;--sans:Archivo,'Helvetica Neue',Arial,sans-serif;--mono:Plex,ui-monospace,monospace}
+
+/* base */
+body{background:var(--paper);color:var(--ink);font:400 18px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
+::selection{background:var(--red);color:#000}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--red-link)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:4px;border-radius:0}
+
+/* black bar, as on the Toh pages */
+.site-head{background:#000;color:#fff;border-bottom:1px solid #fff4}
+.site-head .shell{align-items:center;padding-top:17px;padding-bottom:17px}
+.wordmark,.site-nav a{font-family:var(--sans);font-weight:500;font-size:.85rem;line-height:1.4;letter-spacing:0;color:#fff}
+.wordmark:hover,.site-nav a:hover{color:#ff8e83}
+.site-nav a[aria-current]{color:#ff8e83;font-weight:500;text-decoration:none;box-shadow:0 2px 0 var(--red)}
+
+/* footer and back-to-top */
+.site-foot{border-top:1px solid var(--line)}
+.site-foot .shell{font:400 .78rem/1.5 var(--mono);color:var(--ink)}
+.site-foot a{color:var(--ink);text-decoration:none}
+.site-foot a:hover{color:var(--red-link);text-decoration:underline}
+.to-top{background:var(--paper);border:1.5px solid var(--ink);color:var(--ink);font-family:var(--sans);box-shadow:none}
+.to-top:hover{background:var(--ink);color:var(--paper)}
+
+/* labels and titles */
+.kicker{font:400 .78rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+/* where the label is the page's only title (Media kit, POVs, Press) it is set as the title */
+.intro>.kicker:first-child:not(:has(+ h1)){font:900 clamp(2.4rem,5vw,4.4rem)/1.04 var(--sans);letter-spacing:-.045em;text-transform:none;max-width:none;margin:0 0 24px}
+.intro h1,.display,.shell>h1{font:900 clamp(1.9rem,3.6vw,3rem)/1.06 var(--sans);letter-spacing:-.04em}
+.intro h1 strong{font-weight:inherit}
+.feature h2,.print-feature h2,.outro h2,.index h2{font:900 clamp(1.5rem,2.4vw,2rem)/1.1 var(--sans);letter-spacing:-.035em}
+.pov h2,.project h2,.recent h2{font:900 1.35rem/1.14 var(--sans);letter-spacing:-.025em}
+.courses h3{font:700 1.05rem/1.3 var(--sans);letter-spacing:-.015em}
+figcaption{font:400 .78rem/1.65 var(--mono);letter-spacing:0;color:var(--ink)}
+
+/* blocks: no tinted panels, a black rule instead */
+.feature,.recent .feature{background:none;padding:44px 0 0;border-top:1px solid var(--ink)}
+.vlabel{top:44px;right:0;color:var(--red);opacity:1}
+.feature.rev .vlabel{left:0;right:auto}
+@media(min-width:861px){.feature:has(.vlabel){padding-right:52px}.feature.rev:has(.vlabel){padding-right:0;padding-left:52px}}
+.project{background:none;padding:0}
+.print-feature{border-color:var(--ink)}
+.pov{border-top:1px solid var(--ink)}
+.pov .meta,.courses .inst{font:400 .72rem/1.6 var(--mono);letter-spacing:0;color:var(--ink)}
+.pov .meta a{color:inherit}
+.facts{border-color:var(--ink)}
+.facts .num{font:900 2rem/1.1 var(--sans);letter-spacing:-.04em}
+.facts .lbl{font:400 .72rem/1.5 var(--mono);letter-spacing:.08em;color:var(--ink)}
+.index ol{border-top:1px solid var(--ink)}
+.index .yr{font:700 .78rem/2.1 var(--mono);color:var(--red-link)}
+.jpquote cite{font:400 .78rem/1.6 var(--mono)}
+
+/* bio: text panels over the photographs */
+.panel.overlay .txt,.map-wrap .txt,.story-stack .txt{background:rgba(255,255,255,.94);box-shadow:none;font-size:18px;line-height:1.65}

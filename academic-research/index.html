@@ -7,15 +7,15 @@
 <link rel="icon" href="/assets/img/favicon.ico">
 <style>
 :root{
-  --paper:#FCFBF8;
-  --ink:#211E1A;
-  --muted:#6E675C;
-  --accent:#E60415;
-  --line:#DDD7CC;
-  --wash:#F5F1EA;
+  --paper:#fff;
+  --ink:#000;
+  --muted:#444;
+  --accent:#e34234;
+  --line:#0003;
+  --wash:#f1f1f1;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:Charter,'Bitstream Charter','Iowan Old Style',Georgia,'Hiragino Mincho ProN','Yu Mincho',serif;font-size:16.5px;line-height:1.8}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16.5px;line-height:1.8}
 img{max-width:100%;display:block}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
@@ -23,28 +23,28 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .jp{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
 .site-head{border-bottom:1px solid var(--line)}
 .site-head .shell{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:22px}
-.wordmark{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}
+.wordmark{font-family:var(--sans);font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}
 .site-nav{display:flex;flex-wrap:wrap;gap:4px 22px}
-.site-nav a{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;padding:2px 0}
+.site-nav a{font-family:var(--sans);font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;padding:2px 0}
 .site-nav a:hover{color:var(--accent)}
 .site-nav a[aria-current]{color:var(--accent);font-weight:600;box-shadow:0 2px 0 var(--accent)}
-.kicker{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.kicker{font-family:var(--sans);font-weight:600;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
 /* hero */
 .hero{margin:0}
 .hero img{width:100%;max-height:620px;object-fit:cover;object-position:center 56%}
 /* intro mottos */
 .intro{padding:56px 0 6px;max-width:820px}
-.intro h1{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:clamp(1.4rem,3.4vw,2.1rem);line-height:1.35;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.intro h1{font-family:var(--sans);font-weight:600;font-size:clamp(1.4rem,3.4vw,2.1rem);line-height:1.35;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
 .intro .world-line{font-style:italic;font-size:1.12rem;color:var(--muted);margin:18px 0 0;max-width:44em}
-.motto-sub{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:500;font-size:1.05rem;color:var(--muted);margin:0}
+.motto-sub{font-family:var(--sans);font-weight:500;font-size:1.05rem;color:var(--muted);margin:0}
 /* research area blocks */
 .feature{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:center;background:var(--wash);padding:40px;margin:56px 0}
 .feature figure{margin:0}
 .feature img{width:100%;object-fit:cover}
-.tile-links{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:.9rem;line-height:2}
-.feature h2{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:1.4rem;line-height:1.3;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}
+.tile-links{font-family:var(--sans);font-weight:600;font-size:.9rem;line-height:2}
+.feature h2{font-family:var(--sans);font-weight:600;font-size:1.4rem;line-height:1.3;letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance}
 .feature p{margin:0 0 18px;max-width:560px}
-.feature a.more{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:.92rem}
+.feature a.more{font-family:var(--sans);font-weight:600;font-size:.92rem}
 .feature.rev figure{order:2}
 .feature.rev .vlabel{right:auto;left:-14px}
 .vlabel{position:absolute;top:40px;right:-14px;writing-mode:vertical-rl;font-size:1.5rem;letter-spacing:.35em;color:var(--accent);opacity:.55}
@@ -52,7 +52,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .outro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center;border-top:1px solid var(--line);padding:56px 4px 72px;margin:64px 0 0}
 .outro figure{margin:0}
 .outro img{width:100%;border:1px solid var(--line)}
-.outro h2{font-family:'Avenir Next',Avenir,'Helvetica Neue','Segoe UI',sans-serif;font-weight:600;font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.45;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.outro h2{font-family:var(--sans);font-weight:600;font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.45;letter-spacing:-.01em;margin:0;text-wrap:balance}
 .site-foot{border-top:1px solid var(--line)}
 .site-foot .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-top:26px;padding-bottom:34px;font-size:.84rem;color:var(--muted)}
 .foot-hanko{width:24px;vertical-align:-7px;margin-right:8px}
@@ -63,10 +63,13 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
   .vlabel{display:none}
   .outro{grid-template-columns:1fr;gap:28px}
 }
-.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Avenir Next',Avenir,sans-serif;font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(33,30,26,.14);z-index:20}
+.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.14);z-index:20}
 .to-top:hover{background:var(--accent);color:var(--paper)}
 </style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-theme.css?v=20261211">
 <script src="/assets/site-header.js?v=20261202" defer></script>
 </head>
 <body>
@@ -83,6 +86,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
       <a href="/translation/">Translation</a>
       <a href="/teaching/">Teaching</a>
       <a href="/press/">Press</a>
+      <a href="/media-kit/">Media Kit</a>
     </nav>
   </div>
 </header>

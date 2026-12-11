@@ -66,6 +66,29 @@ footer.updated{ margin-top:3rem; padding-top:1rem; border-top:1px solid var(--ru
 .to-top:hover{background:var(--accent);color:var(--paper)}
 </style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet" media="screen">
+<link rel="stylesheet" href="/assets/site-theme.css?v=20261211" media="screen">
+<style media="screen">
+/* Screen look only (Toh palette and type). The print rules above make the CV PDF and are unchanged. */
+:root,:root[data-theme="light"]{--bg:#fff;--paper:#fff;--ink:#000;--muted:#444;--rule:#0003;--line:#0003;--accent:#b52c21;--accent-soft:#b52c21;--red-link:#b52c21}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--paper:#000;--ink:#fff;--muted:#ccc;--rule:#fff5;--line:#fff5;--accent:#ff8e83;--accent-soft:#ff8e83;--red-link:#ff8e83}}
+:root[data-theme="dark"]{--bg:#000;--paper:#000;--ink:#fff;--muted:#ccc;--rule:#fff5;--line:#fff5;--accent:#ff8e83;--accent-soft:#ff8e83;--red-link:#ff8e83}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--serif)}
+header.masthead{border-bottom:5px solid var(--red)}
+h1{font:900 clamp(1.9rem,5vw,2.6rem)/1.02 var(--sans);letter-spacing:-.03em}
+h1 .cred{font-weight:500;letter-spacing:0;color:var(--muted)}
+.contact{font:400 .78rem/1.6 var(--mono);color:var(--ink)}
+nav.toc{font-family:var(--mono)}
+nav.toc a{letter-spacing:.06em;color:var(--ink)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--red-link)}
+h2{font:900 1.05rem/1.2 var(--sans);letter-spacing:.01em;border-bottom:1px solid var(--ink)}
+a{color:var(--ink);text-decoration-color:var(--muted)}
+a:hover{color:var(--red-link);text-decoration-color:currentColor}
+.cv-actions a.btn{font:600 .78rem/1.4 var(--sans);letter-spacing:.04em;color:var(--ink);border:1.5px solid var(--ink)}
+.cv-actions a.btn:hover{background:var(--ink);color:var(--bg)}
+footer.updated{font:400 .72rem/1.5 var(--mono);letter-spacing:.06em;color:var(--ink)}
+</style>
 <script src="/assets/site-header.js?v=20261202" defer></script>
 </head>
 <body>
@@ -81,6 +104,7 @@ footer.updated{ margin-top:3rem; padding-top:1rem; border-top:1px solid var(--ru
 <a href="/translation/">Translation</a>
 <a href="/teaching/">Teaching</a>
 <a href="/press/">Press</a>
+<a href="/media-kit/">Media Kit</a>
 </nav>
 </div>
 </header>

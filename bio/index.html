@@ -14,35 +14,32 @@
 <meta property="og:image:height" content="627">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Windswept Wyoming to Paris by way of Japan: sacred mountains, classical texts, and the gap between lofty ideals and how people actually live.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="icon" href="/assets/img/favicon.ico">
 <style>
 :root{
-  --paper:#FCFBF8;
-  --ink:#211E1A;
-  --muted:#6E675C;
-  --accent:#E60415;
+  --paper:#fff;
+  --ink:#000;
+  --muted:#444;
+  --accent:#e34234;
   --navy:#2C3B5A;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Charter,'Iowan Old Style',Georgia,'Hiragino Mincho ProN','Yu Mincho',serif;font-size:16.5px;line-height:1.8}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16.5px;line-height:1.8}
 img{max-width:100%;display:block}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 /* overlay header */
 .site-head{position:absolute;top:0;left:0;right:0;z-index:10}
 .site-head .shell{max-width:1220px;margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 28px}
-.wordmark{font-family:'Archivo','Avenir Next','Helvetica Neue',sans-serif;font-weight:600;font-size:.98rem;color:var(--ink);text-decoration:none}
+.wordmark{font-family:var(--sans);font-weight:600;font-size:.98rem;color:var(--ink);text-decoration:none}
 .site-nav{display:flex;flex-wrap:wrap;gap:4px 20px}
-.site-nav a{font-family:'Archivo','Avenir Next','Helvetica Neue',sans-serif;font-weight:500;font-size:.82rem;color:var(--ink);text-decoration:none}
+.site-nav a{font-family:var(--sans);font-weight:500;font-size:.82rem;color:var(--ink);text-decoration:none}
 .site-nav a:hover{color:var(--accent)}
 .site-nav a[aria-current]{text-decoration:underline;text-underline-offset:5px}
 /* full-bleed image panels */
 .panel{min-height:100svh;background-size:cover;background-position:center}
 .panel.overlay{display:flex;align-items:center;justify-content:center;padding:16vh 24px}
-.panel.overlay .txt{max-width:640px;color:var(--ink);background:rgba(252,251,248,.9);padding:36px 40px;box-shadow:0 2px 24px rgba(33,30,26,.08)}
+.panel.overlay .txt{max-width:640px;color:var(--ink);background:rgba(255,255,255,.9);padding:36px 40px;box-shadow:0 2px 24px rgba(0,0,0,.08)}
 .panel.overlay .txt p{margin:0 0 1.5em}
 .panel.overlay .txt p:last-child{margin-bottom:0}
 .img-barn{background-image:url('/assets/img/bio-barn.jpg')}
@@ -52,7 +49,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .story-stack{font-size:0}
 .stack-img{width:100%;display:block}
 .map-wrap{position:relative;font-size:16.5px}
-.map-wrap .txt,.story-stack .txt{max-width:600px;background:rgba(252,251,248,.93);padding:30px 34px;box-shadow:0 2px 24px rgba(33,30,26,.12);font-size:16.5px;line-height:1.8}
+.map-wrap .txt,.story-stack .txt{max-width:600px;background:rgba(255,255,255,.93);padding:30px 34px;box-shadow:0 2px 24px rgba(0,0,0,.12);font-size:16.5px;line-height:1.8}
 .story-stack .txt p{margin:0}
 .story-card{position:absolute;top:0;left:24px;right:24px;margin:0 auto;transform:translateY(-52%);z-index:2}
 .second{position:absolute;right:4%;bottom:6%;max-width:520px}
@@ -61,7 +58,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .places-band{position:relative;padding:64px 24px}
 .places-band::before{content:'';position:absolute;inset:0;background:url('/assets/img/bamboo.jpg') center/cover;opacity:.16;filter:saturate(.6)}
 .places-band .places{position:relative;max-width:660px;margin:0 auto}
-.places-band p{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:300;font-size:1.3rem;line-height:1.6;color:var(--ink);margin:0 0 16px;padding-left:calc(var(--i)*clamp(10px,3vw,34px))}
+.places-band p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.3rem;line-height:1.6;color:var(--ink);margin:0 0 16px;padding-left:calc(var(--i)*clamp(10px,3vw,34px))}
 .places-band p:last-child{margin-bottom:0}
 /* plain text sections */
 .paper-text{display:flex;justify-content:center;padding:120px 24px}
@@ -72,18 +69,21 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .panel.overlay.overlay-left{justify-content:flex-start;padding-left:clamp(24px,6vw,90px)}
 .fav-card{max-width:220px;margin-right:auto;text-align:right}
 .fav-lead{font-size:.92rem;margin:0 0 18px}
-.fav-card .fav{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:300;font-size:1.06rem;line-height:1.55;margin:0 0 10px;padding-right:calc(var(--i)*clamp(4px,1vw,12px))}
+.fav-card .fav{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.06rem;line-height:1.55;margin:0 0 10px;padding-right:calc(var(--i)*clamp(4px,1vw,12px))}
 .fav-card .fav:last-child{margin-bottom:0}
 /* footer */
-.site-foot{border-top:1px solid #DDD7CC}
+.site-foot{border-top:1px solid #0003}
 .site-foot .shell{max-width:1220px;margin:0 auto;padding:26px 24px 34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;font-size:.84rem;color:var(--muted)}
 .foot-hanko{width:24px;vertical-align:-7px;margin-right:8px}
 .site-foot a{color:var(--muted)}
 @media (max-width:640px){.panel{min-height:72svh}.on-aerial{min-height:90svh}}
-.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Avenir Next',Avenir,sans-serif;font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(33,30,26,.14);z-index:20}
+.to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.14);z-index:20}
 .to-top:hover{background:var(--accent);color:var(--paper)}
 </style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-theme.css?v=20261211">
 <script src="/assets/site-header.js?v=20261202" defer></script>
 </head>
 <body>
@@ -100,6 +100,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
       <a href="/translation/">Translation</a>
       <a href="/teaching/">Teaching</a>
       <a href="/press/">Press</a>
+      <a href="/media-kit/">Media Kit</a>
     </nav>
   </div>
 </header>

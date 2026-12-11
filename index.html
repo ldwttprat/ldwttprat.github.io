@@ -15,42 +15,42 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="I bring people and ideas together through research and storytelling.">
 <link rel="icon" href="/assets/img/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#FCFBF8;
-  --ink:#211E1A;
-  --muted:#6E675C;
-  --accent:#E60415;
-  --line:#DDD7CC;
+  --paper:#fff;
+  --ink:#000;
+  --muted:#444;
+  --accent:#e34234;
+  --line:#0003;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Source Serif 4',Charter,'Iowan Old Style',Georgia,serif;font-size:16.5px;line-height:1.8;display:flex;flex-direction:column;min-height:100svh}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16.5px;line-height:1.8;display:flex;flex-direction:column;min-height:100svh}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 .shell{max-width:1220px;margin:0 auto;padding:0 24px;width:100%}
 .site-head{position:relative;z-index:2}
 .site-head .shell{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:22px}
-.wordmark{font-family:'Archivo',sans-serif;font-weight:600;font-size:.98rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.wordmark{font-family:var(--sans);font-weight:600;font-size:.98rem;letter-spacing:.02em;color:var(--ink);text-decoration:none}
 .site-nav{display:flex;flex-wrap:wrap;gap:4px 20px}
-.site-nav a{font-family:'Archivo',sans-serif;font-weight:500;font-size:.8rem;letter-spacing:.04em;color:var(--ink);text-decoration:none}
+.site-nav a{font-family:var(--sans);font-weight:500;font-size:.8rem;letter-spacing:.04em;color:var(--ink);text-decoration:none}
 .site-nav a:hover{color:var(--accent)}
 main{flex:1;display:flex;position:relative}
 main::before{content:'';position:absolute;inset:0;background:url('/assets/img/bamboo.jpg') center/cover no-repeat;opacity:.16;filter:saturate(.55)}
 .cover{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;padding-top:60px;padding-bottom:110px}
-h1{font-family:'Archivo',sans-serif;font-weight:900;font-size:clamp(2.6rem,8.2vw,6.4rem);line-height:.98;letter-spacing:-.02em;text-transform:uppercase;margin:0 0 10px;max-width:12ch}
+h1{font-family:var(--sans);font-weight:900;font-size:clamp(2.6rem,8.2vw,6.4rem);line-height:.98;letter-spacing:-.02em;text-transform:uppercase;margin:0 0 10px;max-width:12ch}
 h1 .cred{display:block;font-weight:600;font-size:clamp(.9rem,1.6vw,1.15rem);letter-spacing:.22em;margin-top:14px;color:var(--muted)}
-.script{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.45;color:var(--ink);max-width:24em;margin:26px 0 0;letter-spacing:.01em}
-.cta{font-family:'Source Serif 4',Georgia,serif;font-weight:400;font-size:1.08rem;margin:38px 0 0}
+.script{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.45;color:var(--ink);max-width:24em;margin:26px 0 0;letter-spacing:.01em}
+.cta{font-family:var(--serif);font-weight:400;font-size:1.08rem;margin:38px 0 0}
 .hanko{position:absolute;right:clamp(24px,6vw,110px);bottom:18vh;width:clamp(72px,9vw,124px);transform:rotate(-3deg)}
 @media (max-width:640px){.hanko{position:static;transform:none;width:64px;margin:34px 0 0}}
 .site-foot{position:relative;z-index:2;border-top:1px solid var(--line)}
-.site-foot .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-top:24px;padding-bottom:30px;font-size:.84rem;color:var(--muted);font-family:'Archivo',sans-serif}
+.site-foot .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px;padding-top:24px;padding-bottom:30px;font-size:.84rem;color:var(--muted);font-family:var(--sans)}
 .site-foot a{color:var(--muted)}
 </style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site-theme.css?v=20261211">
 <script src="/assets/site-header.js?v=20261202" defer></script>
 </head>
 <body>
@@ -67,6 +67,7 @@ h1 .cred{display:block;font-weight:600;font-size:clamp(.9rem,1.6vw,1.15rem);lett
       <a href="/translation/">Translation</a>
       <a href="/teaching/">Teaching</a>
       <a href="/press/">Press</a>
+      <a href="/media-kit/">Media Kit</a>
     </nav>
   </div>
 </header>
