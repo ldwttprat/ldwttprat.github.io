@@ -60,3 +60,7 @@ figcaption{font:400 .78rem/1.65 var(--mono);letter-spacing:0;color:var(--ink)}
 
 /* bio: text panels over the photographs */
 .panel.overlay .txt,.map-wrap .txt,.story-stack .txt{background:rgba(255,255,255,.94);box-shadow:none;font-size:18px;line-height:1.65}
+/* course pages under /teaching/ */
+.inst,.deck-label{font:400 .72rem/1.6 var(--mono);letter-spacing:.04em;color:var(--ink)}
+.band{background:none;padding:40px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.portrait,.deck img,.grid2 img{border-color:var(--line)}

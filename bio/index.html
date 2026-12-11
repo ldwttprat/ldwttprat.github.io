@@ -51,6 +51,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 .map-wrap{position:relative;font-size:16.5px}
 .map-wrap .txt,.story-stack .txt{max-width:600px;background:rgba(255,255,255,.93);padding:30px 34px;box-shadow:0 2px 24px rgba(0,0,0,.12);font-size:16.5px;line-height:1.8}
 .story-stack .txt p{margin:0}
+.story-stack .txt:not(.fav-card) p+p{margin-top:1.5em}
 .story-card{position:absolute;top:0;left:24px;right:24px;margin:0 auto;transform:translateY(-52%);z-index:2}
 .second{position:absolute;right:4%;bottom:6%;max-width:520px}
 @media (max-width:860px){.story-card{position:static;transform:none;margin:-60px 16px 14px}.second{position:static;margin:0}.map-wrap .txt,.story-stack .txt{max-width:none}}
