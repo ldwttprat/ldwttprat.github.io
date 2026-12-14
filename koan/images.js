@@ -28,6 +28,12 @@
     ],
     "ongaku": [
       {
+        "file": "todaiji-scroll",
+        "title": "The eye-opening at Tōdaiji",
+        "source": "Shiba Rinken · Tōdaiji Daibutsu engi, 1536 (detail) · Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Daibutsu_Engi_Emaki_(Todaiji).jpg"
+      },
+      {
         "file": "mondo-cover",
         "title": "Ongaku mondō · 音樂問答",
         "source": "National Archives of Japan · Ministry of Education, 1883",

@@ -104,7 +104,9 @@ h2 .gloss {white-space:nowrap;font:400 clamp(20px,2vw,31px)/1 var(--jp); color:v
 .object img { display:block; width:100%; height:auto; overflow:visible }
 #tuning .object { width:68%; max-width:282px }
 #time .object { width:90%; max-width:366px }
-#ongaku .object { width:80%; max-width:348px }
+#ongaku .object { display:flow-root; width:100% }
+#ongaku .object .gathering { filter:brightness(1.34) saturate(.93) drop-shadow(0 5px 4px #24170e1c) }
+#ongaku .object .book { position:relative; width:80%; max-width:348px; margin:-13.25% auto 0 }
 #tacet .object { width:68%; max-width:287px }
 #record .object { width:80%; max-width:332px }
 #jazz .object { width:90%; max-width:389px }
@@ -128,6 +130,7 @@ h2 .gloss {white-space:nowrap;font:400 clamp(20px,2vw,31px)/1 var(--jp); color:v
  article { grid-template-rows:auto; gap:24px }
  .story,.verse,.illustration {grid-area:auto}
  article .illustration {margin:4px 0 0}
+ #ongaku .illustration {width:100%;max-width:36rem;justify-self:center}
  h2 .gloss {font-size:clamp(17px,4.6vw,24px)}
 }
 #original { color:white; background:#101010; border:none; padding:18px 24px 24px; width:min(100%,1100px); max-width:100vw; max-height:100dvh; font:400 1rem/1.5 var(--sans) }
