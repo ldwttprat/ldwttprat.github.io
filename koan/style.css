@@ -13,9 +13,9 @@ html { scroll-behavior:auto; scroll-padding-top:0 }
 /* The invitation and six equally sized links share one set of rules. */
 details { border:0; padding:0 }
 summary { padding:0 30px 0 0 }
-summary::after { top:50%; transform:translateY(-50%); right:0 }
+summary::after { top:auto; bottom:26px; line-height:1.25; font-size:clamp(1.5rem,2.6vw,2.5rem); right:0 }
 summary:hover, .return:hover { color:var(--red-link) }
-.intro-note > summary { padding-block:22px; font:400 clamp(1.05rem,1.65vw,1.45rem)/1.4 var(--serif) }
+.intro-note > summary { padding-block:clamp(42px,4.6vw,72px) 26px; font:400 clamp(1.5rem,2.6vw,2.5rem)/1.25 var(--serif) }
 .intro-note > summary span { font-variant-caps:small-caps }
 .intro-note > summary span { color:var(--red-link); letter-spacing:.04em; font-weight:600 }
 .opening { max-width:37em; padding-bottom:40px }
@@ -62,9 +62,9 @@ h2 span { font-size:.33em }
   .event { margin-top:0; padding-top:15px }
   .event-name { font-size:1.15rem; margin-bottom:8px }
   .event-details { font-size:clamp(.76rem,3.25vw,.84rem); gap:2px 7px }
-  .intro-note > summary { padding:17px 22px 17px 0; font-size:clamp(.9rem,4.25vw,1.18rem) }
+  .intro-note > summary { padding:34px 20px 21px 0; font-size:clamp(1rem,5vw,1.55rem) }
   .intro-note > summary span { letter-spacing:.015em }
-  .intro-note > summary::after { font-size:1.15rem }
+  .intro-note > summary::after { bottom:21px; font-size:1em }
   #six a { justify-content:center; flex-direction:column; gap:4px; padding:14px 1px 17px; font-size:clamp(1.1rem,5vw,1.55rem); letter-spacing:.025em }
   #six span { font-size:.76rem }
   #six svg { display:none }
@@ -156,3 +156,54 @@ h2 .gloss {white-space:nowrap;font:400 clamp(20px,2vw,31px)/1 var(--jp); color:v
 #original .rights { font-size:.9rem; color:#ddd }
 #original h3 { line-height:1.2; margin-bottom:5px }
 html:has(#original[open]) { overflow:hidden }
+
+/* The floating index appears below the opening, with room for the last footer links. */
+.jump { display:none }
+@media screen {
+  html { scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom)) }
+  .site-links { padding-bottom:calc(100px + env(safe-area-inset-bottom)) }
+  .jump:not([hidden]) {
+    display:flex; align-items:center; position:fixed; z-index:20;
+    bottom:calc(16px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%);
+    background:var(--ink); color:var(--paper); border-radius:32px;
+    padding:4px; box-shadow:0 3px 16px #0003;
+  }
+  .jump a {
+    display:grid; place-items:center; position:relative;
+    width:min(44px,13vw); height:44px; font:500 1rem/1 var(--mono);
+    text-decoration:none; border-radius:50%;
+  }
+  .jump a::before {
+    content:""; z-index:-1; position:absolute; width:min(34px,11vw);
+    aspect-ratio:1; border-radius:50%;
+  }
+  .jump a:hover::before { background:#383838 }
+  .jump a[aria-current]::before { background:var(--red-link) }
+  .jump a:focus-visible { outline:2px solid white; outline-offset:-3px }
+  .jump a:last-child { margin-left:6px }
+  .jump a:last-child::after { content:""; position:absolute; left:-3px; height:20px; border-left:1px solid #fff6 }
+  .jump svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.6 }
+}
+@media(max-width:359px) {
+  .intro-note > summary { letter-spacing:-.02em; padding-right:16px }
+  .intro-note > summary span { letter-spacing:0 }
+}
+@media screen and (max-width:1199px), screen and (max-height:419px) {
+  body:has(.jump:not([hidden]))::after {
+    content:""; position:fixed; inset:auto 0 0; z-index:19; pointer-events:none;
+    height:calc(98px + env(safe-area-inset-bottom));
+    background:linear-gradient(transparent, var(--paper) 32px);
+  }
+}
+@media screen and (min-width:1200px) and (min-height:420px) {
+  .jump:not([hidden]) {
+    flex-direction:column; top:50%; bottom:auto; left:auto;
+    right:max(5px, (100vw - 1530px) / 2); transform:translateY(-50%); padding:3px;
+  }
+  .jump a { width:32px; height:40px; font-size:.9rem }
+  .jump a::before { width:30px }
+  .jump a:last-child { margin:6px 0 0 }
+  .jump a:last-child::after { left:auto; top:-3px; width:18px; height:0; border:0; border-top:1px solid #fff6 }
+  .site-links { padding-bottom:30px }
+  html { scroll-padding-bottom:0 }
+}
