@@ -146,3 +146,37 @@
     if (event.target === dialog) dialog.close();
   };
 })();
+
+// Introduction: the table photograph and the four columns of Yu’s story.
+(() => {
+  const table = document.querySelector('#table-view');
+  const book = document.querySelector('#yu-detail');
+  if (!table?.showModal || !book?.showModal) return;
+
+  document.querySelector('.our-table button').onclick = () => {
+    table.querySelector('img').src = document.querySelector('.our-table img').src;
+    table.showModal();
+  };
+  table.onclick = () => table.close();
+
+  const sheet = book.querySelector('.yu-sheet');
+  const scroll = book.querySelector('.yu-scroll');
+  function magnify(active) {
+    sheet.classList.toggle('large', active);
+    sheet.setAttribute('aria-pressed', String(active));
+    // Center the columns immediately to the right of the fold.
+    scroll.scrollLeft = active ? sheet.offsetWidth * .606 - scroll.clientWidth / 2 : 0;
+    scroll.scrollTop = active ? sheet.offsetHeight * .085 : 0;
+  }
+  sheet.onclick = () => magnify(!sheet.classList.contains('large'));
+  for (const button of document.querySelectorAll('.yu button')) {
+    button.onclick = () => {
+      sheet.querySelector('img').src = document.querySelector('.yu-open img').src;
+      book.showModal();
+      magnify(false);
+    };
+  }
+  book.onclick = event => {
+    if (event.target === book) book.close();
+  };
+})();

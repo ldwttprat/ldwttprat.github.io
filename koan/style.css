@@ -207,3 +207,50 @@ html:has(#original[open]) { overflow:hidden }
   .site-links { padding-bottom:30px }
   html { scroll-padding-bottom:0 }
 }
+
+/* Oxford dinner and the account of Yu Daopo */
+.opening p { text-wrap:pretty }
+@media (min-width:900px) {
+  .opening { max-width:none; display:grid; grid-template-columns:1.55fr 1fr; gap:0 6.5%; align-items:start }
+  .intro-copy { font-size:clamp(18px,1.77vw,24.5px); line-height:1.63 }
+  .intro-images { min-width:0; max-width:460px; margin:0 auto }
+}
+.yu { border-top:4px solid var(--red); border-bottom:1px solid var(--ink); padding:17px 0 20px; min-width:0 }
+.yu h2 { display:flex; align-items:baseline; justify-content:space-between; gap:10px; font:600 clamp(21px,2.1vw,31px)/1.15 var(--serif); letter-spacing:-.03em; margin:0 0 16px }
+.yu h2 span { color:var(--red-link); font:500 .74em/1 var(--jp); letter-spacing:.04em; white-space:nowrap }
+.yu button { padding:0; border:none; background:none; color:inherit }
+.yu .yu-open,.yu-open img { position:relative; display:block; width:100%; height:auto; cursor:zoom-in }
+.yu-mark { position:absolute; top:11.5%; left:51.4%; width:18.4%; height:3px; background:#d52c1a }
+.yu figcaption,.yu-source { font:400 12px/1.5 var(--mono); color:#4a4540; margin:9px 0 0 }
+.yu .yu-show { float:right; color:var(--red-link); margin-left:10px }
+.yu-source { padding-top:14px; border-top:1px solid var(--line); margin-top:17px }
+.yu-source a:hover,.yu-show:hover { text-decoration:underline; color:var(--red-link) }
+.yu .translation { margin-top:21px; font:400 clamp(17px,1.43vw,20px)/1.44 var(--serif) }
+.yu .translation p { margin:0 0 .58em }
+.yu .translation p.song { font-style:italic; padding-left:1.35em; text-indent:-.45em; margin:.7em 0; line-height:1.36 }
+#yu-detail { max-width:96vw; max-height:95dvh; width:fit-content }
+#yu-detail .dialog-bar { gap:20px; padding:10px 14px }
+#yu-detail .yu-sheet { position:relative; width:min(94vw,96svh); display:block; padding:0; border:0; cursor:zoom-in }
+#yu-detail .yu-sheet.large { width:min(1900px,240vw); cursor:zoom-out }
+#yu-detail img { display:block; width:100% }
+#yu-detail .yu-scroll { max-height:83dvh; overflow:auto; max-width:94vw }
+#yu-detail .yu-mark { height:4px }
+@media(max-width:899px) { .yu { margin:26px auto; max-width:490px }.yu h2 { font-size:clamp(20px,5.8vw,28px) } }
+
+.our-table  { max-width:460px; margin:0 auto 34px }
+.our-table button,.our-table img { display:block; width:100%; height:auto; background:none; padding:0; border:none; cursor:zoom-in }
+.our-table figcaption { font:400 12px/1.5 var(--mono); color:#4a4540; margin:9px 0 0; text-wrap:pretty }
+#table-view { width:fit-content; overflow:hidden; max-height:96svh }
+#table-view img { display:block; width:auto; max-height:95svh; max-width:94vw }
+#table-view button { position:absolute; top:10px; right:10px; border:none; border-radius:50%; font:400 28px/1 var(--sans); width:40px; height:40px; background:white; color:black }
+
+@media (max-width:899px) {
+  .opening { margin-inline:auto; display:flex; flex-direction:column }
+  .intro-copy, .intro-images { display:contents }
+  .intro-copy p:first-child { order:1 }
+  .our-table { order:2; margin:0 auto 26px }
+  .intro-copy p:nth-child(2), .intro-copy p:nth-child(3) { order:3 }
+  .yu { order:4; margin-top:6px }
+  .intro-copy p { order:5 }
+}
+html:has(#table-view[open], #yu-detail[open]) { overflow:hidden }
