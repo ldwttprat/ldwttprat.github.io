@@ -2,7 +2,8 @@
 html { scroll-behavior:auto; scroll-padding-top:54px }
 .hero { grid-template-columns:1.12fr 1fr; align-items:center; gap:0; padding-top:18px }
 .hero-type { padding:28px 0 36px }
-.occasion { font:400 .9rem/1.5 var(--mono); letter-spacing:.08em; text-transform:uppercase; margin-bottom:3.1vw }
+.occasion { display:flex; align-items:center; gap:18px; font:400 .9rem/1.5 var(--mono); letter-spacing:.08em; text-transform:uppercase; margin-bottom:3.1vw }
+.occasion span { font-size:clamp(1.7rem,3.2vw,3.5rem); line-height:1.1; letter-spacing:.1em }
 .hero h1 { font-size:min(10.9vw,12rem); letter-spacing:-.022em; text-transform:uppercase; white-space:nowrap; line-height:.95 }
 .hero-deck { font-size:clamp(1.5rem,2.7vw,3rem); margin:1.5vw 0 0 }
 .author { font:500 clamp(1rem,1.4vw,1.375rem)/1.45 var(--sans); margin:14px 0 0 }
