@@ -96,10 +96,10 @@ article { grid-template-rows:auto 1fr auto; row-gap:0; }
 h2 .gloss {white-space:nowrap;font:400 clamp(20px,2vw,31px)/1 var(--jp); color:var(--red-link); letter-spacing:.09em; margin-left:.15em}
 .illustration { grid-area:2/2; margin:clamp(24px,2.4vw,40px) 0 0; break-inside:avoid }
 .illustration figcaption {
-  margin:14px auto 0; text-align:center; text-wrap:balance;
-  color:#585858; font:400 .8125rem/1.6 var(--sans);
+  margin:9px auto 0; text-align:center; text-wrap:balance;
+  color:#626262; font:400 .625rem/1.55 var(--sans);
 }
-.illustration figcaption span { display:block; color:#303030; font:400 .975rem/1.4 var(--serif) }
+.illustration figcaption span { display:block; color:#454545; font:400 .71875rem/1.4 var(--serif) }
 .illustration figcaption a { text-decoration-color:#aaa; white-space:nowrap }
 .illustration figcaption a:hover, .illustration figcaption a:focus-visible { color:var(--red-link); text-decoration-color:currentColor }
 .object { display:block; margin:0 auto; width:70%; cursor:zoom-in }
