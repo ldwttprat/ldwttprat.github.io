@@ -30,20 +30,9 @@ summary:hover, .return:hover { color:var(--red-link) }
 #six span, h2 span, .verse h3 { font:400 .9rem/1.4 var(--mono); letter-spacing:0; color:var(--red-link) }
 article { display:grid; grid-template-columns:1.4fr 1fr; gap:20px 8%; padding:clamp(40px,4.5vw,72px) 0 30px; align-items:start }
 article + article { border-top:1px solid }
-/* Leave room to close the final linked story without moving its heading. */
-@media screen {
-  article:last-of-type:target { min-height:calc(100svh - 72px); align-content:start }
-}
-.story { position:relative; max-width:36em }
-h2 { min-height:44px; padding-right:102px; display:flex; align-items:baseline; gap:.32em; margin-bottom:22px; font:600 clamp(2.8rem,4.8vw,4.8rem)/1 var(--serif); font-variant-caps:small-caps; letter-spacing:.02em }
+.story { max-width:36em }
+h2 { display:flex; align-items:baseline; gap:.32em; margin-bottom:22px; font:600 clamp(2.8rem,4.8vw,4.8rem)/1 var(--serif); font-variant-caps:small-caps; letter-spacing:.02em }
 h2 span { font-size:.33em }
-.more summary { position:absolute; right:0; top:0; font:500 .92rem/24px var(--sans); color:var(--red-link); padding:10px 21px 10px 0 }
-.more summary:hover { text-decoration:underline }
-.more summary::after { font-size:1.05rem }
-.more[open] > summary { margin:0 }
-.story > p { margin-bottom:0 }
-.more[open] > div { padding-top:1.15em }
-.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
 .verse { padding:24px 0 0; border-top:4px solid var(--red); font:400 clamp(1.35rem,2vw,1.85rem)/1.36 var(--serif) }
 .verse h3 { margin:0 0 24px; text-transform:uppercase; letter-spacing:.08em }
 .verse p { margin:0 0 .6em; text-wrap:pretty }
@@ -76,9 +65,8 @@ h2 span { font-size:.33em }
   h2 { font-size:clamp(1.95rem,10.5vw,2.8rem); margin-bottom:14px; line-height:44px }
 }
 @media print {
-  .grooves, #six, .intro-note, .more summary, .return { display:none }
-  .hero, article, .more { display:block; padding:0 }
-  .more::details-content { content-visibility:visible }
+  .grooves, #six, .intro-note, .return { display:none }
+  .hero, article { display:block; padding:0 }
   .hero h1, h2 { font-size:30pt }
   .hero-deck { font-size:18pt }
   .hero-type { padding:0 }
