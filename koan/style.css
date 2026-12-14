@@ -6,24 +6,44 @@ html { scroll-behavior:auto; scroll-padding-top:0 }
 .hero-deck { font-size:clamp(1.5rem,2.7vw,3rem); margin:1.5vw 0 0 }
 .grooves { width:calc(100% + var(--gutter)); max-width:none; display:block }
 .hero-byline { justify-content:space-between }
-#six { border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(6,1fr); gap:1.5vw; padding:22px 0 }
-#six a { text-decoration:none; font:700 clamp(1.1rem,2vw,2rem)/1.3 var(--sans); letter-spacing:-.03em; display:flex; gap:.45em; align-items:baseline; padding:10px 0 }
-#six a::after { content:"+"; font:400 .84em/1 var(--mono); align-self:center }
-#six a[aria-expanded=true] { color:var(--red-link) }
-#six a[aria-expanded=true]::after { content:"−" }
-#six span, h2 span, .verse h3 { font:400 .9rem/1.4 var(--mono); letter-spacing:0; color:var(--red-link) }
-#six a:hover, .return:hover, summary:hover { color:var(--red-link); text-decoration:underline }
+/* The invitation and six equally sized links share one set of rules. */
 details { border:0; padding:0 }
-summary { padding:23px 38px 23px 0; font-size:1.12rem }
-summary span { font:400 .84rem/1.4 var(--mono); text-transform:uppercase; letter-spacing:.06em; margin-right:1.25rem; color:var(--red-link) }
-summary::after { top:50%; transform:translateY(-50%) }
+summary { padding:0 30px 0 0 }
+summary::after { top:50%; transform:translateY(-50%); right:0 }
+summary:hover, .return:hover { color:var(--red-link) }
+.intro-note > summary { padding-block:22px; font:400 clamp(1.05rem,1.65vw,1.45rem)/1.4 var(--serif) }
+.intro-note > summary span { font-variant-caps:small-caps }
+.intro-note > summary span { color:var(--red-link); letter-spacing:.04em; font-weight:600 }
 .opening { max-width:37em; padding-bottom:40px }
-article { display:none; scroll-margin-top:105px }
-article:target { display:grid }
-article { grid-template-columns:1.4fr 1fr; gap:28px 8%; border-top:1px solid; padding:clamp(40px,5vw,74px) 0; align-items:start }
-.story { max-width:36em }
-h2 { display:flex; align-items:baseline; gap:.27em; margin-bottom:30px; letter-spacing:-.035em; font-size:clamp(3rem,5.6vw,5rem) }
-h2 span { font-size:.36em }
+#six { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); grid-auto-rows:1fr; border-top:1px solid; border-bottom:1px solid }
+#six a {
+  display:flex; align-items:center; gap:clamp(12px,1.5vw,26px);
+  padding:clamp(18px,1.8vw,32px) clamp(16px,2.2vw,40px);
+  text-decoration:none; font:600 clamp(1.5rem,2.6vw,2.5rem)/1.12 var(--serif);
+  font-variant-caps:small-caps; letter-spacing:.045em;
+}
+#six a:not(:nth-child(3n+1)) { border-left:1px solid var(--line) }
+#six a:nth-child(n+4) { border-top:1px solid var(--line) }
+#six a:hover, #six a:focus-visible { background:var(--ink); color:var(--paper); outline-offset:-3px }
+#six a:hover span, #six a:focus-visible span { color:#ff8e83 }
+#six svg { margin-left:auto; width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.5 }
+#six span, h2 span, .verse h3 { font:400 .9rem/1.4 var(--mono); letter-spacing:0; color:var(--red-link) }
+article { display:grid; grid-template-columns:1.4fr 1fr; gap:20px 8%; padding:clamp(40px,4.5vw,72px) 0 30px; align-items:start }
+article + article { border-top:1px solid }
+/* Leave room to close the final linked story without moving its heading. */
+@media screen {
+  article:last-of-type:target { min-height:calc(100svh - 72px); align-content:start }
+}
+.story { position:relative; max-width:36em }
+h2 { min-height:44px; padding-right:102px; display:flex; align-items:baseline; gap:.32em; margin-bottom:22px; font:600 clamp(2.8rem,4.8vw,4.8rem)/1 var(--serif); font-variant-caps:small-caps; letter-spacing:.02em }
+h2 span { font-size:.33em }
+.more summary { position:absolute; right:0; top:0; font:500 .92rem/24px var(--sans); color:var(--red-link); padding:10px 21px 10px 0 }
+.more summary:hover { text-decoration:underline }
+.more summary::after { font-size:1.05rem }
+.more[open] > summary { margin:0 }
+.story > p { margin-bottom:0 }
+.more[open] > div { padding-top:1.15em }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
 .verse { padding:24px 0 0; border-top:4px solid var(--red); font:400 clamp(1.35rem,2vw,1.85rem)/1.36 var(--serif) }
 .verse h3 { margin:0 0 24px; text-transform:uppercase; letter-spacing:.08em }
 .verse p { margin:0 0 .6em; text-wrap:pretty }
@@ -33,12 +53,10 @@ h2 span { font-size:.36em }
 .site-links nav { display:flex; flex-wrap:wrap; gap:6px 22px; justify-content:flex-end }
 .site-links a:hover { color:var(--red-link); text-decoration:underline }
 @media(max-width:850px) {
-  #six { grid-template-columns:repeat(3,1fr); gap:0 8px; padding:12px 0 }
-  #six a { min-height:44px; align-items:center }
-  article { scroll-margin-top:114px; grid-template-columns:1fr; gap:32px; padding:32px 0 22px }
-  .verse { max-width:27em; padding-top:16px }
+  article { grid-template-columns:1fr; gap:24px; padding:32px 0 22px }
+  .verse { padding-top:16px }
   .verse h3 { margin-bottom:16px }
-  .story,.verse { justify-self:center; width:100% }
+  .story,.verse,.return { justify-self:center; width:100%; max-width:36rem }
   .site-links { flex-direction:column; gap:12px }
   .site-links nav { justify-content:flex-start }
 }
@@ -49,16 +67,18 @@ h2 span { font-size:.36em }
   .hero-deck { margin:12px 0 0; font-size:clamp(1.4rem,5.8vw,2rem) }
   .grooves { width:82%; justify-self:end; margin:6px calc(-1 * var(--gutter)) 14px 0 }
   .hero-byline { padding-top:13px; flex-wrap:wrap; gap:4px 12px }
-  #six a { font-size:clamp(1rem,4.35vw,1.3rem); gap:.26em }
-  #six span { font-size:.72rem }
-  summary { padding:18px 30px 18px 0; font-size:1.07rem }
-  summary span { display:block; margin:0 0 4px; font-size:.75rem }
-  h2 { margin-bottom:20px }
+  .intro-note > summary { padding:17px 22px 17px 0; font-size:clamp(.9rem,4.25vw,1.18rem) }
+  .intro-note > summary span { letter-spacing:.015em }
+  .intro-note > summary::after { font-size:1.15rem }
+  #six a { justify-content:center; flex-direction:column; gap:4px; padding:14px 1px 17px; font-size:clamp(1.1rem,5vw,1.55rem); letter-spacing:.025em }
+  #six span { font-size:.76rem }
+  #six svg { display:none }
+  h2 { font-size:clamp(1.95rem,10.5vw,2.8rem); margin-bottom:14px; line-height:44px }
 }
-@media(max-width:360px) { #six { grid-template-columns:repeat(2,1fr) } article { scroll-margin-top:158px } }
 @media print {
-  .grooves, #six, details, .return { display:none }
-  .hero, article, article:target { display:block; padding:0 }
+  .grooves, #six, .intro-note, .more summary, .return { display:none }
+  .hero, article, .more { display:block; padding:0 }
+  .more::details-content { content-visibility:visible }
   .hero h1, h2 { font-size:30pt }
   .hero-deck { font-size:18pt }
   .hero-type { padding:0 }
