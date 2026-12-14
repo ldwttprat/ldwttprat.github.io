@@ -3,9 +3,13 @@ html { scroll-behavior:auto; scroll-padding-top:0 }
 .hero { grid-template-columns:1.12fr 1fr; align-items:center; gap:0; padding-top:18px }
 .hero-type { padding:44px 0 36px }
 .hero h1 { font-size:min(10.9vw,12rem); letter-spacing:-.022em; text-transform:uppercase; white-space:nowrap; line-height:.95 }
+.hero h1 span { word-spacing:.09em }
 .hero-deck { font-size:clamp(1.5rem,2.7vw,3rem); margin:1.5vw 0 0 }
 .grooves { width:calc(100% + var(--gutter)); max-width:none; display:block }
-.hero-byline { justify-content:space-between }
+.event { grid-column:1/-1; border-top:1px solid #fff5; margin-top:20px; padding-top:19px }
+.event-name { margin:0 0 7px; font:400 clamp(1.15rem,1.7vw,1.55rem)/1.25 var(--serif); text-wrap:balance }
+.event-details { display:flex; align-items:baseline; flex-wrap:wrap; gap:2px 12px; color:#eee; font:400 .84rem/1.5 var(--mono) }
+.event-details .dot { color:var(--red); font-weight:700; transform:scale(1.65) }
 /* The invitation and six equally sized links share one set of rules. */
 details { border:0; padding:0 }
 summary { padding:0 30px 0 0 }
@@ -55,7 +59,9 @@ h2 span { font-size:.33em }
   .hero h1 { font-size:19.8vw }
   .hero-deck { margin:12px 0 0; font-size:clamp(1.4rem,5.8vw,2rem) }
   .grooves { width:82%; justify-self:end; margin:6px calc(-1 * var(--gutter)) 14px 0 }
-  .hero-byline { padding-top:13px; flex-wrap:wrap; gap:4px 12px }
+  .event { margin-top:0; padding-top:15px }
+  .event-name { font-size:1.15rem; margin-bottom:8px }
+  .event-details { font-size:clamp(.76rem,3.25vw,.84rem); gap:2px 7px }
   .intro-note > summary { padding:17px 22px 17px 0; font-size:clamp(.9rem,4.25vw,1.18rem) }
   .intro-note > summary span { letter-spacing:.015em }
   .intro-note > summary::after { font-size:1.15rem }
@@ -64,7 +70,12 @@ h2 span { font-size:.33em }
   #six svg { display:none }
   h2 { font-size:clamp(1.95rem,10.5vw,2.8rem); margin-bottom:14px; line-height:44px }
 }
+@media(max-width:350px) {
+  .event-details { flex-direction:column }
+  .event-details .dot { display:none }
+}
 @media print {
+  .event-details { color:inherit }
   .grooves, #six, .intro-note, .return { display:none }
   .hero, article { display:block; padding:0 }
   .hero h1, h2 { font-size:30pt }
