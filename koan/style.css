@@ -113,6 +113,19 @@ h2 .gloss {white-space:nowrap;font:400 clamp(20px,2vw,31px)/1 var(--jp); color:v
 #tuning .object img, #ongaku .object img, #tacet .object img, #record .object img {filter:drop-shadow(0 5px 4px #24170e1c)}
 #time .object img { transform:rotate(-1deg) }
 #tacet .object img { transform:rotate(4deg) }
+/* Divide the space between the question and the end of the story.
+   Keep the usual gap above the image even if the story is short. */
+@media screen and (min-width:851px) {
+  :is(#ongaku, #tacet, #jazz) .illustration {
+    display:flex;
+    flex-direction:column;
+    align-self:stretch;
+    margin:0;
+  }
+  :is(#ongaku, #tacet, #jazz) .illustration::before,
+  :is(#ongaku, #tacet, #jazz) .illustration::after { content:""; flex:1 0 0px }
+  :is(#ongaku, #tacet, #jazz) .illustration::before { min-height:clamp(24px,2.4vw,40px) }
+}
 @media(max-width:850px) {
  article { grid-template-rows:auto; gap:24px }
  .story,.verse,.illustration,.return {grid-area:auto}
