@@ -20,7 +20,24 @@
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16.5px;line-height:1.8}img{max-width:100%;display:block}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .shell{max-width:1140px;margin:0 auto;padding:0 24px}.site-head{border-bottom:1px solid var(--line)}.site-head .shell{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 28px;padding-top:26px;padding-bottom:22px}.wordmark{font-family:var(--sans);font-weight:600;font-size:1.05rem;color:var(--ink);text-decoration:none}.site-nav{display:flex;flex-wrap:wrap;gap:4px 22px}.site-nav a{font-family:var(--sans);font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;padding:2px 0}.site-nav a:hover{color:var(--accent)}.site-nav a[aria-current]{color:var(--accent);font-weight:600;box-shadow:0 2px 0 var(--accent)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.hero{margin:0}.hero img{width:100%;aspect-ratio:3/2;max-height:760px;object-fit:cover;object-position:center 55%}.hero figcaption{max-width:1140px;margin:12px auto 0;padding:0 24px}
+.hero{margin:0}
+.stage{position:relative;background:#000}
+.stage img,.stage video{display:block;width:100%;height:min(56.25vw,calc(100svh - var(--site-header-height) - 24px));object-fit:contain}
+.stage img{height:56.25vw;object-fit:cover;object-position:50% 39%}
+.stage [hidden]{display:none}
+.stage button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.stage button:focus-visible{outline-offset:-5px}
+.stage .play{position:absolute;left:max(24px,50% - 546px);bottom:clamp(20px,4vw,48px);display:flex;align-items:center;gap:12px;padding:13px 18px;background:#fff;color:#000;font:700 .95rem/1.3 var(--sans)}
+.play::before{content:"";border-left:13px solid var(--red);border-top:8px solid transparent;border-bottom:8px solid transparent}
+.play time{font:400 .8rem/1 var(--mono)}
+.stage button:is(:hover,:focus-visible) .play{background:#000;color:#fff;box-shadow:0 0 0 1px #fff}
+.hero figcaption{max-width:1140px;margin:16px auto 0;padding:0 24px;display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap}
+.hero .full-talk{font:700 .95rem/1.5 var(--sans);text-decoration-color:var(--red);text-decoration-thickness:2px}
+@media(max-width:680px){
+  .stage img{height:66.67vw;object-position:center}
+  .stage .play{left:12px;bottom:12px;gap:6px;padding:11px 10px;font-size:.84rem}
+  .play time{font-size:.72rem}
+}
 figcaption{font-family:var(--sans);font-size:.84rem;line-height:1.6;color:var(--muted)}
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 26px;margin:36px 0 42px}.gallery figure{margin:0;min-width:0}.gallery figure>img,.gallery figure>a>img{width:100%;aspect-ratio:16/10;object-fit:cover}.gallery figcaption{margin-top:11px}.gallery .epic img{aspect-ratio:1477/830;object-fit:contain}.gallery .room img{aspect-ratio:1477/830;object-fit:cover}.gallery .feedback img{object-fit:contain;background:var(--wash)}
 .clip video,.clip iframe{width:100%;aspect-ratio:16/10;display:block;border:0;background:#111}.clip .yt{position:relative;display:block;width:100%;padding:0;border:0;background:#111;cursor:pointer}.clip .yt img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.clip .yt::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.500z'/%3E%3C/svg%3E") center/34px no-repeat}
@@ -50,8 +67,42 @@ figcaption{font-family:var(--sans);font-size:.84rem;line-height:1.6;color:var(--
 </nav>
 </div>
 </header>
-<figure class="hero"><img src="/assets/img/spk-sma-1522.jpg" width="2000" height="1333" alt="Lindsey speaking on the red-lit stage at Science Meets Art in the Tanks at Tate Modern." fetchpriority="high"><figcaption><a href="https://www.behance.net/gallery/258925489/Science-Meets-Art-What-Else">Science Meets Art</a> · Tate Modern, London · November 2026</figcaption></figure>
-<main class="shell"><h1 class="sr-only">Speaking</h1><div class="gallery">
+<main>
+<h1 class="sr-only">Speaking</h1>
+<figure class="hero" id="face-value">
+  <div class="stage">
+    <img src="/assets/img/spk-sma-1522.jpg" width="2000" height="1333" alt="Lindsey speaking on the red-lit stage at Science Meets Art in the Tanks at Tate Modern." fetchpriority="high" hidden>
+    <button type="button" aria-label="Play a 42-second excerpt from Face Value" hidden>
+      <span class="play">Play clip <time datetime="PT42S">0:42</time></span>
+    </button>
+    <video controls playsinline preload="none" poster="/assets/img/spk-sma-1522.jpg" aria-label="Face Value, an excerpt from Lindsey DeWitt Prat’s closing talk at Science Meets Art">
+      <source src="/assets/video/face-value.mp4" type="video/mp4">
+      <track kind="captions" src="/assets/video/face-value.vtt" srclang="en" label="English" default>
+      <a href="/assets/video/face-value.mp4">Watch the clip</a>
+    </video>
+  </div>
+  <figcaption>
+    <span>“Face Value” · <a href="https://www.behance.net/gallery/258925489/Science-Meets-Art-What-Else">Science Meets Art</a> · <span style="white-space:nowrap">Tate Modern, London</span> · November 2026</span>
+    <a class="full-talk" href="https://vimeo.com/1256432623#t=1h36m18s">Watch the full talk on Vimeo &rarr;</a>
+  </figcaption>
+</figure>
+<script>
+(() => {
+  const stage = document.querySelector('#face-value .stage');
+  const poster = stage.querySelector('img');
+  const play = stage.querySelector('button');
+  const video = stage.querySelector('video');
+  video.hidden = true;
+  poster.hidden = play.hidden = false;
+  play.addEventListener('click', () => {
+    poster.hidden = play.hidden = true;
+    video.hidden = false;
+    video.focus({preventScroll: true});
+    video.play().catch(() => video.focus());
+  });
+})();
+</script>
+<div class="shell"><div class="gallery">
 <figure class="epic"><img src="/assets/img/spk-epic-2026-moderation.jpg" alt="Lindsey moderating a conversation with Brent Hecht and David Ayman Shamma in Preston Bradley Hall at the Chicago Cultural Center." loading="lazy"><figcaption><a href="https://2026.epicpeople.org/program/deploying-context/">EPIC2026</a> · Plenary moderation with Brent Hecht and David Ayman Shamma · Chicago, October 2026</figcaption></figure>
 <figure class="room"><img src="/assets/img/spk-sma-1493.jpg" alt="The seated audience fills the Tanks at Tate Modern, viewed from the back of the room." loading="lazy"><figcaption><a href="https://www.behance.net/gallery/258925489/Science-Meets-Art-What-Else">Science Meets Art</a> · The Tanks, Tate Modern · November 2026</figcaption></figure>
 <figure class="epfl"><img src="/assets/img/spk-epfl-0732-corrected.jpg" alt="Lindsey holding a theatrical mask beside a projected illustration of Mount Fuji at EPFL." loading="lazy"><figcaption>“All of Tech’s a Stage” · <a href="https://luma.com/fed525vb">OpenTech Connect, EPFL</a> · Lausanne, November 2026</figcaption></figure>
@@ -97,7 +148,7 @@ figcaption{font-family:var(--sans);font-size:.84rem;line-height:1.6;color:var(--
 <figcaption>EPIC 2024</figcaption>
 </figure>
 <figure class="feedback"><img src="/assets/img/spk-guacfest-2025.png" alt="Katie Wainwright’s LinkedIn feedback on Lindsey’s GUACfest keynote." loading="lazy"><figcaption>GUACfest keynote · Google · June 2025</figcaption></figure>
-</div><p class="page-links"><a href="/dewittcv/">Full CV</a> &nbsp;·&nbsp; <a href="/media-kit/">Media Kit</a></p></main>
+</div><p class="page-links"><a href="/dewittcv/">Full CV</a> &nbsp;·&nbsp; <a href="/media-kit/">Media Kit</a></p></div></main>
 <footer class="site-foot">
 <div class="shell">
 <span><img alt="" aria-hidden="true" class="foot-hanko" src="/assets/img/hanko.png?v=dewitt"/> © 2026 Lindsey DeWitt Prat</span>
