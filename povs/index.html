@@ -64,13 +64,13 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 @media (prefers-reduced-motion:reduce){.pov .thumb img{transition:none}}
 .to-top{position:fixed;bottom:22px;right:22px;width:44px;height:44px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:1.1rem;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.14);z-index:20}
 .to-top:hover{background:var(--accent);color:var(--paper)}
-.site-disclosure{flex-basis:100%;margin:4px 0 0;font-size:.78rem;line-height:1.5;color:var(--muted)}
+.site-disclosure{margin:0 0 32px;padding-right:48px;font:400 .78rem/1.5 var(--mono);color:var(--muted)}
 .pov .familiarity-thumb{background:#f1eee8}.pov .familiarity-thumb img{object-fit:contain;object-position:center;padding:12px}
 </style>
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site-theme.css?v=20261211">
+<link rel="stylesheet" href="/assets/site-theme.css?v=20261219-footer">
 <script src="/assets/site-header.js?v=20261202" defer></script>
 <link rel="stylesheet" href="/assets/toh.css?v=20261210-final">
 </head>
@@ -165,8 +165,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
     <li class="pov">
       <div class="videobox">
         <video aria-label="All of Tech’s a Stage, SXSW 2027 proposal" controls preload="metadata" playsinline poster="/assets/video/all-of-techs-a-stage-poster.jpg">
-          <source src="/assets/video/all-of-techs-a-stage-promo.mp4" type="video/mp4">
-          <track kind="captions" src="/assets/video/all-of-techs-a-stage.vtt" srclang="en" label="English">
+          <source src="/assets/video/all-of-techs-a-stage-promo.mp4?v=short" type="video/mp4">
+          <track kind="captions" src="/assets/video/all-of-techs-a-stage.vtt?v=short" srclang="en" label="English">
           Your browser does not support embedded video. <a href="https://lausworld.substack.com/p/all-of-techs-a-stage">Read the essay instead.</a>
         </video>
       </div>
@@ -318,21 +318,21 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 
   </ul>
 
+  <p class="site-disclosure">The postings on this site are my own and do not necessarily reflect the views of Bold Insight.</p>
 </main>
 
+<div class="top-stop"><a class="to-top" href="#top" aria-label="Back to top">&uarr;</a></div>
 <footer class="site-foot">
   <div class="shell">
-    <span><img class="foot-hanko" src="/assets/img/hanko.png?v=dewitt" alt="" aria-hidden="true"> &copy; 2026 Lindsey DeWitt Prat</span>
-    <span>
-      <a href="https://lindseydewittprat.substack.com/">Substack</a> &nbsp;&middot;&nbsp;
-      <a href="https://www.linkedin.com/in/ldprat-phd/">LinkedIn</a> &nbsp;&middot;&nbsp;
-      <a href="https://www.instagram.com/ledewitt/">Instagram</a>
-    </span>
-    <span class="site-disclosure">The postings on this site are my own and do not necessarily reflect the views of Bold Insight.</span>
+    <span class="signature"><img class="foot-hanko" src="/assets/img/hanko.png?v=dewitt" width="24" height="24" alt=""> &copy; 2026 Lindsey DeWitt Prat</span>
+    <nav class="socials" aria-label="Social profiles">
+      <a href="https://lindseydewittprat.substack.com/"><svg aria-hidden="true" focusable="false"><use href="/assets/social.svg#substack"></use></svg><span>Substack</span></a>
+      <a href="https://www.linkedin.com/in/ldprat-phd/"><svg aria-hidden="true" focusable="false"><use href="/assets/social.svg#linkedin"></use></svg><span>LinkedIn</span></a>
+      <a href="https://www.instagram.com/ledewitt/"><svg aria-hidden="true" focusable="false"><use href="/assets/social.svg#instagram"></use></svg><span>Instagram</span></a>
+    </nav>
   </div>
 </footer>
 
 
-<a class="to-top" href="#top" aria-label="Back to top">&uarr;</a>
 </body>
 </html>

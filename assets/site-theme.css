@@ -30,6 +30,29 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset
 .to-top{background:var(--paper);border:1.5px solid var(--ink);color:var(--ink);font-family:var(--sans);box-shadow:none}
 .to-top:hover{background:var(--ink);color:var(--paper)}
 
+/* One signature row. Text links give way to labeled icons on phones. */
+.site-foot .shell{flex-wrap:nowrap;align-items:center;gap:12px;padding-block:22px}
+.site-foot .signature,.site-foot .socials,.updated .signature{display:flex;align-items:center;white-space:nowrap}
+.site-foot .signature,.updated .signature{gap:8px}
+.site-foot .foot-hanko,.updated .foot-hanko{display:block;width:24px;height:auto;margin:0;flex:none}
+.site-foot .socials{gap:22px}
+.site-foot .socials a{display:inline-flex;align-items:center;justify-content:center;min-height:36px}
+.site-foot .socials svg{display:none}
+@media(max-width:620px){
+  .site-foot .shell{padding:14px clamp(12px,4vw,24px);gap:6px}
+  .site-foot .socials{gap:0}
+  .site-foot .socials a{width:clamp(32px,10vw,44px);height:44px}
+  .site-foot .socials svg{display:block;width:18px;height:18px;fill:currentColor}
+  .site-foot .socials span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media(max-width:390px){
+  .site-foot .signature{gap:6px;font:500 .75rem/1.4 var(--sans)}
+  .site-foot .foot-hanko{width:20px}
+}
+/* Stop the floating arrow above the footer so all three links are reachable. */
+.top-stop{position:sticky;bottom:8px;height:0;z-index:20}
+.top-stop .to-top{position:absolute;bottom:14px}
+
 /* labels and titles */
 .kicker{font:400 .78rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
 /* where the label is the page's only title (Media kit, POVs, Press) it is set as the title */

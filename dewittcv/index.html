@@ -66,7 +66,7 @@ footer.updated{ margin-top:3rem; padding-top:1rem; border-top:1px solid var(--ru
   @page{ size: letter; margin: 20mm 19mm; }
   body{ font-size:10.2pt; line-height:1.42; }
   .wrap{ max-width:none; padding:0; }
-  nav.toc, .site-head, .cv-actions, .foot-hanko{ display:none; }
+  nav.toc, .site-head, .cv-actions, .updated .signature{ display:none; }
   a{ color:var(--ink); text-decoration:none; }
   h2{ break-after:avoid; margin-top:1.1rem; }
   h3{ break-after:avoid; }
@@ -79,8 +79,9 @@ footer.updated{ margin-top:3rem; padding-top:1rem; border-top:1px solid var(--ru
 <link rel="stylesheet" href="/assets/site-header.css?v=20261202">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet" media="screen">
-<link rel="stylesheet" href="/assets/site-theme.css?v=20261211" media="screen">
+<link rel="stylesheet" href="/assets/site-theme.css?v=20261219-footer" media="screen">
 <style media="screen">
+@media(max-width:480px){footer.updated .signature{gap:5px}footer.updated .foot-hanko{width:18px}footer.updated .date-label{display:none}}
 p.item a{overflow-wrap:anywhere}
 /* Screen look only (Toh palette and type). The print rules above make the CV PDF and are unchanged. */
 :root,:root[data-theme="light"]{--bg:#fff;--paper:#fff;--ink:#000;--muted:#444;--rule:#0003;--line:#0003;--accent:#b52c21;--accent-soft:#b52c21;--red-link:#b52c21}
@@ -99,7 +100,7 @@ a{color:var(--ink);text-decoration-color:var(--muted)}
 a:hover{color:var(--red-link);text-decoration-color:currentColor}
 .cv-actions a.btn{font:600 .78rem/1.4 var(--sans);letter-spacing:.04em;color:var(--ink);border:1.5px solid var(--ink)}
 .cv-actions a.btn:hover{background:var(--ink);color:var(--bg)}
-footer.updated{font:400 .72rem/1.5 var(--mono);letter-spacing:.06em;color:var(--ink)}
+footer.updated{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:16px;text-transform:none;white-space:nowrap;font:400 .72rem/1.5 var(--mono);letter-spacing:0;color:var(--ink)}
 </style>
 <script src="/assets/site-header.js?v=20261202" defer></script>
 </head>
@@ -420,7 +421,7 @@ footer.updated{font:400 .72rem/1.5 var(--mono);letter-spacing:.06em;color:var(--
 <p class="item">Society for the Study of Japanese Religions (SSJR)</p>
 <p class="item">Inter-Asia Cultural Studies Society (IACS)</p>
 </section>
-<footer class="updated"><img class="foot-hanko" src="/assets/img/hanko.png?v=dewitt" alt="" aria-hidden="true" style="width:22px;vertical-align:-6px;margin-right:8px"> Updated December 2026</footer>
+<footer class="updated"><span class="signature"><img class="foot-hanko" src="/assets/img/hanko.png?v=dewitt" width="24" height="24" alt=""> Lindsey DeWitt Prat</span><span><span class="date-label">Updated </span>December 2026</span></footer>
 </main>
 
 <a class="to-top" href="#top" aria-label="Back to top">&uarr;</a>
