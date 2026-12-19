@@ -96,7 +96,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 <main class="shell">
 
   <section class="intro">
-    <p class="kicker">POVs</p>
+    <h1 class="kicker">POVs</h1>
   </section>
 
   <ul class="povs">
@@ -164,8 +164,9 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 
     <li class="pov">
       <div class="videobox">
-        <video controls preload="metadata" playsinline poster="/assets/video/all-of-techs-a-stage-poster.jpg">
+        <video aria-label="All of Tech’s a Stage, SXSW 2027 proposal" controls preload="metadata" playsinline poster="/assets/video/all-of-techs-a-stage-poster.jpg">
           <source src="/assets/video/all-of-techs-a-stage-promo.mp4" type="video/mp4">
+          <track kind="captions" src="/assets/video/all-of-techs-a-stage.vtt" srclang="en" label="English">
           Your browser does not support embedded video. <a href="https://lausworld.substack.com/p/all-of-techs-a-stage">Read the essay instead.</a>
         </video>
       </div>

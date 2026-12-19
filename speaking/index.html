@@ -32,7 +32,8 @@
 .play time{font:400 .8rem/1 var(--mono)}
 .stage button:is(:hover,:focus-visible) .play{background:#000;color:#fff;box-shadow:0 0 0 1px #fff}
 .hero figcaption{max-width:1140px;margin:16px auto 0;padding:0 24px;display:flex;justify-content:space-between;align-items:baseline;gap:8px 20px;flex-wrap:wrap}
-.hero .full-talk{font:700 .95rem/1.5 var(--sans);text-decoration-color:var(--red);text-decoration-thickness:2px}
+.hero .talk-links{display:flex;flex-wrap:wrap;gap:12px 24px}
+.hero .talk-links a{font:700 .95rem/1.5 var(--sans);text-decoration-color:var(--red);text-decoration-thickness:2px}
 @media(max-width:680px){
   .stage img{height:66.67vw;object-position:center}
   .stage .play{left:12px;bottom:12px;gap:6px;padding:11px 10px;font-size:.84rem}
@@ -83,7 +84,10 @@ figcaption{font-family:var(--sans);font-size:.84rem;line-height:1.6;color:var(--
   </div>
   <figcaption>
     <span>“Face Value” · <a href="https://www.behance.net/gallery/258925489/Science-Meets-Art-What-Else">Science Meets Art</a> · <span style="white-space:nowrap">Tate Modern, London</span> · November 2026</span>
-    <a class="full-talk" href="https://vimeo.com/1256432623#t=1h36m18s">Watch the full talk on Vimeo &rarr;</a>
+    <span class="talk-links">
+      <a class="full-talk" href="https://vimeo.com/1256432623#t=1h36m18s">Watch the full talk on Vimeo &rarr;</a>
+      <a class="inquiry" href="mailto:lindsey.dewittprat@gmail.com?subject=Speaking%20inquiry">Speaking inquiries <span aria-hidden="true">↗</span></a>
+    </span>
   </figcaption>
 </figure>
 <script>
@@ -117,8 +121,9 @@ figcaption{font-family:var(--sans);font-size:.84rem;line-height:1.6;color:var(--
 <figcaption><a href="https://www.ucl.ac.uk/social-historical-sciences/anthropology/research/futureproofing-anthropology" rel="noopener" target="_blank">Futureproofing Anthropology</a>, University College London, June 2026</figcaption>
 </figure>
 <figure class="clip">
-<video controls="" playsinline="" poster="/assets/video/hwid-2026-poster.jpg" preload="metadata">
+<video aria-label="The Future of Work Up Close, Human Work Interaction Design 2026" controls playsinline poster="/assets/video/hwid-2026-poster.jpg" preload="metadata">
 <source src="/assets/video/hwid-2026-clip.mp4" type="video/mp4"/>
+<track kind="captions" src="/assets/video/hwid-2026.vtt" srclang="en" label="English">
         Your browser does not support embedded video.
       </video>
 <figcaption><a href="https://wg6.ifip-tc13.org/human-work-interaction-design-2026-hwid-2026/" rel="noopener" target="_blank">Human Work Interaction Design 2026</a>, University of West London, June 2026</figcaption>
