@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:02.640
+First of all, here’s the diagnosis.
+
+00:00:02.640 --> 00:00:03.480
+It’s very short.
+
+00:00:03.480 --> 00:00:06.200
+AI is super WEIRD.
+
+00:00:06.200 --> 00:00:09.840
+And what that means is
+the AI has a WEIRD psychology.
+
+00:00:09.840 --> 00:00:12.400
+It’s dominated by Western, educated,
+
+00:00:12.400 --> 00:00:16.000
+industrialized, rich,
+and democratic subjects
+
+00:00:16.000 --> 00:00:18.800
+and so inherits their biases.
+
+00:00:18.800 --> 00:00:21.280
+That’s why if you go to DALL·E 3
+
+00:00:21.280 --> 00:00:24.120
+and prompt it to show me
+a group of rich people,
+
+00:00:24.120 --> 00:00:25.920
+it’s gonna give you something
+that looks like this.
+
+00:00:25.920 --> 00:00:27.720
+It looks like The Great Gatsby.
+
+00:00:27.720 --> 00:00:29.080
+It’s pomp and circumstance.
+
+00:00:29.080 --> 00:00:31.480
+There’s absolutely no diversity.
+
+00:00:31.480 --> 00:00:33.520
+So this is also what WEIRD looks like.
+
+00:00:33.520 --> 00:00:35.480
+Ask Google Nano Banana
+
+00:00:35.480 --> 00:00:38.320
+to show you what a modern,
+trustworthy banking app looks like.
+
+00:00:38.320 --> 00:00:39.640
+Here we go.
+
+00:00:39.960 --> 00:00:41.440
+New call to the model.
+
+00:00:41.440 --> 00:00:44.160
+Show me what it looks like in Japan.
+
+00:00:44.160 --> 00:00:45.440
+New call to the model.
+
+00:00:45.440 --> 00:00:47.920
+Show me what it looks like in India.
+
+00:00:47.920 --> 00:00:49.360
+This is WEIRD.
+
+00:00:49.360 --> 00:00:52.480
+Adding a Ganesha statue
+in the blurred background
+
+00:00:52.480 --> 00:00:55.680
+does not make a banking app Indian.
+
+00:00:55.680 --> 00:00:56.720
+Okay?
+
+00:00:56.720 --> 00:00:59.280
+AI translates visual design
+across cultures,
+
+00:00:59.280 --> 00:01:01.040
+but performs that same lossy conversion
+
+00:01:01.040 --> 00:01:03.560
+that we’re gonna see
+in text translation as well.
+
+00:01:03.560 --> 00:01:05.600
+And yes, the control image,
+
+00:01:05.600 --> 00:01:07.760
+if I do a new call and add the US,
+
+00:01:07.760 --> 00:01:11.560
+it’s almost identical, down to the amount
+of money in the bank account.
